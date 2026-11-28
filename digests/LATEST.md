@@ -1,9 +1,9 @@
-# Stock digest — 2026-11-28 20:30
+# Stock digest — 2026-11-29 02:30
 
 ## Rescan history (tickers, noise, after-hours)
 
 ```
-Rescanning 156482 articles against 259 alias patterns...
+Rescanning 156623 articles against 259 alias patterns...
   ...2000
   ...4000
   ...6000
@@ -83,76 +83,73 @@ Rescanning 156482 articles against 259 alias patterns...
   ...154000
   ...156000
 
-Done. 156482 articles rescanned.
-  ticker-matched articles: 16765
+Done. 156623 articles rescanned.
+  ticker-matched articles: 16771
   flagged as noise:        9135
-  (article, company) pairs: 14221  — 0 awaiting LLM scoring
+  (article, company) pairs: 14227  — 0 awaiting LLM scoring
 ```
 
 ## News & signals
 
 ```
-[OK] Economic Times Markets: 50 entries, 1 new
+[OK] Economic Times Markets: 50 entries, 0 new
 [OK] Economic Times Stocks: 50 entries, 0 new
 [OK] Economic Times Economy: 50 entries, 0 new
-[OK] Economic Times Industry: 50 entries, 5 new
-[OK] LiveMint Markets: 35 entries, 14 new
-[OK] LiveMint Companies: 35 entries, 1 new
-[OK] LiveMint Money: 35 entries, 17 new
-[OK] LiveMint Economy: 35 entries, 2 new
-[OK] BusinessLine Markets: 60 entries, 1 new
+[OK] Economic Times Industry: 50 entries, 1 new
+[OK] LiveMint Markets: 35 entries, 2 new
+[OK] LiveMint Companies: 35 entries, 2 new
+[OK] LiveMint Money: 35 entries, 9 new
+[OK] LiveMint Economy: 35 entries, 0 new
+[OK] BusinessLine Markets: 60 entries, 5 new
 [OK] BusinessLine Stock Markets: 60 entries, 0 new
-[OK] BusinessLine Companies: 60 entries, 4 new
-[OK] BusinessLine Economy: 60 entries, 4 new
-[OK] Business Standard Markets: 35 entries, 1 new
-[OK] Business Standard Companies: 35 entries, 3 new
+[OK] BusinessLine Companies: 60 entries, 1 new
+[OK] BusinessLine Economy: 60 entries, 0 new
+[OK] Business Standard Markets: 35 entries, 0 new
+[OK] Business Standard Companies: 35 entries, 0 new
 [OK] Business Standard Finance: 35 entries, 0 new
-[OK] Business Standard Economy: 35 entries, 2 new
-[OK] NDTV Profit Latest: 20 entries, 20 new
-[OK] TOI Business: 20 entries, 3 new
-[OK] The Hindu Business: 60 entries, 1 new
+[OK] Business Standard Economy: 35 entries, 0 new
+[OK] NDTV Profit Latest: 20 entries, 17 new
+[OK] TOI Business: 20 entries, 0 new
+[OK] The Hindu Business: 60 entries, 7 new
 [OK] The Hindu Economy: 60 entries, 0 new
 [WARN] News18 Business: could not fetch (<unknown>:10:2: mismatched tag)
-[OK] CNBC TV18 Markets: 200 entries, 7 new
+[OK] CNBC TV18 Markets: 200 entries, 1 new
 [OK] Investing.com India Stocks: 10 entries, 10 new
-[OK] ET International: 50 entries, 5 new
-[OK] BBC Business: 53 entries, 2 new
-[OK] BBC World: 24 entries, 4 new
-[OK] Guardian Business: 40 entries, 11 new
-[OK] Al Jazeera: 25 entries, 16 new
-[OK] CNBC Top News: 30 entries, 5 new
+[OK] ET International: 50 entries, 7 new
+[OK] BBC Business: 53 entries, 1 new
+[OK] BBC World: 26 entries, 2 new
+[OK] Guardian Business: 40 entries, 5 new
+[OK] Al Jazeera: 25 entries, 17 new
+[OK] CNBC Top News: 30 entries, 0 new
 [OK] CNBC World Markets: 30 entries, 0 new
-[OK] MarketWatch Top: 10 entries, 1 new
+[OK] MarketWatch Top: 10 entries, 0 new
 [OK] NYT Business: 48 entries, 1 new
 [WARN] Yahoo Finance: could not fetch (<unknown>:53:4: mismatched tag)
-[OK] OilPrice: 15 entries, 0 new
+[OK] OilPrice: 15 entries, 3 new
 [OK] DW Business: 20 entries, 0 new
 [OK] SCMP Business: 50 entries, 0 new
 
-141 new articles stored, 6 matched to tickers (0 flagged as tracker/listicle/index noise).
+91 new articles stored, 4 matched to tickers (2 flagged as tracker/listicle/index noise).
 
 === New signals ===
-[BULLISH] TATASTEEL.NS  (+0.68) [off-hours] Why Tata Steel and APL Apollo Tubes shares will remain in focus on Monday? Check targets, key levels  — LiveMint Markets
-[BULLISH] BPCL.NS  (+0.67) [off-hours] BPCL approves ₹1.27 trillion refinery-petrochemical complex in Andhra  — Business Standard Companies
-[BULLISH] SBIN.NS  (+0.46) [off-hours] Senior citizen FD rates: Suryoday Bank offers 8.5% on five-year FDs; compare SBI, HDFC and other banks  — LiveMint Money
-[BULLISH] LICI.NS  (+0.37) [off-hours] LIC Employee Deposits Rs 1.17 Crore Cash From Selling Coconuts. What Saved Her From A Huge Tax Bill  — NDTV Profit Latest
-[BEARISH] BAJFINANCE.NS  (-0.33) [off-hours] Gold loan stress rises as prices fall; RBI steps up monitoring of banks and NBFCs amid collateral risks  — LiveMint Money
-[BEARISH] DRREDDY.NS  (-0.48) [off-hours] Dr Reddy's Laboratories' Andhra Pradesh unit faces 2-day manufacturing licence suspension  — CNBC TV18 Markets
+[BULLISH] MAZDOCK.NS  (+0.37) [off-hours] Tech Query: Mazagon Dock Shipbuilders, Inox Wind, Indian Hume Pipe Company, Ahluwalia Contracts (India) — What is the outlook? Where are these stocks headed?  — BusinessLine Markets
+[BULLISH] INFY.NS  (+0.32) [off-hours] Infosys records 2,088 US H-1B approvals as Texas governor-elect Gina Hinojosa plans policy shift, says report  — LiveMint Companies
+[BEARISH] BPCL.NS  (-0.25) [off-hours] BPCL approves ₹1.27-lakh crore refinery and petrochemical project in Andhra Pradesh  — The Hindu Business
+[BEARISH] DRREDDY.NS  (-0.48) [off-hours] Dr Reddy's Andhra Facility Manufacturing Licence Suspended For Two Days  — NDTV Profit Latest
 ```
 
 ## LLM analyst (per-ticker)
 
 ```
-LLM analyst: queued 6 pair(s) — 6 newest-first, 0 gradeable backlog (28d..1d, headline mentions).
-  gemini gemini-2.5-flash: http 503
-  gemini gemini-2.0-flash: http 404
-LLM analyst: scored 6 (headline, company) pair(s) with baidu/ernie-5.5-flash-preview:free.
+LLM analyst: queued 4 pair(s) — 4 newest-first, 0 gradeable backlog (28d..1d, headline mentions).
+LLM analyst: scored 4 (headline, company) pair(s) with google/gemini-2.5-flash.
+  novel & strong — BPCL.NS +0.90: BPCL approves ₹1.27-lakh crore refinery and petrochemical project
 ```
 
 ## Signal scoreboard (last 30 days)
 
 ```
-=== Recent signals (last 15 of 982, 1-day horizon) ===
+=== Recent signals (last 15 of 979, 1-day horizon) ===
 date        symbol           sent   move%  hit  headline
 2026-11-26  HINDZINC.NS     +0.30   +3.49  YES  Hindustan Zinc, IIT Madras develop zinc-air battery-pow
 2026-11-26  ICICIBANK.NS    -0.60   -1.09  YES  SC asks HDFC, ICICI bank to grant prosecution sanction 
@@ -172,9 +169,9 @@ date        symbol           sent   move%  hit  headline
 
 === Hit rate by horizon ===
 horizon                    n    raw%  excess%   ±95%   verdict
-1d                       982    56.7     51.9    4.4   no edge
-3d                       931    55.4     45.3    4.5   no edge
-5d                       846    57.4     45.4    4.7   no edge
+1d                       979    56.9     52.1    4.4   no edge
+3d                       928    55.4     45.5    4.5   no edge
+5d                       843    57.4     45.6    4.8   no edge
   raw%   = direction correct (inflated by market drift)
   excess% = beat NIFTY over the same window — baseline is a clean 50%
   ±95% is Bonferroni-widened for 9 simultaneous tests: at plain
@@ -183,34 +180,34 @@ horizon                    n    raw%  excess%   ±95%   verdict
 
 === 1-day split: after-hours vs in-session ===
 group                      n    raw%  excess%   ±95%   verdict
-after-hours              655    57.9     53.1    5.4   no edge
+after-hours              652    58.1     53.4    5.4   no edge
 in-session               327    54.4     49.5    7.7   no edge
 
 === 1-day split: novel vs descriptive ===
 group                      n    raw%  excess%   ±95%   verdict
 descriptive              114    58.8     53.5   13.0   no edge
-novel                    868    56.5     51.7    4.7   no edge
+novel                    865    56.6     51.9    4.7   no edge
 
 === 1-day split: headline vs body mention ===
 group                      n    raw%  excess%   ±95%   verdict
 body mention             147    58.5     53.7   11.4   no edge
-headline                 835    56.4     51.6    4.8   no edge
+headline                 832    56.6     51.8    4.8   no edge
 
 === By source (1-day, raw direction) ===
   CNBC TV18 Markets              90/157 (57%)
   NDTV Profit Latest             73/114 (64%)
-  Business Standard Companies    58/111 (52%)
+  Business Standard Companies    58/110 (53%)
   Economic Times Industry        47/102 (46%)
   BusinessLine Companies         56/99 (57%)
-  LiveMint Companies             40/76 (53%)
+  LiveMint Companies             40/75 (53%)
   LiveMint Markets               38/72 (53%)
   Economic Times Markets         46/68 (68%)
-  The Hindu Business             28/46 (61%)
+  The Hindu Business             28/45 (62%)
   Business Standard Markets      20/38 (53%)
 
 === VADER vs LLM analyst (same pairs, 1-day) ===
-  VADER  1157/2031 (57%)
-  LLM    557/982 (57%)
+  VADER  1152/2015 (57%)
+  LLM    557/979 (57%)
 
 ML dataset: 14238 labelled (article, company) rows — see ROADMAP_ML.md for the phase gates.
 
@@ -366,7 +363,7 @@ ML dataset: 14238 labelled (article, company) rows — see ROADMAP_ML.md for the
 ## Bot account (self-trading)
 
 ```
-NSE shut (Sat 28 Nov 20:33 IST) — news gathering only, no trades. Prices below are the last close.
+NSE shut (Sun 29 Nov 02:32 IST) — news gathering only, no trades. Prices below are the last close.
 
 Bot equity: Rs 4,565.58 (-8.69% since start) — cash Rs 3,252.18, 2 position(s)
   HINDZINC.NS       1 @ 546.26 -> 545.00 (-0.23%)
@@ -380,15 +377,15 @@ Learned sector weights: {"metals": 0.83, "consumer": 0.789, "energy": 0.606, "it
 ## Alert scan
 
 ```
-Alert written: 2 macro item(s)
+Alert written: 1 buy idea(s)
 ```
 
 ## Sentiment export
 
 ```
-Exported 59 tickers to news_signal.json (window 7d, 460 scored pairs).
-  pipeline_ok=True data_through=2026-11-28T14:57:37+00:00 llm-scored 460/460 pairs (100%)
-  37 of 59 tickers are single-outlet or single-day (not corroborated — must not veto or sell).
-  most negative: ZYDUSLIFE.NS -0.70, INDUSINDBK.NS -0.69, LODHA.NS -0.68
+Exported 58 tickers to news_signal.json (window 7d, 455 scored pairs).
+  pipeline_ok=True data_through=2026-11-28T20:47:34+00:00 llm-scored 455/455 pairs (100%)
+  37 of 58 tickers are single-outlet or single-day (not corroborated — must not veto or sell).
+  most negative: ZYDUSLIFE.NS -0.70, LODHA.NS -0.68, BHEL.NS -0.50
   most positive: SIEMENS.NS +0.72, CIPLA.NS +0.65, WIPRO.NS +0.62
 ```
