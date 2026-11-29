@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated_at": "2026-11-29T05:04:12.619946+00:00",
-  "data_through": "2026-11-29T04:58:09+00:00",
+  "generated_at": "2026-11-29T06:04:05.821087+00:00",
+  "data_through": "2026-11-29T06:00:15+00:00",
   "pipeline_ok": true,
   "failed_steps": [],
   "articles_in_window": 456,
@@ -12,7 +12,7 @@
   "tickers": {
     "ADANIENT.NS": {
       "score": 0.5,
-      "conf": 0.489,
+      "conf": 0.485,
       "n_articles": 2,
       "n_outlets": 2,
       "n_days": 1,
@@ -32,7 +32,7 @@
     },
     "ADANIPOWER.NS": {
       "score": 0.5,
-      "conf": 0.489,
+      "conf": 0.485,
       "n_articles": 2,
       "n_outlets": 2,
       "n_days": 1,
@@ -41,18 +41,18 @@
       "sources": 2
     },
     "ASHOKLEY.NS": {
-      "score": 0.268,
-      "conf": 0.424,
-      "n_articles": 3,
-      "n_outlets": 2,
-      "n_days": 3,
-      "novel": 3,
-      "n": 3,
-      "sources": 3
+      "score": 0.2,
+      "conf": 0.325,
+      "n_articles": 2,
+      "n_outlets": 1,
+      "n_days": 2,
+      "novel": 2,
+      "n": 2,
+      "sources": 2
     },
     "AXISBANK.NS": {
       "score": 0.2,
-      "conf": 0.189,
+      "conf": 0.187,
       "n_articles": 2,
       "n_outlets": 2,
       "n_days": 2,
@@ -62,7 +62,7 @@
     },
     "BAJAJ-AUTO.NS": {
       "score": 0.2,
-      "conf": 0.06,
+      "conf": 0.059,
       "n_articles": 1,
       "n_outlets": 1,
       "n_days": 1,
@@ -72,7 +72,7 @@
     },
     "BEL.NS": {
       "score": 0.2,
-      "conf": 0.371,
+      "conf": 0.368,
       "n_articles": 1,
       "n_outlets": 1,
       "n_days": 1,
@@ -82,7 +82,7 @@
     },
     "BHARTIARTL.NS": {
       "score": 0.2655,
-      "conf": 0.646,
+      "conf": 0.64,
       "n_articles": 3,
       "n_outlets": 3,
       "n_days": 1,
@@ -92,7 +92,7 @@
     },
     "BHEL.NS": {
       "score": -0.5,
-      "conf": 0.129,
+      "conf": 0.128,
       "n_articles": 1,
       "n_outlets": 1,
       "n_days": 1,
@@ -102,7 +102,7 @@
     },
     "BIOCON.NS": {
       "score": 0.4134,
-      "conf": 0.717,
+      "conf": 0.71,
       "n_articles": 3,
       "n_outlets": 3,
       "n_days": 1,
@@ -122,7 +122,7 @@
     },
     "CIPLA.NS": {
       "score": 0.6492,
-      "conf": 0.796,
+      "conf": 0.789,
       "n_articles": 4,
       "n_outlets": 4,
       "n_days": 1,
@@ -132,7 +132,7 @@
     },
     "COALINDIA.NS": {
       "score": 0.3,
-      "conf": 0.135,
+      "conf": 0.134,
       "n_articles": 1,
       "n_outlets": 1,
       "n_days": 1,
@@ -142,7 +142,7 @@
     },
     "COFORGE.NS": {
       "score": -0.5,
-      "conf": 0.258,
+      "conf": 0.256,
       "n_articles": 1,
       "n_outlets": 1,
       "n_days": 1,
@@ -152,7 +152,7 @@
     },
     "DALBHARAT.NS": {
       "score": 0.4595,
-      "conf": 0.865,
+      "conf": 0.857,
       "n_articles": 5,
       "n_outlets": 4,
       "n_days": 2,
@@ -162,7 +162,7 @@
     },
     "DRREDDY.NS": {
       "score": -0.4017,
-      "conf": 0.876,
+      "conf": 0.868,
       "n_articles": 2,
       "n_outlets": 2,
       "n_days": 1,
@@ -172,7 +172,7 @@
     },
     "EICHERMOT.NS": {
       "score": 0.5092,
-      "conf": 0.264,
+      "conf": 0.262,
       "n_articles": 2,
       "n_outlets": 2,
       "n_days": 1,
@@ -191,14 +191,14 @@
       "sources": 1
     },
     "GAIL.NS": {
-      "score": 0.2,
-      "conf": 0.527,
-      "n_articles": 3,
-      "n_outlets": 2,
-      "n_days": 2,
-      "novel": 1,
-      "n": 3,
-      "sources": 3
+      "score": 0.2487,
+      "conf": 1.0,
+      "n_articles": 4,
+      "n_outlets": 3,
+      "n_days": 3,
+      "novel": 2,
+      "n": 4,
+      "sources": 4
     },
     "HAVELLS.NS": {
       "score": -0.3,
@@ -212,7 +212,7 @@
     },
     "HCLTECH.NS": {
       "score": 0.2,
-      "conf": 0.094,
+      "conf": 0.093,
       "n_articles": 1,
       "n_outlets": 1,
       "n_days": 1,
@@ -222,7 +222,7 @@
     },
     "HDFCBANK.NS": {
       "score": -0.3072,
-      "conf": 0.895,
+      "conf": 0.887,
       "n_articles": 6,
       "n_outlets": 4,
       "n_days": 5,
@@ -232,7 +232,7 @@
     },
     "HINDZINC.NS": {
       "score": 0.3,
-      "conf": 0.257,
+      "conf": 0.255,
       "n_articles": 1,
       "n_outlets": 1,
       "n_days": 1,
@@ -242,7 +242,7 @@
     },
     "ICICIBANK.NS": {
       "score": -0.1674,
-      "conf": 0.569,
+      "conf": 0.564,
       "n_articles": 2,
       "n_outlets": 2,
       "n_days": 2,
@@ -252,7 +252,7 @@
     },
     "INDIGO.NS": {
       "score": -0.334,
-      "conf": 0.804,
+      "conf": 0.797,
       "n_articles": 3,
       "n_outlets": 2,
       "n_days": 2,
@@ -272,7 +272,7 @@
     },
     "INFY.NS": {
       "score": 0.2186,
-      "conf": 0.668,
+      "conf": 0.661,
       "n_articles": 3,
       "n_outlets": 3,
       "n_days": 3,
@@ -282,7 +282,7 @@
     },
     "IOC.NS": {
       "score": -0.0802,
-      "conf": 0.497,
+      "conf": 0.492,
       "n_articles": 3,
       "n_outlets": 2,
       "n_days": 2,
@@ -292,7 +292,7 @@
     },
     "ITC.NS": {
       "score": 0.2718,
-      "conf": 0.135,
+      "conf": 0.133,
       "n_articles": 2,
       "n_outlets": 1,
       "n_days": 1,
@@ -302,7 +302,7 @@
     },
     "JINDALSTEL.NS": {
       "score": 0.3,
-      "conf": 0.219,
+      "conf": 0.217,
       "n_articles": 1,
       "n_outlets": 1,
       "n_days": 1,
@@ -312,7 +312,7 @@
     },
     "LICI.NS": {
       "score": -0.4,
-      "conf": 0.247,
+      "conf": 0.244,
       "n_articles": 1,
       "n_outlets": 1,
       "n_days": 1,
@@ -322,7 +322,7 @@
     },
     "LODHA.NS": {
       "score": -0.6771,
-      "conf": 0.208,
+      "conf": 0.206,
       "n_articles": 2,
       "n_outlets": 2,
       "n_days": 1,
@@ -332,7 +332,7 @@
     },
     "LT.NS": {
       "score": 0.5245,
-      "conf": 0.579,
+      "conf": 0.573,
       "n_articles": 5,
       "n_outlets": 2,
       "n_days": 2,
@@ -352,7 +352,7 @@
     },
     "MANAPPURAM.NS": {
       "score": 0.2,
-      "conf": 0.371,
+      "conf": 0.368,
       "n_articles": 1,
       "n_outlets": 1,
       "n_days": 1,
@@ -362,7 +362,7 @@
     },
     "MARICO.NS": {
       "score": 0.2,
-      "conf": 0.095,
+      "conf": 0.094,
       "n_articles": 1,
       "n_outlets": 1,
       "n_days": 1,
@@ -371,18 +371,18 @@
       "sources": 1
     },
     "MARUTI.NS": {
-      "score": 0.4031,
-      "conf": 0.292,
-      "n_articles": 3,
-      "n_outlets": 3,
+      "score": 0.3,
+      "conf": 0.19,
+      "n_articles": 2,
+      "n_outlets": 2,
       "n_days": 1,
-      "novel": 3,
-      "n": 3,
-      "sources": 2
+      "novel": 2,
+      "n": 2,
+      "sources": 1
     },
     "NATIONALUM.NS": {
       "score": 0.5,
-      "conf": 0.154,
+      "conf": 0.153,
       "n_articles": 1,
       "n_outlets": 1,
       "n_days": 1,
@@ -392,7 +392,7 @@
     },
     "NMDC.NS": {
       "score": -0.5,
-      "conf": 0.247,
+      "conf": 0.244,
       "n_articles": 1,
       "n_outlets": 1,
       "n_days": 1,
@@ -402,7 +402,7 @@
     },
     "NYKAA.NS": {
       "score": 0.3,
-      "conf": 0.733,
+      "conf": 0.726,
       "n_articles": 2,
       "n_outlets": 2,
       "n_days": 2,
@@ -412,7 +412,7 @@
     },
     "PAYTM.NS": {
       "score": 0.1083,
-      "conf": 0.168,
+      "conf": 0.167,
       "n_articles": 2,
       "n_outlets": 2,
       "n_days": 1,
@@ -422,7 +422,7 @@
     },
     "PERSISTENT.NS": {
       "score": -0.3,
-      "conf": 0.126,
+      "conf": 0.125,
       "n_articles": 1,
       "n_outlets": 1,
       "n_days": 1,
@@ -432,7 +432,7 @@
     },
     "POLICYBZR.NS": {
       "score": 0.5,
-      "conf": 0.402,
+      "conf": 0.398,
       "n_articles": 2,
       "n_outlets": 2,
       "n_days": 1,
@@ -442,7 +442,7 @@
     },
     "RELIANCE.NS": {
       "score": 0.2,
-      "conf": 0.449,
+      "conf": 0.444,
       "n_articles": 2,
       "n_outlets": 2,
       "n_days": 2,
@@ -452,7 +452,7 @@
     },
     "SBIN.NS": {
       "score": 0.2,
-      "conf": 0.782,
+      "conf": 0.775,
       "n_articles": 4,
       "n_outlets": 2,
       "n_days": 2,
@@ -462,7 +462,7 @@
     },
     "SHREECEM.NS": {
       "score": 0.573,
-      "conf": 0.411,
+      "conf": 0.407,
       "n_articles": 4,
       "n_outlets": 4,
       "n_days": 1,
@@ -472,7 +472,7 @@
     },
     "SIEMENS.NS": {
       "score": 0.7158,
-      "conf": 0.594,
+      "conf": 0.589,
       "n_articles": 3,
       "n_outlets": 3,
       "n_days": 2,
@@ -482,7 +482,7 @@
     },
     "SJVN.NS": {
       "score": 0.5,
-      "conf": 0.138,
+      "conf": 0.136,
       "n_articles": 1,
       "n_outlets": 1,
       "n_days": 1,
@@ -502,7 +502,7 @@
     },
     "TCS.NS": {
       "score": -0.0855,
-      "conf": 0.132,
+      "conf": 0.131,
       "n_articles": 2,
       "n_outlets": 1,
       "n_days": 2,
@@ -512,7 +512,7 @@
     },
     "TECHM.NS": {
       "score": 0.2,
-      "conf": 0.132,
+      "conf": 0.131,
       "n_articles": 2,
       "n_outlets": 2,
       "n_days": 2,
@@ -542,7 +542,7 @@
     },
     "VEDL.NS": {
       "score": 0.5017,
-      "conf": 0.32,
+      "conf": 0.317,
       "n_articles": 2,
       "n_outlets": 2,
       "n_days": 1,
@@ -552,7 +552,7 @@
     },
     "VOLTAS.NS": {
       "score": -0.2953,
-      "conf": 0.186,
+      "conf": 0.184,
       "n_articles": 2,
       "n_outlets": 2,
       "n_days": 1,
@@ -572,7 +572,7 @@
     },
     "ZYDUSLIFE.NS": {
       "score": -0.7,
-      "conf": 0.323,
+      "conf": 0.32,
       "n_articles": 1,
       "n_outlets": 1,
       "n_days": 1,
