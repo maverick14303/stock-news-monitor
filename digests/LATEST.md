@@ -1,9 +1,9 @@
-# Stock digest — 2026-11-30 12:30
+# Stock digest — 2026-11-30 13:30
 
 ## Rescan history (tickers, noise, after-hours)
 
 ```
-Rescanning 157557 articles against 259 alias patterns...
+Rescanning 157618 articles against 259 alias patterns...
   ...2000
   ...4000
   ...6000
@@ -83,93 +83,100 @@ Rescanning 157557 articles against 259 alias patterns...
   ...154000
   ...156000
 
-Done. 157557 articles rescanned.
-  ticker-matched articles: 16879
-  flagged as noise:        9180
-  (article, company) pairs: 14329  — 0 awaiting LLM scoring
+Done. 157618 articles rescanned.
+  ticker-matched articles: 16883
+  flagged as noise:        9181
+  (article, company) pairs: 14332  — 0 awaiting LLM scoring
 ```
 
 ## News & signals
 
 ```
-[OK] Economic Times Markets: 50 entries, 4 new
-[OK] Economic Times Stocks: 50 entries, 1 new
-[OK] Economic Times Economy: 50 entries, 0 new
+[OK] Economic Times Markets: 50 entries, 0 new
+[OK] Economic Times Stocks: 50 entries, 0 new
+[OK] Economic Times Economy: 50 entries, 1 new
 [OK] Economic Times Industry: 50 entries, 1 new
 [OK] LiveMint Markets: 35 entries, 3 new
-[OK] LiveMint Companies: 35 entries, 2 new
-[OK] LiveMint Money: 35 entries, 1 new
-[OK] LiveMint Economy: 35 entries, 1 new
-[OK] BusinessLine Markets: 60 entries, 3 new
+[OK] LiveMint Companies: 35 entries, 1 new
+[OK] LiveMint Money: 35 entries, 2 new
+[OK] LiveMint Economy: 35 entries, 0 new
+[OK] BusinessLine Markets: 60 entries, 5 new
 [OK] BusinessLine Stock Markets: 60 entries, 0 new
-[OK] BusinessLine Companies: 60 entries, 1 new
-[OK] BusinessLine Economy: 60 entries, 0 new
-[OK] Business Standard Markets: 35 entries, 5 new
-[OK] Business Standard Companies: 35 entries, 0 new
+[OK] BusinessLine Companies: 60 entries, 2 new
+[OK] BusinessLine Economy: 60 entries, 2 new
+[OK] Business Standard Markets: 35 entries, 2 new
+[OK] Business Standard Companies: 35 entries, 5 new
 [OK] Business Standard Finance: 35 entries, 0 new
-[OK] Business Standard Economy: 35 entries, 0 new
-[OK] NDTV Profit Latest: 20 entries, 15 new
-[OK] TOI Business: 20 entries, 0 new
-[OK] The Hindu Business: 60 entries, 1 new
+[OK] Business Standard Economy: 35 entries, 1 new
+[OK] NDTV Profit Latest: 20 entries, 13 new
+[OK] TOI Business: 20 entries, 1 new
+[OK] The Hindu Business: 60 entries, 3 new
 [OK] The Hindu Economy: 60 entries, 0 new
 [WARN] News18 Business: could not fetch (<unknown>:10:2: mismatched tag)
-[OK] CNBC TV18 Markets: 200 entries, 3 new
+[OK] CNBC TV18 Markets: 200 entries, 7 new
 [OK] Investing.com India Stocks: 10 entries, 10 new
-[OK] ET International: 50 entries, 2 new
-[OK] BBC Business: 47 entries, 1 new
-[OK] BBC World: 25 entries, 1 new
-[OK] Guardian Business: 40 entries, 3 new
-[OK] Al Jazeera: 25 entries, 1 new
-[OK] CNBC Top News: 30 entries, 0 new
+[OK] ET International: 50 entries, 1 new
+[OK] BBC Business: 49 entries, 1 new
+[OK] BBC World: 25 entries, 0 new
+[OK] Guardian Business: 40 entries, 4 new
+[OK] Al Jazeera: 25 entries, 3 new
+[OK] CNBC Top News: 30 entries, 2 new
 [OK] CNBC World Markets: 30 entries, 0 new
 [OK] MarketWatch Top: 10 entries, 0 new
 [OK] NYT Business: 48 entries, 0 new
 [WARN] Yahoo Finance: could not fetch (<unknown>:53:4: mismatched tag)
-[OK] OilPrice: 15 entries, 2 new
+[OK] OilPrice: 15 entries, 1 new
 [OK] DW Business: 20 entries, 0 new
-[OK] SCMP Business: 50 entries, 0 new
+[OK] SCMP Business: 50 entries, 1 new
 
-61 new articles stored, 4 matched to tickers (1 flagged as tracker/listicle/index noise).
+72 new articles stored, 10 matched to tickers (2 flagged as tracker/listicle/index noise).
 
 === New signals ===
-[BULLISH] HAVELLS.NS  (+0.82)  Havells India In Focus: ICICI Securities Sees 27% Upside; Bets On R&D, Premiumisation Growth; Check Target Price  — NDTV Profit Latest
-[BULLISH] TECHM.NS  (+0.71)  Tech Mahindra trades ex-bonus; Interarch Building Solutions turns ex-split  — Business Standard Markets
-[neutral] ICICIBANK.NS  (+0.00)  Gold, ICICI Bank, India exposure: Chris Wood's market playbook  — Business Standard Markets
+[BULLISH] ADANIGREEN.NS,COFORGE.NS,LICI.NS  (+0.84)  Meesho, Coforge, LIC, Adani Green Energy shares in focus as MSCI November rejig takes effect  — BusinessLine Markets
+[BULLISH] ICICIBANK.NS,KOTAKBANK.NS  (+0.67)  Goldman Sachs picks two banking names as its top bets, lists key earnings drivers through FY29  — CNBC TV18 Markets
+[BULLISH] INFY.NS,TCS.NS,TECHM.NS  (+0.62)  India Market Correction A Buying Opportunity? Matt Orton Bets On Tech Mahindra, TCS And Infosys  — NDTV Profit Latest
+[neutral] TVSMOTOR.NS  (+0.05)  TVS family feud: Lakshmi Venu gets Madras High Court nod to sue foreign national brother  — BusinessLine Companies
+[neutral] LICI.NS  (+0.00)  FSIB opens LIC MD post applications, opens door to pvt sector candidates  — Business Standard Companies
+[BEARISH] ITC.NS  (-0.38)  BAT completes exit from ITC Hotels: Debt reduction, deal value explained  — Business Standard Companies
+[BEARISH] BPCL.NS,IOC.NS  (-0.60)  OMC retail margins recover despite crude near $95, LPG losses set to fall: ICICI Securities  — CNBC TV18 Markets
+[BEARISH] TATASTEEL.NS  (-0.64)  'Deliberate Or Dumb': Samir Arora Tears Into APL Apollo-Tata Steel Deal, Calls For SEBI Fines  — NDTV Profit Latest
 ```
 
 ## LLM analyst (per-ticker)
 
 ```
-LLM analyst: queued 3 pair(s) — 3 newest-first, 0 gradeable backlog (28d..1d, headline mentions).
-LLM analyst: scored 3 (headline, company) pair(s) with google/gemini-2.5-flash.
+LLM analyst: queued 14 pair(s) — 14 newest-first, 0 gradeable backlog (28d..1d, headline mentions).
+  gemini gemini-2.5-flash: http 503
+  gemini gemini-2.0-flash: http 404
+LLM analyst: scored 14 (headline, company) pair(s) with baidu/ernie-5.5-flash-preview:free.
 ```
 
 ## Signal scoreboard (last 30 days)
 
 ```
-=== Recent signals (last 15 of 926, 1-day horizon) ===
+=== Recent signals (last 15 of 925, 1-day horizon) ===
 date        symbol           sent   move%  hit  headline
-2026-11-27  TATASTEEL.NS    -0.90   +0.35  no   SEBI to look into Tata Steel–APL Apollo deal over minor
-2026-11-27  TATASTEEL.NS    -0.70   +0.35  no   SEBI summons APL Apollo officials over Tata Steel deal,
-2026-11-27  TATASTEEL.NS    -0.50   +0.35  no   Minority shareholders’ interest protection a key priori
-2026-11-27  TATASTEEL.NS    -0.50   +0.35  no   Tata Steel's APL Apollo deal draws investor backlash as
-2026-11-27  TATASTEEL.NS    -0.40   +0.35  no   India markets regulator examining Tata Steel-APL Apollo
-2026-11-27  TATASTEEL.NS    -0.40   +0.35  no   SEBI chief exclusive on APL Apollo-Tata Steel, says wil
-2026-11-27  TATASTEEL.NS    -0.35   +0.35  no   Sebi looking into Tata Steel-APL Apollo deal, says mino
-2026-11-27  TATASTEEL.NS    -0.30   +0.35  no   Enigma Investment’s Viraj Mehta avoids Tata Steel and A
-2026-11-27  TATASTEEL.NS    -0.30   +0.35  no   Tata Steel's APL Apollo deal is 'ugly' due to structura
-2026-11-27  TATASTEEL.NS    -0.30   +0.35  no   Tata Steel-Apollo deal tests India's reinforced corpora
-2026-11-27  TMPV.NS         -0.45   +1.71  no   S&P cuts Tata Motors PV rating to BBB-; JLR to BB+ on c
-2026-11-27  TMPV.NS         -0.40   +1.71  no   S&P downgrades Tata Motors PV on JLRs weak performance
-2026-11-27  VOLTAS.NS       -0.40   +0.73  no   Urban Company gains 2% on AC biz entry; Voltas, Blue St
-2026-11-27  ZYDUSLIFE.NS    -0.70   +0.51  no   Zydus Lifesciences shares decline 3% after USFDA issues
-2026-11-27  ZYDUSLIFE.NS    -0.50   +0.51  no   Zydus Life shares dip 3% on USFDA's CRL to new drug; MO
+2026-11-27  TATASTEEL.NS    -0.90   +0.80  no   SEBI to look into Tata Steel–APL Apollo deal over minor
+2026-11-27  TATASTEEL.NS    -0.70   +0.80  no   SEBI summons APL Apollo officials over Tata Steel deal,
+2026-11-27  TATASTEEL.NS    -0.50   +0.80  no   Minority shareholders’ interest protection a key priori
+2026-11-27  TATASTEEL.NS    -0.50   +0.80  no   Tata Steel's APL Apollo deal draws investor backlash as
+2026-11-27  TATASTEEL.NS    -0.40   +0.80  no   India markets regulator examining Tata Steel-APL Apollo
+2026-11-27  TATASTEEL.NS    -0.40   +0.80  no   SEBI chief exclusive on APL Apollo-Tata Steel, says wil
+2026-11-27  TATASTEEL.NS    -0.35   +0.80  no   Sebi looking into Tata Steel-APL Apollo deal, says mino
+2026-11-27  TATASTEEL.NS    -0.30   +0.80  no   Enigma Investment’s Viraj Mehta avoids Tata Steel and A
+2026-11-27  TATASTEEL.NS    -0.30   +0.80  no   Tata Steel's APL Apollo deal is 'ugly' due to structura
+2026-11-27  TATASTEEL.NS    -0.30   +0.80  no   Tata Steel-Apollo deal tests India's reinforced corpora
+2026-11-27  TMPV.NS         -0.45   +1.80  no   S&P cuts Tata Motors PV rating to BBB-; JLR to BB+ on c
+2026-11-27  TMPV.NS         -0.40   +1.80  no   S&P downgrades Tata Motors PV on JLRs weak performance
+2026-11-27  VOLTAS.NS       -0.40   +0.84  no   Urban Company gains 2% on AC biz entry; Voltas, Blue St
+2026-11-27  ZYDUSLIFE.NS    -0.70   +1.48  no   Zydus Lifesciences shares decline 3% after USFDA issues
+2026-11-27  ZYDUSLIFE.NS    -0.50   +1.48  no   Zydus Life shares dip 3% on USFDA's CRL to new drug; MO
 
 === Hit rate by horizon ===
 horizon                    n    raw%  excess%   ±95%   verdict
-1d                       926    54.8     51.7    4.6   no edge
-3d                       862    53.8     44.7    4.7   no edge
-5d                       794    54.9     43.5    4.9   no edge
+1d                       925    55.0     51.6    4.6   no edge
+3d                       860    53.8     44.7    4.7   no edge
+5d                       792    54.9     43.4    4.9   no edge
   raw%   = direction correct (inflated by market drift)
   excess% = beat NIFTY over the same window — baseline is a clean 50%
   ±95% is Bonferroni-widened for 9 simultaneous tests: at plain
@@ -178,25 +185,25 @@ horizon                    n    raw%  excess%   ±95%   verdict
 
 === 1-day split: after-hours vs in-session ===
 group                      n    raw%  excess%   ±95%   verdict
-after-hours              603    56.1     51.6    5.6   no edge
-in-session               323    52.3     52.0    7.7   no edge
+after-hours              602    56.5     51.7    5.6   no edge
+in-session               323    52.3     51.4    7.7   no edge
 
 === 1-day split: novel vs descriptive ===
 group                      n    raw%  excess%   ±95%   verdict
 descriptive              110    54.5     53.6   13.2   no edge
-novel                    816    54.8     51.5    4.9   no edge
+novel                    815    55.1     51.3    4.9   no edge
 
 === 1-day split: headline vs body mention ===
 group                      n    raw%  excess%   ±95%   verdict
-body mention             140    56.4     53.6   11.7   no edge
-headline                 786    54.5     51.4    4.9   no edge
+body mention             138    56.5     52.9   11.8   no edge
+headline                 787    54.8     51.3    4.9   no edge
 
 === By source (1-day, raw direction) ===
   CNBC TV18 Markets              86/157 (55%)
-  Business Standard Companies    52/105 (50%)
   NDTV Profit Latest             69/105 (66%)
-  BusinessLine Companies         55/103 (53%)
-  Economic Times Industry        43/89 (48%)
+  Business Standard Companies    52/104 (50%)
+  BusinessLine Companies         57/104 (55%)
+  Economic Times Industry        43/88 (49%)
   LiveMint Companies             41/75 (55%)
   LiveMint Markets               35/69 (51%)
   Economic Times Markets         31/48 (65%)
@@ -204,10 +211,10 @@ headline                 786    54.5     51.4    4.9   no edge
   The Hindu Business             22/39 (56%)
 
 === VADER vs LLM analyst (same pairs, 1-day) ===
-  VADER  1064/1919 (55%)
-  LLM    507/926 (55%)
+  VADER  1070/1922 (56%)
+  LLM    509/925 (55%)
 
-ML dataset: 14352 labelled (article, company) rows — see ROADMAP_ML.md for the phase gates.
+ML dataset: 14359 labelled (article, company) rows — see ROADMAP_ML.md for the phase gates.
 
 === ✅ verdict journal (5-day outcomes) ===
   2026-07-02  COALINDIA.NS     -6.95%  Coal India's SECL strengthens monsoon measures for
@@ -352,11 +359,11 @@ ML dataset: 14352 labelled (article, company) rows — see ROADMAP_ML.md for the
   2026-11-17  HDFCBANK.NS      +3.64%  Honasa Consumer, HDFC Bank: Two stock ideas by Shr
   2026-11-17  TATASTEEL.NS    -12.50%  Tata Steel eyes 50 MT capacity, to direct 75% cape
   2026-11-19  BEL.NS           +2.54%  114 Rafales, 6 submarines! Defence stocks HAL, BEL
-  2026-11-22  TATASTEEL.NS     -7.57%  Tata Steel to sell tubes, pipes business and Tata 
-  2026-11-25  CIPLA.NS         +1.72%  Cipla shares rise 3% after USFDA nod for asthma tr
-  2026-11-25  WIPRO.NS         +2.39%  BP hands over finance operations of 3,000 staff ac
-  2026-11-28  BPCL.NS          -1.93%  BPCL approves ₹1.27 lakh crore Andhra Refinery, ta
-  → 80/146 positive, avg -0.00%
+  2026-11-22  TATASTEEL.NS     -7.16%  Tata Steel to sell tubes, pipes business and Tata 
+  2026-11-25  CIPLA.NS         +2.23%  Cipla shares rise 3% after USFDA nod for asthma tr
+  2026-11-25  WIPRO.NS         +2.29%  BP hands over finance operations of 3,000 staff ac
+  2026-11-28  BPCL.NS          -1.85%  BPCL approves ₹1.27 lakh crore Andhra Refinery, ta
+  → 80/146 positive, avg +0.00%
 ```
 
 ## Bot account (self-trading)
@@ -364,9 +371,9 @@ ML dataset: 14352 labelled (article, company) rows — see ROADMAP_ML.md for the
 ```
 No pre-open plan for today — no entries. (Entries are queued by the 08:15 run; exits still run.)
 
-Bot equity: Rs 4,566.82 (-8.66% since start) — cash Rs 3,252.18, 2 position(s)
-  HINDZINC.NS       1 @ 546.26 -> 540.40 (-1.07%)
-  WIPRO.NS          4 @ 193.48 -> 193.56 (+0.04%)
+Bot equity: Rs 4,566.59 (-8.67% since start) — cash Rs 3,252.18, 2 position(s)
+  HINDZINC.NS       1 @ 546.26 -> 540.45 (-1.06%)
+  WIPRO.NS          4 @ 193.48 -> 193.49 (+0.00%)
 Record: 12/36 wins, avg -1.30% per trade
 Learned source trust — high: LiveMint Economy 1.40, Business Standard Economy 1.36, LiveMint Companies 1.12
                        low: The Hindu Business 0.93, Business Standard Finance 0.76, LiveMint Money 0.70
@@ -382,9 +389,9 @@ Alert written: 1 macro item(s)
 ## Sentiment export
 
 ```
-Exported 57 tickers to news_signal.json (window 7d, 473 scored pairs).
-  pipeline_ok=True data_through=2026-11-30T07:00:11+00:00 llm-scored 473/473 pairs (100%)
-  29 of 57 tickers are single-outlet or single-day (not corroborated — must not veto or sell).
-  most negative: ZYDUSLIFE.NS -0.70, BHEL.NS -0.50, NMDC.NS -0.50
+Exported 56 tickers to news_signal.json (window 7d, 479 scored pairs).
+  pipeline_ok=True data_through=2026-11-30T08:00:18+00:00 llm-scored 479/479 pairs (100%)
+  28 of 56 tickers are single-outlet or single-day (not corroborated — must not veto or sell).
+  most negative: ZYDUSLIFE.NS -0.70, NMDC.NS -0.50, DRREDDY.NS -0.40
   most positive: SIEMENS.NS +0.62, WIPRO.NS +0.62, BPCL.NS +0.61
 ```
