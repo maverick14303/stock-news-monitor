@@ -1,9 +1,9 @@
-# Stock digest — 2026-12-01 13:30
+# Stock digest — 2026-12-01 14:30
 
 ## Rescan history (tickers, noise, after-hours)
 
 ```
-Rescanning 158666 articles against 259 alias patterns...
+Rescanning 158740 articles against 259 alias patterns...
   ...2000
   ...4000
   ...6000
@@ -84,44 +84,44 @@ Rescanning 158666 articles against 259 alias patterns...
   ...156000
   ...158000
 
-Done. 158666 articles rescanned.
-  ticker-matched articles: 17014
-  flagged as noise:        9273
-  (article, company) pairs: 14427  — 0 awaiting LLM scoring
+Done. 158740 articles rescanned.
+  ticker-matched articles: 17025
+  flagged as noise:        9275
+  (article, company) pairs: 14440  — 0 awaiting LLM scoring
 ```
 
 ## News & signals
 
 ```
-[OK] Economic Times Markets: 50 entries, 1 new
-[OK] Economic Times Stocks: 50 entries, 0 new
-[OK] Economic Times Economy: 50 entries, 0 new
+[OK] Economic Times Markets: 50 entries, 3 new
+[OK] Economic Times Stocks: 50 entries, 1 new
+[OK] Economic Times Economy: 50 entries, 1 new
 [OK] Economic Times Industry: 50 entries, 2 new
-[OK] LiveMint Markets: 35 entries, 3 new
-[OK] LiveMint Companies: 35 entries, 3 new
-[OK] LiveMint Money: 35 entries, 1 new
+[OK] LiveMint Markets: 35 entries, 7 new
+[OK] LiveMint Companies: 35 entries, 1 new
+[OK] LiveMint Money: 35 entries, 2 new
 [OK] LiveMint Economy: 35 entries, 0 new
-[OK] BusinessLine Markets: 60 entries, 6 new
+[OK] BusinessLine Markets: 60 entries, 4 new
 [OK] BusinessLine Stock Markets: 60 entries, 0 new
-[OK] BusinessLine Companies: 60 entries, 4 new
-[OK] BusinessLine Economy: 60 entries, 2 new
+[OK] BusinessLine Companies: 60 entries, 3 new
+[OK] BusinessLine Economy: 60 entries, 1 new
 [OK] Business Standard Markets: 35 entries, 3 new
-[OK] Business Standard Companies: 35 entries, 7 new
-[OK] Business Standard Finance: 35 entries, 2 new
+[OK] Business Standard Companies: 35 entries, 8 new
+[OK] Business Standard Finance: 35 entries, 0 new
 [OK] Business Standard Economy: 35 entries, 0 new
-[OK] NDTV Profit Latest: 20 entries, 14 new
-[OK] TOI Business: 20 entries, 1 new
-[OK] The Hindu Business: 60 entries, 1 new
+[OK] NDTV Profit Latest: 20 entries, 15 new
+[OK] TOI Business: 20 entries, 2 new
+[OK] The Hindu Business: 60 entries, 0 new
 [OK] The Hindu Economy: 60 entries, 0 new
 [WARN] News18 Business: could not fetch (<unknown>:10:2: mismatched tag)
 [OK] CNBC TV18 Markets: 200 entries, 4 new
 [OK] Investing.com India Stocks: 10 entries, 10 new
-[OK] ET International: 50 entries, 0 new
-[OK] BBC Business: 51 entries, 2 new
-[OK] BBC World: 23 entries, 3 new
-[OK] Guardian Business: 40 entries, 3 new
-[OK] Al Jazeera: 25 entries, 1 new
-[OK] CNBC Top News: 30 entries, 0 new
+[OK] ET International: 50 entries, 1 new
+[OK] BBC Business: 52 entries, 1 new
+[OK] BBC World: 21 entries, 0 new
+[OK] Guardian Business: 40 entries, 0 new
+[OK] Al Jazeera: 25 entries, 2 new
+[OK] CNBC Top News: 30 entries, 3 new
 [OK] CNBC World Markets: 30 entries, 0 new
 [OK] MarketWatch Top: 10 entries, 0 new
 [OK] NYT Business: 48 entries, 0 new
@@ -130,58 +130,54 @@ Done. 158666 articles rescanned.
 [OK] DW Business: 20 entries, 0 new
 [OK] SCMP Business: 50 entries, 0 new
 
-74 new articles stored, 11 matched to tickers (2 flagged as tracker/listicle/index noise).
+75 new articles stored, 8 matched to tickers (2 flagged as tracker/listicle/index noise).
 
 === New signals ===
-[BULLISH] DABUR.NS  (+0.97)  Dabur completes merger of Sesa Care, scheme takes effect from today  — Business Standard Companies
-[BULLISH] TMCV.NS,TMPV.NS  (+0.93)  Tata Motors commercial vehicle sales rise 18% to 42,028 units in November  — Business Standard Companies
-[BULLISH] M&M.NS  (+0.86)  Mahindra sales rise 14% to 105k units in Nov, SUV sales reach 56,424 units  — Business Standard Companies
-[BULLISH] MARUTI.NS  (+0.75)  Maruti Suzuki down 3% from day's high after posting 2.8% rise in Nov sales  — Business Standard Markets
-[BULLISH] SBIN.NS  (+0.74)  RBI asks state-run refiners to source half of dollar needs from state banks, source says  — Economic Times Industry
-[BULLISH] TMPV.NS  (+0.60)  Tata Group stocks rally up to 13% as Tata Sons moves towards stock market listing  — BusinessLine Markets
-[BULLISH] M&M.NS  (+0.60)  M&M Clocks 14% Rise In November Auto Sales; Exports Climb 55%  — NDTV Profit Latest
-[BULLISH] ASHOKLEY.NS  (+0.53)  Ashok Leyland bags order to supply 124 blast-protected armoured vehicles to armed forces  — BusinessLine Companies
-[BULLISH] UNITDSPR.NS  (+0.42)  Radico Khaitan, United Spirits, Tilaknagar: Delhi's Liquor Policy Reset May Change The Game After 10 Years  — NDTV Profit Latest
-[neutral] DRREDDY.NS,ZYDUSLIFE.NS  (-0.06)  These pharma stocks are bucking the trend in a weak market: What’s triggering the rally?  — CNBC TV18 Markets
-[neutral] LT.NS  (-0.18)  L&T bags ₹10,000-15,000 cr orders from GRSE for two Navy next-gen corvettes  — Business Standard Companies
+[BULLISH] MARUTI.NS  (+0.78)  Maruti Suzuki reports 3% rise in total sales to 235,478 units in November  — Business Standard Companies
+[BULLISH] TVSMOTOR.NS  (+0.77)  TVS Motor Company November Sales: Total Dispatches Rise 12% YoY To 5.81 Lakh Units; EV Sales Jump 54%  — NDTV Profit Latest
+[BULLISH] ASHOKLEY.NS  (+0.62)  Ashok Leyland bags order for 124 blast-protected armoured vehicles  — Business Standard Companies
+[BULLISH] TMCV.NS,TMPV.NS  (+0.60)  Tata Motors commercial vehicle sales rise 18% to 42,028 units in November  — BusinessLine Companies
+[BULLISH] MARUTI.NS  (+0.38)  Maruti Suzuki November Sales: Domestic Volumes Rise 11%, But Exports Crash 23%  — NDTV Profit Latest
+[BEARISH] TVSMOTOR.NS  (-0.48)  TVS Motor shares slide 6% as November sales fall short of poll estimate  — CNBC TV18 Markets
+[BEARISH] INDIGO.NS  (-0.60)  IndiGo In Focus: Domestic Air Traffic Slumps 7.4% In November  — NDTV Profit Latest
 ```
 
 ## LLM analyst (per-ticker)
 
 ```
-LLM analyst: queued 13 pair(s) — 13 newest-first, 0 gradeable backlog (28d..1d, headline mentions).
-  gemini gemini-2.5-flash: http 503
-  gemini gemini-2.0-flash: http 404
-LLM analyst: scored 13 (headline, company) pair(s) with baidu/ernie-5.5-flash-preview:free.
-  novel & strong — LT.NS +0.70: L&T bags ₹10,000-15,000 cr orders from GRSE for two Navy next-gen
+LLM analyst: queued 8 pair(s) — 8 newest-first, 0 gradeable backlog (28d..1d, headline mentions).
+LLM analyst: scored 8 (headline, company) pair(s) with google/gemini-2.5-flash.
+  novel & strong — ASHOKLEY.NS +0.70: Ashok Leyland bags order for 124 blast-protected armoured vehicle
+  novel & strong — TVSMOTOR.NS +0.60: TVS Motor Company November Sales: Total Dispatches Rise 12% YoY T
+  novel & strong — INDIGO.NS -0.70: IndiGo In Focus: Domestic Air Traffic Slumps 7.4% In November
 ```
 
 ## Signal scoreboard (last 30 days)
 
 ```
-=== Recent signals (last 15 of 925, 1-day horizon) ===
+=== Recent signals (last 15 of 923, 1-day horizon) ===
 date        symbol           sent   move%  hit  headline
-2026-11-27  ULTRACEMCO.NS   +0.40   +1.90  YES  Cement companies expect higher H2 growth on housing, in
-2026-11-27  VEDL.NS         +0.50   -0.64  no   Vedanta Resources profit jumps nearly four fold to $2,1
-2026-11-27  VEDL.NS         +0.70   -0.64  no   Vedanta Resources profit jumps nearly fourfold to $2,13
+2026-11-27  VEDL.NS         +0.70   -0.87  no   Vedanta Resources profit jumps nearly fourfold to $2,13
 2026-11-27  VOLTAS.NS       -0.40   -1.93  YES  Urban Company gains 2% on AC biz entry; Voltas, Blue St
 2026-11-27  ZYDUSLIFE.NS    -0.70   +1.77  no   Zydus Lifesciences shares decline 3% after USFDA issues
 2026-11-27  ZYDUSLIFE.NS    -0.50   +1.77  no   Zydus Life shares dip 3% on USFDA's CRL to new drug; MO
-2026-11-30  COALINDIA.NS    +0.40   +1.37  YES  Coal India enters the race for Actis-owned BluPine Ener
-2026-11-30  COFORGE.NS      +0.50   -1.96  no   MSCI Rejig today: Find out how much inflows are Coforge
-2026-11-30  ICICIBANK.NS    +0.50   -2.11  no   Gold, ICICI Bank, India exposure: Chris Wood's market p
-2026-11-30  LICI.NS         +0.50   +0.77  YES  MSCI Rejig today: Find out how much inflows are Coforge
-2026-11-30  PAYTM.NS        +0.50   -1.57  no   MSCI Rejig today: Find out how much inflows are Coforge
-2026-11-30  TATASTEEL.NS    -0.50   -0.78  YES  APL Apollo shares gain 5% on Tata Steel deal rejig; HSB
-2026-11-30  TATASTEEL.NS    -0.50   -0.78  YES  Shareholder concerns may force Tata Steel to restructur
-2026-11-30  TATASTEEL.NS    -0.40   -0.78  YES  Tata Steel’s APL Apollo Tubes Deal Prompts HSBC To Down
-2026-11-30  TATASTEEL.NS    -0.30   -0.78  YES  Chola Securities prefers APL Apollo, awaits clarity on 
+2026-11-30  COALINDIA.NS    +0.40   +1.27  YES  Coal India enters the race for Actis-owned BluPine Ener
+2026-11-30  COFORGE.NS      +0.50   -1.51  no   MSCI Rejig today: Find out how much inflows are Coforge
+2026-11-30  ICICIBANK.NS    +0.50   -2.12  no   Gold, ICICI Bank, India exposure: Chris Wood's market p
+2026-11-30  LICI.NS         +0.50   +0.43  YES  MSCI Rejig today: Find out how much inflows are Coforge
+2026-11-30  PAYTM.NS        +0.50   -1.36  no   MSCI Rejig today: Find out how much inflows are Coforge
+2026-11-30  TATASTEEL.NS    -0.50   -0.93  YES  APL Apollo shares gain 5% on Tata Steel deal rejig; HSB
+2026-11-30  TATASTEEL.NS    -0.50   -0.93  YES  Shareholder concerns may force Tata Steel to restructur
+2026-11-30  TATASTEEL.NS    -0.40   -0.93  YES  Tata Steel’s APL Apollo Tubes Deal Prompts HSBC To Down
+2026-11-30  TATASTEEL.NS    -0.30   -0.93  YES  Chola Securities prefers APL Apollo, awaits clarity on 
+2026-11-30  ZYDUSLIFE.NS    -0.30   +1.61  no   Zydus Lifesciences’ US ambition faces a clearance test 
+2026-11-30  ZYDUSLIFE.NS    +0.50   +1.61  YES  Zydus Life to buy Swiss drugmaker Sintetica in a deal w
 
 === Hit rate by horizon ===
 horizon                    n    raw%  excess%   ±95%   verdict
-1d                       925    54.8     51.2    4.6   no edge
-3d                       856    51.8     43.0    4.7   no edge
-5d                       794    53.0     43.3    4.9   no edge
+1d                       923    54.7     51.7    4.6   no edge
+3d                       852    51.5     43.0    4.7   no edge
+5d                       801    52.7     43.3    4.9   no edge
   raw%   = direction correct (inflated by market drift)
   excess% = beat NIFTY over the same window — baseline is a clean 50%
   ±95% is Bonferroni-widened for 9 simultaneous tests: at plain
@@ -190,36 +186,36 @@ horizon                    n    raw%  excess%   ±95%   verdict
 
 === 1-day split: after-hours vs in-session ===
 group                      n    raw%  excess%   ±95%   verdict
-after-hours              593    55.6     51.3    5.7   no edge
-in-session               332    53.3     51.2    7.6   no edge
+after-hours              589    55.5     51.3    5.7   no edge
+in-session               334    53.3     52.4    7.6   no edge
 
 === 1-day split: novel vs descriptive ===
 group                      n    raw%  excess%   ±95%   verdict
-descriptive              114    57.9     53.5   13.0   no edge
-novel                    811    54.4     50.9    4.9   no edge
+descriptive              115    57.4     53.9   12.9   no edge
+novel                    808    54.3     51.4    4.9   no edge
 
 === 1-day split: headline vs body mention ===
 group                      n    raw%  excess%   ±95%   verdict
-body mention             132    56.1     52.3   12.1   no edge
-headline                 793    54.6     51.1    4.9   no edge
+body mention             131    55.7     52.7   12.1   no edge
+headline                 792    54.5     51.5    4.9   no edge
 
 === By source (1-day, raw direction) ===
-  CNBC TV18 Markets              88/162 (54%)
-  NDTV Profit Latest             72/109 (66%)
-  BusinessLine Companies         57/105 (54%)
+  CNBC TV18 Markets              89/162 (55%)
+  NDTV Profit Latest             71/107 (66%)
+  BusinessLine Companies         54/103 (52%)
   Business Standard Companies    48/99 (48%)
-  Economic Times Industry        42/86 (49%)
+  Economic Times Industry        43/87 (49%)
   LiveMint Companies             42/76 (55%)
-  LiveMint Markets               35/69 (51%)
+  LiveMint Markets               35/70 (50%)
   Economic Times Markets         24/42 (57%)
   Business Standard Markets      20/41 (49%)
   The Hindu Business             23/38 (61%)
 
 === VADER vs LLM analyst (same pairs, 1-day) ===
-  VADER  1076/1957 (55%)
-  LLM    507/925 (55%)
+  VADER  1075/1960 (55%)
+  LLM    505/923 (55%)
 
-ML dataset: 14460 labelled (article, company) rows — see ROADMAP_ML.md for the phase gates.
+ML dataset: 14466 labelled (article, company) rows — see ROADMAP_ML.md for the phase gates.
 
 === ✅ verdict journal (5-day outcomes) ===
   2026-07-02  COALINDIA.NS     -6.95%  Coal India's SECL strengthens monsoon measures for
@@ -365,10 +361,10 @@ ML dataset: 14460 labelled (article, company) rows — see ROADMAP_ML.md for the
   2026-11-17  TATASTEEL.NS    -12.50%  Tata Steel eyes 50 MT capacity, to direct 75% cape
   2026-11-19  BEL.NS           +2.54%  114 Rafales, 6 submarines! Defence stocks HAL, BEL
   2026-11-22  TATASTEEL.NS     -6.88%  Tata Steel to sell tubes, pipes business and Tata 
-  2026-11-25  CIPLA.NS         +1.73%  Cipla shares rise 3% after USFDA nod for asthma tr
-  2026-11-25  WIPRO.NS         +2.75%  BP hands over finance operations of 3,000 staff ac
-  2026-11-28  BPCL.NS          -1.18%  BPCL approves ₹1.27 lakh crore Andhra Refinery, ta
-  → 80/146 positive, avg +0.01%
+  2026-11-25  CIPLA.NS         +2.18%  Cipla shares rise 3% after USFDA nod for asthma tr
+  2026-11-25  WIPRO.NS         +3.59%  BP hands over finance operations of 3,000 staff ac
+  2026-11-28  BPCL.NS          -1.15%  BPCL approves ₹1.27 lakh crore Andhra Refinery, ta
+  → 80/146 positive, avg +0.02%
 ```
 
 ## Bot account (self-trading)
@@ -376,9 +372,9 @@ ML dataset: 14460 labelled (article, company) rows — see ROADMAP_ML.md for the
 ```
 Today's plan is already done — exits checked, holding.
 
-Bot equity: Rs 4,575.06 (-8.50% since start) — cash Rs 3,252.18, 2 position(s)
-  HINDZINC.NS       1 @ 546.26 -> 546.00 (-0.05%)
-  WIPRO.NS          4 @ 193.48 -> 194.22 (+0.38%)
+Bot equity: Rs 4,578.71 (-8.43% since start) — cash Rs 3,252.18, 2 position(s)
+  HINDZINC.NS       1 @ 546.26 -> 543.05 (-0.59%)
+  WIPRO.NS          4 @ 193.48 -> 195.87 (+1.23%)
 Record: 12/36 wins, avg -1.30% per trade
 Learned source trust — high: LiveMint Economy 1.40, Business Standard Economy 1.36, LiveMint Companies 1.12
                        low: The Hindu Business 0.93, Business Standard Finance 0.76, LiveMint Money 0.70
@@ -388,14 +384,14 @@ Learned sector weights: {"metals": 0.83, "consumer": 0.789, "energy": 0.606, "it
 ## Alert scan
 
 ```
-Alert written: 2 buy idea(s), 3 macro item(s)
+Alert written: 3 buy idea(s), 1 macro item(s)
 ```
 
 ## Sentiment export
 
 ```
-Exported 62 tickers to news_signal.json (window 7d, 518 scored pairs).
-  pipeline_ok=True data_through=2026-12-01T08:00:10+00:00 llm-scored 518/518 pairs (100%)
+Exported 62 tickers to news_signal.json (window 7d, 523 scored pairs).
+  pipeline_ok=True data_through=2026-12-01T08:50:25+00:00 llm-scored 523/523 pairs (100%)
   33 of 62 tickers are single-outlet or single-day (not corroborated — must not veto or sell).
   most negative: NMDC.NS -0.50, BAJAJ-AUTO.NS -0.34, HDFCBANK.NS -0.33
   most positive: LT.NS +0.66, SIEMENS.NS +0.62, WIPRO.NS +0.62
