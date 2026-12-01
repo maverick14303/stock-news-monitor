@@ -1096,16 +1096,8 @@
     "pharma": 0.846,
     "infra": 1.014
   },
-  "pending": [
-    {
-      "symbol": "ZYDUSLIFE.NS",
-      "score": 0.761,
-      "title": "Zydus Lifesciences to acquire Swiss drugmaker Sintetica for \u20b92,100 cr",
-      "source": "Business Standard Companies",
-      "queued": "2026-12-01"
-    }
-  ],
+  "pending": [],
   "epoch_start": "2026-07-29T20:56:19.417106+00:00",
   "epoch_note": "Clean epoch. Every fill from here is inside NSE session hours at an obtainable price. Prior history: bot_portfolio_invalid.json (see LESSONS.md L5).",
-  "traded_day": "2026-11-27"
+  "traded_day": "2026-12-01"
 }
