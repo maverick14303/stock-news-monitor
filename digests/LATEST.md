@@ -1,9 +1,9 @@
-# Stock digest — 2026-12-07 08:30
+# Stock digest — 2026-12-07 09:30
 
 ## Rescan history (tickers, noise, after-hours)
 
 ```
-Rescanning 163547 articles against 259 alias patterns...
+Rescanning 163686 articles against 259 alias patterns...
   ...2000
   ...4000
   ...6000
@@ -86,94 +86,94 @@ Rescanning 163547 articles against 259 alias patterns...
   ...160000
   ...162000
 
-Done. 163547 articles rescanned.
-  ticker-matched articles: 17482
-  flagged as noise:        9583
-  (article, company) pairs: 14790  — 0 awaiting LLM scoring
+Done. 163686 articles rescanned.
+  ticker-matched articles: 17488
+  flagged as noise:        9593
+  (article, company) pairs: 14795  — 0 awaiting LLM scoring
 ```
 
 ## News & signals
 
 ```
-[OK] Economic Times Markets: 50 entries, 10 new
+[OK] Economic Times Markets: 50 entries, 2 new
 [OK] Economic Times Stocks: 50 entries, 0 new
 [OK] Economic Times Economy: 50 entries, 0 new
 [OK] Economic Times Industry: 50 entries, 0 new
-[OK] LiveMint Markets: 35 entries, 15 new
-[OK] LiveMint Companies: 35 entries, 3 new
-[OK] LiveMint Money: 35 entries, 2 new
+[OK] LiveMint Markets: 35 entries, 2 new
+[OK] LiveMint Companies: 35 entries, 2 new
+[OK] LiveMint Money: 35 entries, 1 new
 [OK] LiveMint Economy: 35 entries, 0 new
-[OK] BusinessLine Markets: 60 entries, 6 new
+[OK] BusinessLine Markets: 60 entries, 3 new
 [OK] BusinessLine Stock Markets: 60 entries, 0 new
-[OK] BusinessLine Companies: 60 entries, 0 new
-[OK] BusinessLine Economy: 60 entries, 0 new
+[OK] BusinessLine Companies: 60 entries, 1 new
+[OK] BusinessLine Economy: 60 entries, 1 new
 [WARN] Business Standard Markets: could not fetch (<unknown>:10:2: mismatched tag)
 [WARN] Business Standard Companies: could not fetch (<unknown>:10:2: mismatched tag)
 [WARN] Business Standard Finance: could not fetch (<unknown>:10:2: mismatched tag)
 [WARN] Business Standard Economy: could not fetch (<unknown>:10:2: mismatched tag)
-[OK] NDTV Profit Latest: 20 entries, 20 new
-[OK] TOI Business: 20 entries, 8 new
-[OK] The Hindu Business: 60 entries, 3 new
+[OK] NDTV Profit Latest: 20 entries, 0 new
+[OK] TOI Business: 20 entries, 1 new
+[OK] The Hindu Business: 60 entries, 0 new
 [OK] The Hindu Economy: 60 entries, 0 new
 [WARN] News18 Business: could not fetch (<unknown>:10:2: mismatched tag)
-[OK] CNBC TV18 Markets: 200 entries, 15 new
+[OK] CNBC TV18 Markets: 200 entries, 5 new
 [OK] Investing.com India Stocks: 10 entries, 10 new
-[OK] ET International: 50 entries, 5 new
-[OK] BBC Business: 55 entries, 5 new
-[OK] BBC World: 37 entries, 6 new
-[OK] Guardian Business: 40 entries, 2 new
-[OK] Al Jazeera: 25 entries, 17 new
-[OK] CNBC Top News: 30 entries, 4 new
+[OK] ET International: 50 entries, 2 new
+[OK] BBC Business: 55 entries, 0 new
+[OK] BBC World: 36 entries, 2 new
+[OK] Guardian Business: 40 entries, 0 new
+[OK] Al Jazeera: 25 entries, 5 new
+[OK] CNBC Top News: 30 entries, 1 new
 [OK] CNBC World Markets: 30 entries, 0 new
-[OK] MarketWatch Top: 10 entries, 1 new
+[OK] MarketWatch Top: 10 entries, 0 new
 [OK] NYT Business: 50 entries, 0 new
 [WARN] Yahoo Finance: could not fetch (<unknown>:53:4: mismatched tag)
-[OK] OilPrice: 15 entries, 1 new
+[OK] OilPrice: 15 entries, 0 new
 [OK] DW Business: 20 entries, 0 new
-[OK] SCMP Business: 50 entries, 6 new
+[OK] SCMP Business: 50 entries, 3 new
 
-139 new articles stored, 6 matched to tickers (10 flagged as tracker/listicle/index noise).
+41 new articles stored, 4 matched to tickers (1 flagged as tracker/listicle/index noise).
 
 === New signals ===
-[BULLISH] NESTLEIND.NS  (+0.94) [off-hours] GTA 6 frenzy gets India Inc into the game  — TOI Business
-[BULLISH] BHARTIARTL.NS  (+0.77) [off-hours] Machine SIMs drive 67% of mobile connection growth  — TOI Business
-[BULLISH] SBIN.NS  (+0.46) [off-hours] Gujarat Victory Forgings IPO opens December 7: Should you subscribe? Check price band, dates and more  — CNBC TV18 Markets
-[BEARISH] ADANIPORTS.NS,DRREDDY.NS  (-0.57) [off-hours] Stocks in focus today: Aether, BASF, Acme Solar, Adani Ports, Dr Reddy’s Lab, Zydus, Brookfield REIT and more  — BusinessLine Markets
+[BULLISH] RELIANCE.NS  (+0.95) [off-hours] Reliance Industries share price can rise 32% led by O2C, Jio, Goldman Sachs projects  — CNBC TV18 Markets
+[neutral] CUMMINSIND.NS  (+0.00)  Form 4 Chronoscale Corp: Wes Cummins (Director) For: 27 November  — Investing.com India Stocks
+[neutral] CUMMINSIND.NS  (+0.00)  ChronoScale Holdings director Wes Cummins buys $994,200 in stock  — Investing.com India Stocks
+[BEARISH] ADANIENT.NS  (-0.36)  Adani Enterprises to raise ₹1,000 cr via NCDs, 75% of proceeds to go towards debt repayment  — BusinessLine Companies
 ```
 
 ## LLM analyst (per-ticker)
 
 ```
-LLM analyst: queued 5 pair(s) — 5 newest-first, 0 gradeable backlog (28d..1d, headline mentions).
-LLM analyst: scored 5 (headline, company) pair(s) with google/gemini-2.5-flash.
+LLM analyst: queued 4 pair(s) — 4 newest-first, 0 gradeable backlog (28d..1d, headline mentions).
+LLM analyst: scored 4 (headline, company) pair(s) with google/gemini-2.5-flash.
 ```
 
 ## Signal scoreboard (last 30 days)
 
 ```
-=== Recent signals (last 15 of 708, 1-day horizon) ===
+=== Recent signals (last 15 of 734, 1-day horizon) ===
 date        symbol           sent   move%  hit  headline
-2026-12-02  TATASTEEL.NS    +0.30   -0.25  no   Tata Steel's revised APL Apollo deal defensible amid pu
-2026-12-02  TATASTEEL.NS    +0.30   -0.25  no   Tata Steel's reworked APL Apollo deal wins proxy advise
-2026-12-02  THERMAX.NS      +0.40   +5.02  YES  Broker’s Call: Thermax (Buy)
-2026-12-02  VEDL.NS         -0.40   +0.15  no   Two top execs leave Vedanta’s US company CopperTech aft
-2026-12-02  VOLTAS.NS       +0.40   +2.27  YES  Buy Your AC Before New Year? Voltas To Hike Prices By U
-2026-12-03  ADANIPORTS.NS   +0.30   -0.25  no   Adani Group's Mumbai Push Draws CLSA's Attention; Adani
-2026-12-03  AUROPHARMA.NS   +0.40   +1.24  YES  Aurobindo Pharma arm receives US FDA report for Andhra 
-2026-12-03  BHARATFORG.NS   +0.80   -1.42  no   Bharat Forge shares jump as North American truck orders
-2026-12-03  BHARTIARTL.NS   -0.40   -0.24  YES  Bharti Airtel sees biggest active user decline in 11 mo
-2026-12-03  CROMPTON.NS     -0.60   -0.81  YES  Crompton Greaves Consumer Electricals: Who is Kaleeswar
-2026-12-03  FEDERALBNK.NS   -0.30   +1.98  no   DCB Bank, South Indian Bank, peers shares see sharp fal
-2026-12-03  ITC.NS          +0.50   +1.05  YES  Happiest Minds Jumps 13% On CCI Nod For ITC Infotech De
-2026-12-03  ITC.NS          +0.50   +1.05  YES  Happiest Minds shares jump 13% as CCI clears ITC Infote
-2026-12-03  RELIANCE.NS     -0.30   +0.44  no   Reliance Industries Faces Three Target Price Cuts In Tw
-2026-12-03  TECHM.NS        +0.30   +2.00  YES  Tech Mahindra to deploy Google’s Gemini AI across 50,00
+2026-12-04  IDFCFIRSTB.NS   +0.30   -0.40  no   IDFC First Bank to raise ₹ 7,500 crore
+2026-12-04  IDFCFIRSTB.NS   +0.50   -0.40  no   IDFC First Bank’s ₹7,000-crore fundraising to be led by
+2026-12-04  IDFCFIRSTB.NS   +0.60   -0.40  no   IDFC First Bank raises ₹7,500 crore through preferentia
+2026-12-04  IREDA.NS        +0.50   -1.10  no   IREDA board approves Rs 2,994 cr fundraise via QIP
+2026-12-04  MANAPPURAM.NS   +0.30   +2.30  YES  Motilal Oswal sees limited market impact from 50-bps RB
+2026-12-04  MANAPPURAM.NS   +0.30   +2.30  YES  Motilal Oswal’s Siddhartha Khemka prefers Manappuram Fi
+2026-12-04  NYKAA.NS        +0.50   +1.82  YES  Nykaa Pink Friday Sale draws half a million new custome
+2026-12-04  PAYTM.NS        -0.50   +0.93  no   RBI's 50 bps rate hike impact: Will fintech lenders fac
+2026-12-04  POLICYBZR.NS    -0.50   +0.49  no   RBI's 50 bps rate hike impact: Will fintech lenders fac
+2026-12-04  RELIANCE.NS     +0.40   -1.03  no   Reliance Industries set for breakout in returns after a
+2026-12-04  RELIANCE.NS     +0.40   -1.03  no   Reliance promoter entities buy ₹1,360 crore worth of sh
+2026-12-04  SBIN.NS         +0.50   +0.02  YES  IREDA secures $100 million ECB facility from SBI
+2026-12-04  TMPV.NS         +0.50   -0.15  no   CV retail rises 14% in November; Tata Motors’ electric 
+2026-12-04  TVSMOTOR.NS     +0.50   +0.56  YES  TVS Motor to double Indonesia manufacturing capacity to
+2026-12-04  ZYDUSLIFE.NS    +0.90   +0.07  YES  Zydus Lifesciences' Ahmedabad plant clears USFDA inspec
 
 === Hit rate by horizon ===
 horizon                    n    raw%  excess%   ±95%   verdict
-1d                       708    51.4     52.0    5.2   no edge
-3d                       670    48.4     48.2    5.4   no edge
-5d                       590    47.6     46.8    5.7   no edge
+1d                       734    51.1     51.2    5.1   no edge
+3d                       698    48.6     47.7    5.2   no edge
+5d                       616    48.2     47.7    5.6   no edge
   raw%   = direction correct (inflated by market drift)
   excess% = beat NIFTY over the same window — baseline is a clean 50%
   ±95% is Bonferroni-widened for 9 simultaneous tests: at plain
@@ -182,36 +182,36 @@ horizon                    n    raw%  excess%   ±95%   verdict
 
 === 1-day split: after-hours vs in-session ===
 group                      n    raw%  excess%   ±95%   verdict
-after-hours              431    53.4     51.3    6.7   no edge
-in-session               277    48.4     53.1    8.3   no edge
+after-hours              443    53.5     51.0    6.6   no edge
+in-session               291    47.4     51.5    8.1   no edge
 
 === 1-day split: novel vs descriptive ===
 group                      n    raw%  excess%   ±95%   verdict
-descriptive              108    56.5     60.2   13.1   no edge
-novel                    600    50.5     50.5    5.7   no edge
+descriptive              110    55.5     59.1   13.0   no edge
+novel                    624    50.3     49.8    5.6   no edge
 
 === 1-day split: headline vs body mention ===
 group                      n    raw%  excess%   ±95%   verdict
-body mention              96    51.0     52.1   14.1   no edge
-headline                 612    51.5     52.0    5.6   no edge
+body mention             100    49.0     50.0   13.9   no edge
+headline                 634    51.4     51.4    5.5   no edge
 
 === By source (1-day, raw direction) ===
-  CNBC TV18 Markets              74/144 (51%)
-  BusinessLine Companies         43/91 (47%)
-  NDTV Profit Latest             54/84 (64%)
+  CNBC TV18 Markets              77/152 (51%)
+  BusinessLine Companies         48/98 (49%)
+  NDTV Profit Latest             55/86 (64%)
   Business Standard Companies    33/73 (45%)
-  LiveMint Markets               31/60 (52%)
+  LiveMint Markets               32/63 (51%)
   LiveMint Companies             32/57 (56%)
   Economic Times Industry        19/48 (40%)
-  The Hindu Business             13/31 (42%)
-  BusinessLine Markets           23/30 (77%)
+  The Hindu Business             14/33 (42%)
+  BusinessLine Markets           23/31 (74%)
   Business Standard Markets      14/29 (48%)
 
 === VADER vs LLM analyst (same pairs, 1-day) ===
-  VADER  759/1532 (50%)
-  LLM    364/708 (51%)
+  VADER  793/1603 (49%)
+  LLM    375/734 (51%)
 
-ML dataset: 14788 labelled (article, company) rows — see ROADMAP_ML.md for the phase gates.
+ML dataset: 14883 labelled (article, company) rows — see ROADMAP_ML.md for the phase gates.
 
 === ✅ verdict journal (5-day outcomes) ===
   2026-07-02  COALINDIA.NS     -6.95%  Coal India's SECL strengthens monsoon measures for
@@ -360,37 +360,37 @@ ML dataset: 14788 labelled (article, company) rows — see ROADMAP_ML.md for the
   2026-11-25  CIPLA.NS         +0.02%  Cipla shares rise 3% after USFDA nod for asthma tr
   2026-11-25  WIPRO.NS         +2.10%  BP hands over finance operations of 3,000 staff ac
   2026-11-28  BPCL.NS          -5.23%  BPCL approves ₹1.27 lakh crore Andhra Refinery, ta
-  2026-11-30  ZYDUSLIFE.NS     +0.90%  Zydus Lifesciences to acquire Swiss drugmaker Sint
-  2026-11-30  ITC.NS           -2.70%  BAT sells remaining 6.28% stake in ITC Hotels via 
-  2026-12-01  ASHOKLEY.NS      -0.46%  Ashok Leyland bags order for 124 blast-protected a
-  2026-12-01  TATASTEEL.NS     -2.32%  Shareholder pressure forces Tata Steel to redraw A
-  → 81/150 positive, avg -0.06%
+  2026-11-30  ZYDUSLIFE.NS     +0.97%  Zydus Lifesciences to acquire Swiss drugmaker Sint
+  2026-11-30  ITC.NS           -2.74%  BAT sells remaining 6.28% stake in ITC Hotels via 
+  2026-12-01  ASHOKLEY.NS      -1.07%  Ashok Leyland bags order for 124 blast-protected a
+  2026-12-01  TATASTEEL.NS     -2.49%  Shareholder pressure forces Tata Steel to redraw A
+  → 81/150 positive, avg -0.07%
 ```
 
 ## Bot account (self-trading)
 
 ```
-Pre-open scan: no candidate cleared the bar in the overnight news.
+No pre-open plan for today — no entries. (Entries are queued by the 08:15 run; exits still run.)
 
-Bot equity: Rs 4,570.34 (-8.59% since start) — cash Rs 3,788.38, 1 position(s)
-  WIPRO.NS          4 @ 193.48 -> 195.49 (+1.04%)
+Bot equity: Rs 4,590.86 (-8.18% since start) — cash Rs 3,788.38, 1 position(s)
+  WIPRO.NS          4 @ 193.48 -> 200.62 (+3.69%)
 Record: 12/37 wins, avg -1.31% per trade
 Learned source trust — high: LiveMint Economy 1.40, Business Standard Economy 1.36, LiveMint Companies 1.11
-                       low: The Hindu Business 0.95, Business Standard Finance 0.80, LiveMint Money 0.70
+                       low: LiveMint Markets 0.94, Business Standard Finance 0.80, LiveMint Money 0.67
 Learned sector weights: {"metals": 0.764, "consumer": 0.789, "energy": 0.606, "it": 0.92, "fmcg": 0.932, "financials": 0.831, "pharma": 0.846, "infra": 1.014}
 ```
 
 ## Alert scan
 
 ```
-Alert written: 2 macro item(s)
+Alert written: 4 macro item(s)
 ```
 
 ## Sentiment export
 
 ```
-Exported 64 tickers to news_signal.json (window 7d, 499 scored pairs).
-  pipeline_ok=True data_through=2026-12-07T03:00:09+00:00 llm-scored 499/499 pairs (100%)
+Exported 64 tickers to news_signal.json (window 7d, 497 scored pairs).
+  pipeline_ok=True data_through=2026-12-07T04:00:21+00:00 llm-scored 497/497 pairs (100%)
   40 of 64 tickers are single-outlet or single-day (not corroborated — must not veto or sell).
   most negative: CROMPTON.NS -0.60, VEDL.NS -0.40, BAJFINANCE.NS -0.39
   most positive: ZYDUSLIFE.NS +0.81, BHARATFORG.NS +0.80, TATACONSUM.NS +0.70
