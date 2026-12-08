@@ -1,9 +1,9 @@
-# Stock digest — 2026-12-08 14:30
+# Stock digest — 2026-12-08 15:30
 
 ## Rescan history (tickers, noise, after-hours)
 
 ```
-Rescanning 164927 articles against 259 alias patterns...
+Rescanning 164994 articles against 259 alias patterns...
   ...2000
   ...4000
   ...6000
@@ -87,69 +87,71 @@ Rescanning 164927 articles against 259 alias patterns...
   ...162000
   ...164000
 
-Done. 164927 articles rescanned.
-  ticker-matched articles: 17619
+Done. 164994 articles rescanned.
+  ticker-matched articles: 17626
   flagged as noise:        9635
-  (article, company) pairs: 14951  — 0 awaiting LLM scoring
+  (article, company) pairs: 14960  — 0 awaiting LLM scoring
 ```
 
 ## News & signals
 
 ```
-[OK] Economic Times Markets: 50 entries, 0 new
+[OK] Economic Times Markets: 50 entries, 1 new
 [OK] Economic Times Stocks: 50 entries, 0 new
 [OK] Economic Times Economy: 50 entries, 0 new
 [OK] Economic Times Industry: 50 entries, 2 new
-[OK] LiveMint Markets: 35 entries, 6 new
-[OK] LiveMint Companies: 35 entries, 4 new
+[OK] LiveMint Markets: 35 entries, 2 new
+[OK] LiveMint Companies: 35 entries, 1 new
 [OK] LiveMint Money: 35 entries, 2 new
 [OK] LiveMint Economy: 35 entries, 0 new
-[OK] BusinessLine Markets: 60 entries, 6 new
+[OK] BusinessLine Markets: 60 entries, 2 new
 [OK] BusinessLine Stock Markets: 60 entries, 0 new
-[OK] BusinessLine Companies: 60 entries, 1 new
+[OK] BusinessLine Companies: 60 entries, 4 new
 [OK] BusinessLine Economy: 60 entries, 2 new
 [WARN] Business Standard Markets: could not fetch (<unknown>:10:2: mismatched tag)
 [WARN] Business Standard Companies: could not fetch (<unknown>:10:2: mismatched tag)
 [WARN] Business Standard Finance: could not fetch (<unknown>:10:2: mismatched tag)
 [WARN] Business Standard Economy: could not fetch (<unknown>:10:2: mismatched tag)
 [OK] NDTV Profit Latest: 20 entries, 19 new
-[OK] TOI Business: 20 entries, 1 new
-[OK] The Hindu Business: 60 entries, 0 new
+[OK] TOI Business: 20 entries, 0 new
+[OK] The Hindu Business: 60 entries, 3 new
 [OK] The Hindu Economy: 60 entries, 0 new
 [WARN] News18 Business: could not fetch (<unknown>:10:2: mismatched tag)
-[OK] CNBC TV18 Markets: 200 entries, 7 new
+[OK] CNBC TV18 Markets: 200 entries, 6 new
 [OK] Investing.com India Stocks: 10 entries, 10 new
-[OK] ET International: 50 entries, 1 new
+[OK] ET International: 50 entries, 0 new
 [OK] BBC Business: 51 entries, 0 new
-[OK] BBC World: 23 entries, 1 new
+[OK] BBC World: 25 entries, 2 new
 [OK] Guardian Business: 40 entries, 1 new
 [OK] Al Jazeera: 25 entries, 3 new
-[OK] CNBC Top News: 30 entries, 0 new
+[OK] CNBC Top News: 30 entries, 1 new
 [OK] CNBC World Markets: 30 entries, 0 new
-[OK] MarketWatch Top: 10 entries, 0 new
+[OK] MarketWatch Top: 10 entries, 1 new
 [OK] NYT Business: 50 entries, 0 new
 [WARN] Yahoo Finance: could not fetch (<unknown>:53:4: mismatched tag)
-[OK] OilPrice: 15 entries, 0 new
+[OK] OilPrice: 15 entries, 1 new
 [OK] DW Business: 20 entries, 0 new
-[OK] SCMP Business: 50 entries, 1 new
+[OK] SCMP Business: 50 entries, 0 new
 
-67 new articles stored, 7 matched to tickers (0 flagged as tracker/listicle/index noise).
+63 new articles stored, 7 matched to tickers (1 flagged as tracker/listicle/index noise).
 
 === New signals ===
-[BULLISH] ADANIPORTS.NS  (+0.93)  Adani Ports shares: Jefferies sees 18% upside in this Adani Group stock despite 150% 5-year rally; raises target price  — LiveMint Markets
-[BULLISH] BHARATFORG.NS  (+0.90)  Bharat Forge shares surge 11% as consortium wins AMCA fighter jet project  — BusinessLine Markets
-[BULLISH] HCLTECH.NS,INFY.NS  (+0.67)  IT Stocks Trade Mixed: HCL Tech, Infosys Gain Over 2%, Tata Elxsi Falls 3%  — NDTV Profit Latest
-[BULLISH] KEI.NS,POLYCAB.NS  (+0.48)  RR Kabel, KEI, Polycab Rally Up To 7% As Dealers Return To Bulk Buying  — NDTV Profit Latest
-[BULLISH] LT.NS  (+0.27)  L&T, Torrent Power form JV for green hydrogen project at IOC's Panipat refinery  — CNBC TV18 Markets
-[neutral] ETERNAL.NS  (+0.20)  Masters’ Union University placements 2026: 4 students get  ₹1 cr salary package offers; Swiggy, Zomato among top firms  — LiveMint Companies
-[BEARISH] NESTLEIND.NS  (-0.59)  From Jensen Huang to John Walsh: These are the top company execs embroiled in workplace relationship controversies  — LiveMint Companies
+[BULLISH] ONGC.NS  (+0.89)  Who is Sunil Kumar? Meet ONGC’s new chairman, the first executive director to rise directly to the top post  — LiveMint Companies
+[BULLISH] JSWSTEEL.NS  (+0.73)  JSW Steel’s November output rises 16% to 24.40 lakh tonnes  — BusinessLine Markets
+[BULLISH] INFY.NS  (+0.65)  Governance, security, trust are becoming gating factors for AI at work in 2027: Infosys  — The Hindu Business
+[BULLISH] IOC.NS,LT.NS  (+0.30)  L&T, Torrent Power join hands to develop green hydrogen, ammonia projects in India  — BusinessLine Companies
+[BULLISH] TATASTEEL.NS  (+0.30)  Tata Steel’s ₹16,756 crore open offer for APL Apollo Tubes: Check date, price and key details  — CNBC TV18 Markets
+[neutral] VEDL.NS  (+0.23)  One day of bauxite stock left: Vedanta moves SC over Odisha supply dispute  — CNBC TV18 Markets
+[neutral] VEDL.NS  (+0.00)  Vedanta Flags One-Day Bauxite Stock, Alleges Supply Curbs By Odisha Govt  — NDTV Profit Latest
 ```
 
 ## LLM analyst (per-ticker)
 
 ```
-LLM analyst: queued 9 pair(s) — 9 newest-first, 0 gradeable backlog (28d..1d, headline mentions).
-LLM analyst: scored 9 (headline, company) pair(s) with google/gemini-2.5-flash.
+LLM analyst: queued 8 pair(s) — 8 newest-first, 0 gradeable backlog (28d..1d, headline mentions).
+LLM analyst: scored 8 (headline, company) pair(s) with google/gemini-2.5-flash.
+  novel & strong — VEDL.NS -0.60: Vedanta Flags One-Day Bauxite Stock, Alleges Supply Curbs By Odis
+  novel & strong — VEDL.NS -0.60: One day of bauxite stock left: Vedanta moves SC over Odisha suppl
 ```
 
 ## Signal scoreboard (last 30 days)
@@ -165,19 +167,19 @@ date        symbol           sent   move%  hit  headline
 2026-12-04  TMPV.NS         +0.50   +0.64  YES  CV retail rises 14% in November; Tata Motors’ electric 
 2026-12-04  TVSMOTOR.NS     +0.50   -0.23  no   TVS Motor to double Indonesia manufacturing capacity to
 2026-12-04  ZYDUSLIFE.NS    +0.90   +1.43  YES  Zydus Lifesciences' Ahmedabad plant clears USFDA inspec
-2026-12-07  BAJAJFINSV.NS   +0.30   +1.96  YES  Bajaj Finserv sets 50 lakh customer base, ₹32,000 crore
-2026-12-07  IOC.NS          +0.50   +1.48  YES  Indian Oil approves 4 projects worth  ₹16,649 cr, inclu
-2026-12-07  IRCTC.NS        +0.30   +0.28  YES  Vande Bharat food charges: Why IRCTC wants passengers t
-2026-12-07  MARUTI.NS       -0.50   +1.10  no   Explained: Why Kotak turned cautious on Maruti Suzuki a
-2026-12-07  NATIONALUM.NS   +0.40   +0.87  YES  NALCO rides Gulf aluminium revival as Middle East alumi
-2026-12-07  SBICARD.NS      -0.50   +1.09  no   Why SBI Cards stands exposed in a high interest rate en
-2026-12-07  ZYDUSLIFE.NS    +0.50   +1.08  YES  Zydus Life to buy global rights to Richter's proposed c
+2026-12-07  BAJAJFINSV.NS   +0.30   +1.72  YES  Bajaj Finserv sets 50 lakh customer base, ₹32,000 crore
+2026-12-07  IOC.NS          +0.50   +1.37  YES  Indian Oil approves 4 projects worth  ₹16,649 cr, inclu
+2026-12-07  IRCTC.NS        +0.30   +0.19  YES  Vande Bharat food charges: Why IRCTC wants passengers t
+2026-12-07  MARUTI.NS       -0.50   +0.25  no   Explained: Why Kotak turned cautious on Maruti Suzuki a
+2026-12-07  NATIONALUM.NS   +0.40   +1.68  YES  NALCO rides Gulf aluminium revival as Middle East alumi
+2026-12-07  SBICARD.NS      -0.50   +1.32  no   Why SBI Cards stands exposed in a high interest rate en
+2026-12-07  ZYDUSLIFE.NS    +0.50   +0.32  YES  Zydus Life to buy global rights to Richter's proposed c
 
 === Hit rate by horizon ===
 horizon                    n    raw%  excess%   ±95%   verdict
 1d                       725    52.1     51.2    5.1   no edge
-3d                       684    49.0     49.3    5.3   no edge
-5d                       646    48.8     48.8    5.5   no edge
+3d                       684    49.0     49.1    5.3   no edge
+5d                       646    48.8     48.6    5.5   no edge
   raw%   = direction correct (inflated by market drift)
   excess% = beat NIFTY over the same window — baseline is a clean 50%
   ±95% is Bonferroni-widened for 9 simultaneous tests: at plain
@@ -212,10 +214,10 @@ headline                 628    52.5     51.1    5.5   no edge
   Business Standard Markets      14/29 (48%)
 
 === VADER vs LLM analyst (same pairs, 1-day) ===
-  VADER  800/1599 (50%)
+  VADER  798/1597 (50%)
   LLM    378/725 (52%)
 
-ML dataset: 14946 labelled (article, company) rows — see ROADMAP_ML.md for the phase gates.
+ML dataset: 14948 labelled (article, company) rows — see ROADMAP_ML.md for the phase gates.
 
 === ✅ verdict journal (5-day outcomes) ===
   2026-07-02  COALINDIA.NS     -6.95%  Coal India's SECL strengthens monsoon measures for
@@ -366,18 +368,18 @@ ML dataset: 14946 labelled (article, company) rows — see ROADMAP_ML.md for the
   2026-11-28  BPCL.NS          -5.23%  BPCL approves ₹1.27 lakh crore Andhra Refinery, ta
   2026-11-30  ZYDUSLIFE.NS     +2.34%  Zydus Lifesciences to acquire Swiss drugmaker Sint
   2026-11-30  ITC.NS           -1.95%  BAT sells remaining 6.28% stake in ITC Hotels via 
-  2026-12-01  ASHOKLEY.NS      +1.76%  Ashok Leyland bags order for 124 blast-protected a
-  2026-12-01  TATASTEEL.NS     -0.12%  Shareholder pressure forces Tata Steel to redraw A
+  2026-12-01  ASHOKLEY.NS      +1.30%  Ashok Leyland bags order for 124 blast-protected a
+  2026-12-01  TATASTEEL.NS     -0.30%  Shareholder pressure forces Tata Steel to redraw A
   → 82/150 positive, avg -0.02%
 ```
 
 ## Bot account (self-trading)
 
 ```
-Today's plan is already done — exits checked, holding.
+NSE shut (Tue 08 Dec 15:33 IST) — news gathering only, no trades. Prices below are the last close.
 
-Bot equity: Rs 4,595.70 (-8.09% since start) — cash Rs 3,788.38, 1 position(s)
-  WIPRO.NS          4 @ 193.48 -> 201.83 (+4.31%)
+Bot equity: Rs 4,592.50 (-8.15% since start) — cash Rs 3,788.38, 1 position(s)
+  WIPRO.NS          4 @ 193.48 -> 201.03 (+3.90%)
 Record: 12/37 wins, avg -1.31% per trade
 Learned source trust — high: LiveMint Economy 1.40, Business Standard Economy 1.36, LiveMint Companies 1.11
                        low: The Hindu Business 0.95, Business Standard Finance 0.80, LiveMint Money 0.67
@@ -387,15 +389,15 @@ Learned sector weights: {"metals": 0.764, "consumer": 0.789, "energy": 0.606, "i
 ## Alert scan
 
 ```
-Alert written: 3 macro item(s)
+Alert written: 2 macro item(s)
 ```
 
 ## Sentiment export
 
 ```
-Exported 67 tickers to news_signal.json (window 7d, 510 scored pairs).
-  pipeline_ok=True data_through=2026-12-08T09:00:35+00:00 llm-scored 510/510 pairs (100%)
-  37 of 67 tickers are single-outlet or single-day (not corroborated — must not veto or sell).
-  most negative: CROMPTON.NS -0.60, SBICARD.NS -0.50, VEDL.NS -0.40
+Exported 68 tickers to news_signal.json (window 7d, 508 scored pairs).
+  pipeline_ok=True data_through=2026-12-08T10:02:16+00:00 llm-scored 508/508 pairs (100%)
+  38 of 68 tickers are single-outlet or single-day (not corroborated — must not veto or sell).
+  most negative: CROMPTON.NS -0.60, VEDL.NS -0.58, SBICARD.NS -0.50
   most positive: ZYDUSLIFE.NS +0.90, BHARATFORG.NS +0.80, GODREJPROP.NS +0.80
 ```
