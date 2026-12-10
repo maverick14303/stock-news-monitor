@@ -1,5 +1,5 @@
 {
-  "cash": 3788.3818216133127,
+  "cash": 3004.727559375764,
   "positions": {
     "WIPRO.NS": {
       "qty": 4,
@@ -9,6 +9,15 @@
         "LiveMint Companies"
       ],
       "thesis": "Wipro takes over 3,000 BP employees in new deal: What's behind the British oil giant's big move?"
+    },
+    "COALINDIA.NS": {
+      "qty": 2,
+      "avg_cost": 391.8271311187744,
+      "opened": "2026-12-10T04:04:09.005277+00:00",
+      "sources": [
+        "CNBC TV18 Markets"
+      ],
+      "thesis": "Coal India wins \u20b98,000 crore solar-plus-storage project in Rajasthan"
     }
   },
   "trades": [
@@ -686,6 +695,15 @@
       "price": 537.55,
       "fee": 1.34,
       "reason": "time stop after 15d (-1.6%)"
+    },
+    {
+      "time": "2026-12-10T04:04:09.005277+00:00",
+      "action": "buy",
+      "symbol": "COALINDIA.NS",
+      "qty": 2,
+      "price": 390.85,
+      "fee": 1.95,
+      "reason": "planned pre-open, score 0.55 (CNBC TV18 Markets): Coal India wins \u20b98,000 crore solar-plus-storage project in Rajasthan"
     }
   ],
   "closed": [
@@ -1107,16 +1125,8 @@
     "pharma": 0.846,
     "infra": 1.014
   },
-  "pending": [
-    {
-      "symbol": "COALINDIA.NS",
-      "score": 0.552,
-      "title": "Coal India wins \u20b98,000 crore solar-plus-storage project in Rajasthan",
-      "source": "CNBC TV18 Markets",
-      "queued": "2026-12-10"
-    }
-  ],
+  "pending": [],
   "epoch_start": "2026-07-29T20:56:19.417106+00:00",
   "epoch_note": "Clean epoch. Every fill from here is inside NSE session hours at an obtainable price. Prior history: bot_portfolio_invalid.json (see LESSONS.md L5).",
-  "traded_day": "2026-12-08"
+  "traded_day": "2026-12-10"
 }
