@@ -1,15 +1,6 @@
 {
-  "cash": 3004.727559375764,
+  "cash": 3795.3061569404613,
   "positions": {
-    "WIPRO.NS": {
-      "qty": 4,
-      "avg_cost": 193.4825,
-      "opened": "2026-11-27T04:03:10.068255+00:00",
-      "sources": [
-        "LiveMint Companies"
-      ],
-      "thesis": "Wipro takes over 3,000 BP employees in new deal: What's behind the British oil giant's big move?"
-    },
     "COALINDIA.NS": {
       "qty": 2,
       "avg_cost": 391.8271311187744,
@@ -704,6 +695,15 @@
       "price": 390.85,
       "fee": 1.95,
       "reason": "planned pre-open, score 0.55 (CNBC TV18 Markets): Coal India wins \u20b98,000 crore solar-plus-storage project in Rajasthan"
+    },
+    {
+      "time": "2026-12-11T05:03:20.562255+00:00",
+      "action": "sell",
+      "symbol": "WIPRO.NS",
+      "qty": 4,
+      "price": 198.14,
+      "fee": 1.98,
+      "reason": "negative news (-0.50) at +2.4%"
     }
   ],
   "closed": [
@@ -1113,13 +1113,24 @@
       "win": false,
       "reason": "time stop after 15d (-1.6%)",
       "thesis": "Hindustan Zinc\u2019s  \u20b980,000-crore expansion: The big bet to double its metal output and ride India\u2019s i"
+    },
+    {
+      "time": "2026-12-11T05:03:20.562255+00:00",
+      "symbol": "WIPRO.NS",
+      "sector": "it",
+      "entry": 193.48,
+      "exit": 198.14,
+      "pnl_pct": 2.41,
+      "win": true,
+      "reason": "negative news (-0.50) at +2.4%",
+      "thesis": "Wipro takes over 3,000 BP employees in new deal: What's behind the British oil giant's big move?"
     }
   ],
   "sector_weights": {
     "metals": 0.764,
     "consumer": 0.789,
     "energy": 0.606,
-    "it": 0.92,
+    "it": 0.966,
     "fmcg": 0.932,
     "financials": 0.831,
     "pharma": 0.846,
