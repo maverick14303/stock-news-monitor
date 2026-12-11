@@ -1,9 +1,9 @@
-# Stock digest — 2026-12-11 12:30
+# Stock digest — 2026-12-11 13:30
 
 ## Rescan history (tickers, noise, after-hours)
 
 ```
-Rescanning 167977 articles against 259 alias patterns...
+Rescanning 168049 articles against 259 alias patterns...
   ...2000
   ...4000
   ...6000
@@ -87,45 +87,46 @@ Rescanning 167977 articles against 259 alias patterns...
   ...162000
   ...164000
   ...166000
+  ...168000
 
-Done. 167977 articles rescanned.
-  ticker-matched articles: 17880
+Done. 168049 articles rescanned.
+  ticker-matched articles: 17895
   flagged as noise:        9743
-  (article, company) pairs: 15214  — 0 awaiting LLM scoring
+  (article, company) pairs: 15232  — 0 awaiting LLM scoring
 ```
 
 ## News & signals
 
 ```
-[OK] Economic Times Markets: 50 entries, 5 new
+[OK] Economic Times Markets: 50 entries, 4 new
 [OK] Economic Times Stocks: 50 entries, 0 new
 [OK] Economic Times Economy: 50 entries, 0 new
-[OK] Economic Times Industry: 50 entries, 1 new
-[OK] LiveMint Markets: 35 entries, 4 new
-[OK] LiveMint Companies: 35 entries, 3 new
-[OK] LiveMint Money: 35 entries, 4 new
+[OK] Economic Times Industry: 50 entries, 2 new
+[OK] LiveMint Markets: 35 entries, 5 new
+[OK] LiveMint Companies: 35 entries, 1 new
+[OK] LiveMint Money: 35 entries, 0 new
 [OK] LiveMint Economy: 35 entries, 0 new
-[OK] BusinessLine Markets: 60 entries, 5 new
+[OK] BusinessLine Markets: 60 entries, 2 new
 [OK] BusinessLine Stock Markets: 60 entries, 0 new
-[OK] BusinessLine Companies: 60 entries, 6 new
-[OK] BusinessLine Economy: 60 entries, 1 new
-[OK] Business Standard Markets: 35 entries, 2 new
+[OK] BusinessLine Companies: 60 entries, 3 new
+[OK] BusinessLine Economy: 60 entries, 3 new
+[OK] Business Standard Markets: 35 entries, 3 new
 [OK] Business Standard Companies: 35 entries, 2 new
 [OK] Business Standard Finance: 35 entries, 0 new
 [OK] Business Standard Economy: 35 entries, 0 new
-[OK] NDTV Profit Latest: 20 entries, 0 new
-[OK] TOI Business: 20 entries, 3 new
+[OK] NDTV Profit Latest: 20 entries, 17 new
+[OK] TOI Business: 20 entries, 1 new
 [OK] The Hindu Business: 60 entries, 0 new
 [OK] The Hindu Economy: 60 entries, 0 new
 [WARN] News18 Business: could not fetch (<unknown>:10:2: mismatched tag)
-[OK] CNBC TV18 Markets: 200 entries, 9 new
+[OK] CNBC TV18 Markets: 200 entries, 3 new
 [OK] Investing.com India Stocks: 10 entries, 10 new
 [OK] ET International: 50 entries, 0 new
-[OK] BBC Business: 52 entries, 3 new
-[OK] BBC World: 31 entries, 3 new
-[OK] Guardian Business: 40 entries, 8 new
-[OK] Al Jazeera: 25 entries, 1 new
-[OK] CNBC Top News: 30 entries, 0 new
+[OK] BBC Business: 52 entries, 2 new
+[OK] BBC World: 31 entries, 0 new
+[OK] Guardian Business: 40 entries, 3 new
+[OK] Al Jazeera: 25 entries, 0 new
+[OK] CNBC Top News: 30 entries, 1 new
 [OK] CNBC World Markets: 30 entries, 0 new
 [OK] MarketWatch Top: 10 entries, 0 new
 [OK] NYT Business: 50 entries, 0 new
@@ -134,59 +135,49 @@ Done. 167977 articles rescanned.
 [OK] DW Business: 20 entries, 0 new
 [OK] SCMP Business: 50 entries, 1 new
 
-72 new articles stored, 15 matched to tickers (0 flagged as tracker/listicle/index noise).
+64 new articles stored, 6 matched to tickers (1 flagged as tracker/listicle/index noise).
 
 === New signals ===
-[BULLISH] ONGC.NS,RELIANCE.NS  (+0.90)  RIL agrees to pay undisclosed amount to Centre to settle $2.81 bn gas KG dispute  — TOI Business
-[BULLISH] NYKAA.NS  (+0.88)  Anastasia Beverly Hills eyes $100 million India business as Nykaa doubles down on beauty  — CNBC TV18 Markets
-[BULLISH] COFORGE.NS  (+0.82)  Coforge wants AI to rewrite its growth story. Can it deliver?  — LiveMint Markets
-[BULLISH] NTPC.NS  (+0.77)  NTPC shares climb 2% to lead Nifty gainers  — BusinessLine Markets
-[BULLISH] RELIANCE.NS  (+0.65)  RIL, Centre amicably settle KG basin gas migration dispute: SC  — BusinessLine Companies
-[BULLISH] SBIN.NS  (+0.57)  Atomberg Technologies IPO subscribed 45% within two hours of opening, should you subscribe?  — BusinessLine Markets
-[BULLISH] INDIGO.NS  (+0.34)  IndiGo shares close to 52-week high despite SpiceJet crisis; is airbus expansion behind this rally? Target, stop-loss  — LiveMint Markets
-[neutral] ITC.NS  (+0.00)  ICICI Direct picks 9 stocks for Nifty’s march towards 30,000 in 2027. Do you own any?  — Economic Times Markets
-[neutral] ONGC.NS  (+0.00)  Repsol, Reliance, ONGC close to signing Venezuela oil deal  — BusinessLine Companies
-[neutral] TMPV.NS  (+0.00)  Tata Motors to hike commercial vehicle prices by up to 2% from January 2027  — Business Standard Companies
-[neutral] RELIANCE.NS  (-0.08)  KG Basin Case: Reliance Industries, Govt reach settlement through mediation - What was the matter all about? Explained  — LiveMint Companies
-[BEARISH] RELIANCE.NS  (-0.65)  Reliance Industries reaches full and final settlement with government on KG-Basin dispute  — CNBC TV18 Markets
-[BEARISH] TVSMOTOR.NS  (-0.74)  TVS family feud: Venu Srinivasan, son reject mediation in property dispute  — Business Standard Companies
-[BEARISH] ONGC.NS,RELIANCE.NS  (-0.77)  RIL, Centre settle $2.8 billion KG-D6 gas migration dispute through mediation  — LiveMint Companies
-[BEARISH] HCLTECH.NS,INFY.NS  (-0.86)  H-1B wage shock hits IT stocks, Infosys in focus  — BusinessLine Markets
+[BULLISH] UBL.NS  (+0.83)  Stocks to buy: Jefferies lists 3 alcohol stocks which may be biggest beneficiaries of Delhi’s new excise policy  — Economic Times Markets
+[BULLISH] ONGC.NS,RELIANCE.NS  (+0.59)  Reliance and ONGC set to partner with a Spanish firm for Venezuelan crude oil deal  — Economic Times Industry
+[BULLISH] TMPV.NS  (+0.32)  Tata Motors Announces Fifth CV Price Hike This Year, Signals More Calibrated Increases  — NDTV Profit Latest
+[neutral] COFORGE.NS,MARUTI.NS  (+0.00)  Looking to add stocks to your portfolio? Motilal Oswal bets on these 6 stocks for up to 37% upside  — Economic Times Markets
+[BEARISH] ETERNAL.NS  (-0.26)  Aswath Damodaran gets candid on his ₹45 Zomato call - Highlights what changed the company's fortune  — CNBC TV18 Markets
 ```
 
 ## LLM analyst (per-ticker)
 
 ```
-LLM analyst: queued 18 pair(s) — 18 newest-first, 0 gradeable backlog (28d..1d, headline mentions).
-LLM analyst: scored 18 (headline, company) pair(s) with google/gemini-2.5-flash.
+LLM analyst: queued 7 pair(s) — 7 newest-first, 0 gradeable backlog (28d..1d, headline mentions).
+LLM analyst: scored 7 (headline, company) pair(s) with google/gemini-2.5-flash.
 ```
 
 ## Signal scoreboard (last 30 days)
 
 ```
-=== Recent signals (last 15 of 753, 1-day horizon) ===
+=== Recent signals (last 15 of 750, 1-day horizon) ===
 date        symbol           sent   move%  hit  headline
-2026-12-09  SAIL.NS         -0.40   -2.16  YES  Govt to sell up to 7% stake in SAIL through offer for s
-2026-12-09  SAIL.NS         -0.30   -2.16  YES  Govt plans to offload up to 7% stake in SAIL via OFS, e
 2026-12-09  SAIL.NS         -0.30   -2.16  YES  Govt to sell SAIL stake worth up to $462 million via OF
 2026-12-09  SAIL.NS         -0.30   -2.16  YES  SAIL OFS launched at ₹148 per share; government eyes up
 2026-12-09  TATACONSUM.NS   +0.40   -1.18  no   Top 4 stocks to buy; up to 21% upside: Jefferies picks 
 2026-12-09  TATASTEEL.NS    -0.60   -0.97  YES  APL Apollo Tubes jumps 4% after Tata Steel announces op
 2026-12-09  TCS.NS          +0.30   -0.85  no   BIS onboards TCS to strengthen its portal Manakonline a
-2026-12-09  TORNTPHARM.NS   +0.50   -0.85  no   Delhi HC rejects Novo Nordisk's plea to halt Torrent's 
+2026-12-09  TORNTPHARM.NS   +0.50   -0.93  no   Delhi HC rejects Novo Nordisk's plea to halt Torrent's 
 2026-12-09  VEDL.NS         +0.30   -2.36  no   Vedanta poised to emerge as the world’s largest primary
 2026-12-09  ZYDUSLIFE.NS    +0.50   +1.54  YES  Zydus Lifesciences partners Polpharma to develop cheape
-2026-12-10  ADANIPOWER.NS   +0.50   -0.42  no   Adani Power shares get an upgrade from Macquarie who pr
-2026-12-10  COALINDIA.NS    +0.80   +1.02  YES  Coal India bags ₹8,000-cr order for 975-MW solar projec
-2026-12-10  SAIL.NS         -0.50   -1.01  YES  SAIL shares fall 5% after ₹4,280 crore OFS opens for no
-2026-12-10  SAIL.NS         -0.50   -1.01  YES  SAIL shares tank 5% as govt's ₹4,279-crore OFS kicks of
-2026-12-10  SAIL.NS         -0.30   -1.01  YES  Why is SAIL share price falling after OFS announcement 
+2026-12-10  ADANIPOWER.NS   +0.50   -0.77  no   Adani Power shares get an upgrade from Macquarie who pr
+2026-12-10  COALINDIA.NS    +0.80   +1.06  YES  Coal India bags ₹8,000-cr order for 975-MW solar projec
+2026-12-10  SAIL.NS         -0.50   -1.10  YES  SAIL shares fall 5% after ₹4,280 crore OFS opens for no
+2026-12-10  SAIL.NS         -0.50   -1.10  YES  SAIL shares tank 5% as govt's ₹4,279-crore OFS kicks of
+2026-12-10  SAIL.NS         -0.30   -1.10  YES  Goverment's up to 7% offer-for-sale in SAIL opens for i
+2026-12-10  SAIL.NS         -0.30   -1.10  YES  Why is SAIL share price falling after OFS announcement 
+2026-12-10  TCS.NS          +0.50   -0.60  no   TCS signs multi-year IT transformation deal with Belgiu
 
 === Hit rate by horizon ===
 horizon                    n    raw%  excess%   ±95%   verdict
-1d                       753    52.2     53.4    5.0   no edge
-3d                       704    49.9     50.1    5.2   no edge
-5d                       634    50.6     49.1    5.5   no edge
+1d                       750    52.5     53.7    5.0   no edge
+3d                       699    50.2     50.6    5.2   no edge
+5d                       629    51.2     49.6    5.5   no edge
   raw%   = direction correct (inflated by market drift)
   excess% = beat NIFTY over the same window — baseline is a clean 50%
   ±95% is Bonferroni-widened for 9 simultaneous tests: at plain
@@ -196,35 +187,35 @@ horizon                    n    raw%  excess%   ±95%   verdict
 === 1-day split: after-hours vs in-session ===
 group                      n    raw%  excess%   ±95%   verdict
 after-hours              451    55.4     54.5    6.5   no edge
-in-session               302    47.4     51.7    8.0   no edge
+in-session               299    48.2     52.5    8.0   no edge
 
 === 1-day split: novel vs descriptive ===
 group                      n    raw%  excess%   ±95%   verdict
-descriptive               88    56.8     63.6   14.2   no edge
-novel                    665    51.6     52.0    5.4   no edge
+descriptive               87    57.5     64.4   14.2     EDGE?
+novel                    663    51.9     52.3    5.4   no edge
 
 === 1-day split: headline vs body mention ===
 group                      n    raw%  excess%   ±95%   verdict
 body mention             102    47.1     52.9   13.7   no edge
-headline                 651    53.0     53.5    5.4   no edge
+headline                 648    53.4     53.9    5.4   no edge
 
 === By source (1-day, raw direction) ===
-  CNBC TV18 Markets              84/162 (52%)
+  CNBC TV18 Markets              84/160 (52%)
   BusinessLine Companies         51/98 (52%)
   NDTV Profit Latest             51/87 (59%)
-  Business Standard Companies    35/74 (47%)
-  LiveMint Markets               32/61 (52%)
+  Business Standard Companies    35/75 (47%)
+  LiveMint Markets               32/60 (53%)
   LiveMint Companies             36/60 (60%)
-  Economic Times Industry        18/49 (37%)
-  BusinessLine Markets           23/32 (72%)
+  Economic Times Industry        18/48 (38%)
+  BusinessLine Markets           24/33 (73%)
   The Hindu Business             14/32 (44%)
   Business Standard Markets      16/29 (55%)
 
 === VADER vs LLM analyst (same pairs, 1-day) ===
-  VADER  811/1715 (47%)
-  LLM    393/753 (52%)
+  VADER  811/1711 (47%)
+  LLM    394/750 (53%)
 
-ML dataset: 15246 labelled (article, company) rows — see ROADMAP_ML.md for the phase gates.
+ML dataset: 15256 labelled (article, company) rows — see ROADMAP_ML.md for the phase gates.
 
 === ✅ verdict journal (5-day outcomes) ===
   2026-07-02  COALINDIA.NS     -6.95%  Coal India's SECL strengthens monsoon measures for
@@ -377,12 +368,12 @@ ML dataset: 15246 labelled (article, company) rows — see ROADMAP_ML.md for the
   2026-11-30  ITC.NS           -1.95%  BAT sells remaining 6.28% stake in ITC Hotels via 
   2026-12-01  ASHOKLEY.NS      +1.76%  Ashok Leyland bags order for 124 blast-protected a
   2026-12-01  TATASTEEL.NS     -0.09%  Shareholder pressure forces Tata Steel to redraw A
-  2026-12-07  BHARATFORG.NS    +4.93%  Bharat Forge, BEML, Data Patterns consortium wins 
-  2026-12-08  GODREJPROP.NS    -1.62%  Godrej Properties sells homes worth Rs 2,300 crore
-  2026-12-08  ADANIPOWER.NS    +0.94%  Adani Power best placed to benefit from Rs 15/unit
-  2026-12-08  HDFCBANK.NS      -0.95%  This beaten-down stock under  ₹50 bags orders from
-  2026-12-09  COALINDIA.NS     -0.32%  Coal India bags Rs 8,000-cr order for 975-MW solar
-  → 84/155 positive, avg -0.00%
+  2026-12-07  BHARATFORG.NS    +4.32%  Bharat Forge, BEML, Data Patterns consortium wins 
+  2026-12-08  GODREJPROP.NS    -0.77%  Godrej Properties sells homes worth Rs 2,300 crore
+  2026-12-08  ADANIPOWER.NS    +0.59%  Adani Power best placed to benefit from Rs 15/unit
+  2026-12-08  HDFCBANK.NS      -0.37%  This beaten-down stock under  ₹50 bags orders from
+  2026-12-09  COALINDIA.NS     -0.28%  Coal India bags Rs 8,000-cr order for 975-MW solar
+  → 84/155 positive, avg +0.00%
 ```
 
 ## Bot account (self-trading)
@@ -390,8 +381,8 @@ ML dataset: 15246 labelled (article, company) rows — see ROADMAP_ML.md for the
 ```
 No pre-open plan for today — no entries. (Entries are queued by the 08:15 run; exits still run.)
 
-Bot equity: Rs 4,574.81 (-8.50% since start) — cash Rs 3,795.31, 1 position(s)
-  COALINDIA.NS      2 @ 391.83 -> 389.75 (-0.53%)
+Bot equity: Rs 4,575.31 (-8.49% since start) — cash Rs 3,795.31, 1 position(s)
+  COALINDIA.NS      2 @ 391.83 -> 390.00 (-0.47%)
 Record: 13/38 wins, avg -1.21% per trade
 Learned source trust — high: LiveMint Economy 1.40, Business Standard Economy 1.36, LiveMint Companies 1.12
                        low: Business Standard Markets 0.96, Business Standard Finance 0.80, LiveMint Money 0.67
@@ -407,8 +398,8 @@ Alert written: 1 macro item(s)
 ## Sentiment export
 
 ```
-Exported 65 tickers to news_signal.json (window 7d, 527 scored pairs).
-  pipeline_ok=True data_through=2026-12-11T07:00:10+00:00 llm-scored 527/527 pairs (100%)
+Exported 65 tickers to news_signal.json (window 7d, 529 scored pairs).
+  pipeline_ok=True data_through=2026-12-11T08:00:10+00:00 llm-scored 529/529 pairs (100%)
   35 of 65 tickers are single-outlet or single-day (not corroborated — must not veto or sell).
   most negative: BANKBARODA.NS -0.50, SBICARD.NS -0.50, INFY.NS -0.43
   most positive: BHARATFORG.NS +0.80, GODREJPROP.NS +0.70, ZYDUSLIFE.NS +0.59
