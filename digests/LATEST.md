@@ -1,9 +1,9 @@
-# Stock digest — 2026-12-12 02:31
+# Stock digest — 2026-12-12 08:31
 
 ## Rescan history (tickers, noise, after-hours)
 
 ```
-Rescanning 168468 articles against 259 alias patterns...
+Rescanning 168845 articles against 259 alias patterns...
   ...2000
   ...4000
   ...6000
@@ -89,101 +89,69 @@ Rescanning 168468 articles against 259 alias patterns...
   ...166000
   ...168000
 
-Done. 168468 articles rescanned.
-  ticker-matched articles: 17933
-  flagged as noise:        9753
-  (article, company) pairs: 15278  — 0 awaiting LLM scoring
+Done. 168845 articles rescanned.
+  ticker-matched articles: 17962
+  flagged as noise:        9782
+  (article, company) pairs: 15316  — 0 awaiting LLM scoring
 ```
 
 ## News & signals
 
 ```
-[OK] Economic Times Markets: 50 entries, 1 new
+[OK] Economic Times Markets: 50 entries, 0 new
 [OK] Economic Times Stocks: 50 entries, 0 new
 [OK] Economic Times Economy: 50 entries, 0 new
-[OK] Economic Times Industry: 50 entries, 3 new
-[OK] LiveMint Markets: 35 entries, 5 new
-[OK] LiveMint Companies: 35 entries, 3 new
-[OK] LiveMint Money: 35 entries, 8 new
+[OK] Economic Times Industry: 50 entries, 0 new
+[OK] LiveMint Markets: 35 entries, 4 new
+[OK] LiveMint Companies: 35 entries, 4 new
+[OK] LiveMint Money: 35 entries, 5 new
 [OK] LiveMint Economy: 35 entries, 0 new
-[OK] BusinessLine Markets: 60 entries, 2 new
+[OK] BusinessLine Markets: 60 entries, 0 new
 [OK] BusinessLine Stock Markets: 60 entries, 0 new
-[OK] BusinessLine Companies: 60 entries, 9 new
-[OK] BusinessLine Economy: 60 entries, 5 new
-[OK] Business Standard Markets: 35 entries, 2 new
+[OK] BusinessLine Companies: 60 entries, 0 new
+[OK] BusinessLine Economy: 60 entries, 0 new
+[OK] Business Standard Markets: 35 entries, 1 new
 [OK] Business Standard Companies: 35 entries, 0 new
 [OK] Business Standard Finance: 35 entries, 0 new
-[OK] Business Standard Economy: 35 entries, 4 new
-[OK] NDTV Profit Latest: 20 entries, 19 new
-[OK] TOI Business: 20 entries, 0 new
-[OK] The Hindu Business: 60 entries, 7 new
+[OK] Business Standard Economy: 35 entries, 1 new
+[OK] NDTV Profit Latest: 20 entries, 14 new
+[OK] TOI Business: 20 entries, 7 new
+[OK] The Hindu Business: 60 entries, 2 new
 [OK] The Hindu Economy: 60 entries, 0 new
-[OK] News18 Business: 200 entries, 198 new
-[OK] CNBC TV18 Markets: 200 entries, 8 new
+[OK] News18 Business: 200 entries, 0 new
+[OK] CNBC TV18 Markets: 200 entries, 0 new
 [OK] Investing.com India Stocks: 10 entries, 10 new
-[OK] ET International: 50 entries, 20 new
-[OK] BBC Business: 54 entries, 0 new
-[OK] BBC World: 25 entries, 3 new
-[OK] Guardian Business: 40 entries, 5 new
-[OK] Al Jazeera: 25 entries, 25 new
-[OK] CNBC Top News: 30 entries, 12 new
+[OK] ET International: 50 entries, 6 new
+[OK] BBC Business: 54 entries, 2 new
+[OK] BBC World: 27 entries, 3 new
+[OK] Guardian Business: 40 entries, 0 new
+[OK] Al Jazeera: 25 entries, 15 new
+[OK] CNBC Top News: 30 entries, 5 new
 [OK] CNBC World Markets: 30 entries, 0 new
-[OK] MarketWatch Top: 10 entries, 7 new
-[OK] NYT Business: 49 entries, 12 new
+[OK] MarketWatch Top: 10 entries, 5 new
+[OK] NYT Business: 49 entries, 0 new
 [WARN] Yahoo Finance: could not fetch (<unknown>:53:4: mismatched tag)
-[OK] OilPrice: 15 entries, 9 new
+[OK] OilPrice: 15 entries, 2 new
 [OK] DW Business: 20 entries, 0 new
-[OK] SCMP Business: 50 entries, 0 new
+[OK] SCMP Business: 50 entries, 2 new
 
-377 new articles stored, 29 matched to tickers (29 flagged as tracker/listicle/index noise).
+88 new articles stored, 2 matched to tickers (1 flagged as tracker/listicle/index noise).
 
 === New signals ===
-[BULLISH] TATASTEEL.NS  (+0.92)  APL Apollo Shares Rise 3% After Tata Steel Scraps Rs 28,000-Crore Deal, Cuts Stake Purchase  — News18 Business
-[BULLISH] SUNPHARMA.NS  (+0.91) [off-hours] Sun Pharma completes $11.75 b acquisition of Organon, catapults combined entity into top 25 global pharma league  — BusinessLine Companies
-[BULLISH] SIEMENS.NS,TATASTEEL.NS  (+0.90)  Best Stocks To Buy: What Global Brokerages Say About Siemens Energy, Tata Steel And Other Shares  — News18 Business
-[BULLISH] SUNPHARMA.NS  (+0.88) [off-hours] Sun Pharma completes $11.75-bn Organon acquisition, creates a top 25 global pharma entity  — The Hindu Business
-[BULLISH] AUBANK.NS,AXISBANK.NS,HDFCBANK.NS,ICICIBANK.NS,SBICARD.NS  (+0.84) [off-hours] Before You Swipe In December, Check These Major Credit Card Rule Changes  — News18 Business
-[BULLISH] IRFC.NS  (+0.82) [off-hours] IRFC gets its Maharatna crown! Railway PSU secures coveted status in record time; stock in focus on Monday  — LiveMint Markets
-[BULLISH] RELIANCE.NS  (+0.82) [off-hours] Supreme Court hails mediation as RIL, Centre settle KG Basin gas migration case amicably  — BusinessLine Companies
-[BULLISH] VEDL.NS  (+0.81) [off-hours] HC sets aside Vedanta arbitration win on Rajasthan oil costs, backs govt  — Economic Times Industry
-[BULLISH] BHARATFORG.NS  (+0.75)  TVS & Bharat Forge: Two Business Family Disputes, Both In Court, But Two Different Routes To Settlement  — News18 Business
-[BULLISH] TATAPOWER.NS,TMCV.NS,TMPV.NS  (+0.74)  Tata Group Stocks Rally Up To 6% After Tata Sons Board Meeting; SP Group Firm Afcons Infra Surges 10%  — News18 Business
-[BULLISH] VEDL.NS  (+0.73) [off-hours] Vedanta Iron and Steel board approves amalgamation of ESL, Sesa Resources, Sesa Mining Corp  — BusinessLine Companies
-[BULLISH] VEDL.NS  (+0.73) [off-hours] Vedanta Iron and Steel board approves amalgamation of ESL, Sesa Resources, Sesa Mining Corp  — The Hindu Business
-[BULLISH] BANKBARODA.NS,ICICIBANK.NS  (+0.60)  Home Loan EMIs May Rise: 9 Banks Hike Lending Rates By Up To 50 Basis Points  — News18 Business
-[BULLISH] PAYTM.NS  (+0.54) [off-hours] Early investors cash out ₹12,400 crore from new-age stocks in December; Paytm leads sell-off  — CNBC TV18 Markets
-[BULLISH] SAIL.NS  (+0.53) [off-hours] SAIL OFS: Retail Portion Opens Today; Govt To Sell 7% Stake, Check Price, Offer Size, Discount & Other Details  — News18 Business
-[BULLISH] LICI.NS  (+0.46)  Want ₹30,000 Monthly Pension From LIC? Here's How Much You Need To Invest  — News18 Business
-[BULLISH] LICI.NS  (+0.46) [off-hours] Want Rs 30,000 Monthly Pension? Here's How Much You Need To Invest In This LIC Scheme  — News18 Business
-[BULLISH] VEDL.NS  (+0.40) [off-hours] Vedanta Iron And Steel Board Approves Amalgamation Of Three Subsidiaries: What Will Shareholders Get?  — NDTV Profit Latest
-[BULLISH] SUNPHARMA.NS  (+0.38) [off-hours] Sun Pharma completes acquisition of Organon, enters top 25 global pharma companies by market capitalisation  — CNBC TV18 Markets
-[BULLISH] VEDL.NS  (+0.36) [off-hours] Vedanta Iron and Steel to merge three subsidiaries  — Economic Times Industry
-[BULLISH] TCS.NS  (+0.31)  Advance Tax Due On December 15: How To Calculate Your Tax Liability? Know Late Payment Penalty  — News18 Business
-[BULLISH] ACC.NS  (+0.30) [off-hours] Supertech Projects Revival: Construction Of 16 Stalled Projects To Begin Next Month; 40,000 Homebuyers To Benefit  — News18 Business
-[neutral] WIPRO.NS  (+0.23)  T K Kurien To Step Down As Premji Invest CEO In 2027; Ravi Kiran Vadapally Named Successor  — News18 Business
-[neutral] LICI.NS  (+0.08) [off-hours] Want Lifetime Income Along With Life Insurance? Know About LIC Jeevan Umang  — News18 Business
-[neutral] DLF.NS  (+0.00)  SC Orders Audit Of DLF's The Primus Project, Questions Haryana Authorities Over Homebuyers' Decade-Old Complaints  — News18 Business
-[neutral] SBIN.NS  (+0.00)  RBI Asks State-Owned Refiners To Resume Half Of Dollar Buys In Market: Report  — News18 Business
-[neutral] RELIANCE.NS  (-0.03) [off-hours] RIL to pay $1.8 billion to govt to settle decade-old KGD6 gas migration dispute  — BusinessLine Companies
-[neutral] HDFCBANK.NS  (-0.08)  HDFC Bank Senior Executive Rakesh Singh Resigns, First Exit Under New CEO Anup Bagchi  — News18 Business
-[BEARISH] HDFCBANK.NS,ICICIBANK.NS  (-0.30) [off-hours] Making UPI Payments Of Rs 500 Or Less? ICICI, HDFC Bank Have An Update For You  — News18 Business
+[BULLISH] TATASTEEL.NS  (+0.89) [off-hours] Best 3 stocks to buy under  ₹200: Mehul Kothari of Anand Rathi recommends IGL, Bank of Maharashtra, Tata Steel shares  — LiveMint Markets
 ```
 
 ## LLM analyst (per-ticker)
 
 ```
-LLM analyst: queued 38 pair(s) — 38 newest-first, 9 gradeable backlog (28d..1d, headline mentions).
-LLM analyst: scored 38 (headline, company) pair(s) with google/gemini-2.5-flash.
-  novel & strong — VEDL.NS -0.70: HC sets aside Vedanta arbitration win on Rajasthan oil costs, bac
-  novel & strong — SUNPHARMA.NS +0.80: Sun Pharma completes $11.75 b acquisition of Organon, catapults c
-  novel & strong — SUNPHARMA.NS +0.80: Sun Pharma completes $11.75-bn Organon acquisition, creates a top
-  novel & strong — IRFC.NS +0.80: IRFC gets its Maharatna crown! Railway PSU secures coveted status
+LLM analyst: queued 1 pair(s) — 1 newest-first, 0 gradeable backlog (28d..1d, headline mentions).
+LLM analyst: scored 1 (headline, company) pair(s) with google/gemini-2.5-flash.
 ```
 
 ## Signal scoreboard (last 30 days)
 
 ```
-=== Recent signals (last 15 of 726, 1-day horizon) ===
+=== Recent signals (last 15 of 715, 1-day horizon) ===
 date        symbol           sent   move%  hit  headline
 2026-12-09  MARUTI.NS       +0.30   +1.18  YES  Maruti Suzuki: Market Share Recovery To New Launches, K
 2026-12-09  PAYTM.NS        -0.40   -0.83  YES  Block deal impact: Paytm shares slump nearly 4% as ₹2,0
@@ -203,9 +171,9 @@ date        symbol           sent   move%  hit  headline
 
 === Hit rate by horizon ===
 horizon                    n    raw%  excess%   ±95%   verdict
-1d                       726    52.6     53.7    5.1   no edge
-3d                       645    50.9     51.3    5.5   no edge
-5d                       579    51.6     49.7    5.8   no edge
+1d                       715    52.4     53.6    5.2   no edge
+3d                       634    51.1     51.6    5.5   no edge
+5d                       568    51.8     49.5    5.8   no edge
   raw%   = direction correct (inflated by market drift)
   excess% = beat NIFTY over the same window — baseline is a clean 50%
   ±95% is Bonferroni-widened for 9 simultaneous tests: at plain
@@ -214,25 +182,25 @@ horizon                    n    raw%  excess%   ±95%   verdict
 
 === 1-day split: after-hours vs in-session ===
 group                      n    raw%  excess%   ±95%   verdict
-after-hours              435    55.6     54.5    6.6   no edge
+after-hours              424    55.4     54.2    6.7   no edge
 in-session               291    48.1     52.6    8.1   no edge
 
 === 1-day split: novel vs descriptive ===
 group                      n    raw%  excess%   ±95%   verdict
-descriptive               80    56.2     63.8   14.9   no edge
-novel                    646    52.2     52.5    5.4   no edge
+descriptive               78    57.7     65.4   14.9     EDGE?
+novel                    637    51.8     52.1    5.5   no edge
 
 === 1-day split: headline vs body mention ===
 group                      n    raw%  excess%   ±95%   verdict
 body mention             100    47.0     52.0   13.9   no edge
-headline                 626    53.5     54.0    5.5   no edge
+headline                 615    53.3     53.8    5.6   no edge
 
 === By source (1-day, raw direction) ===
-  CNBC TV18 Markets              81/153 (53%)
+  CNBC TV18 Markets              78/149 (52%)
   BusinessLine Companies         50/97 (52%)
-  NDTV Profit Latest             51/87 (59%)
+  NDTV Profit Latest             48/84 (57%)
   Business Standard Companies    35/73 (48%)
-  LiveMint Companies             35/58 (60%)
+  LiveMint Companies             34/57 (60%)
   LiveMint Markets               28/55 (51%)
   Economic Times Industry        17/46 (37%)
   The Hindu Business             14/31 (45%)
@@ -240,8 +208,8 @@ headline                 626    53.5     54.0    5.5   no edge
   Business Standard Markets      14/26 (54%)
 
 === VADER vs LLM analyst (same pairs, 1-day) ===
-  VADER  780/1657 (47%)
-  LLM    382/726 (53%)
+  VADER  772/1645 (47%)
+  LLM    375/715 (52%)
 
 ML dataset: 15305 labelled (article, company) rows — see ROADMAP_ML.md for the phase gates.
 
@@ -407,7 +375,7 @@ ML dataset: 15305 labelled (article, company) rows — see ROADMAP_ML.md for the
 ## Bot account (self-trading)
 
 ```
-NSE shut (Sat 12 Dec 02:33 IST) — news gathering only, no trades. Prices below are the last close.
+NSE shut (Sat 12 Dec 08:34 IST) — news gathering only, no trades. Prices below are the last close.
 
 Bot equity: Rs 4,574.41 (-8.51% since start) — cash Rs 3,795.31, 1 position(s)
   COALINDIA.NS      2 @ 391.83 -> 389.55 (-0.58%)
@@ -420,15 +388,15 @@ Learned sector weights: {"metals": 0.764, "consumer": 0.789, "energy": 0.606, "i
 ## Alert scan
 
 ```
-Alert written: 4 buy idea(s), 4 macro item(s)
+Alert written: 4 macro item(s)
 ```
 
 ## Sentiment export
 
 ```
-Exported 64 tickers to news_signal.json (window 7d, 554 scored pairs).
-  pipeline_ok=True data_through=2026-12-11T20:59:00+00:00 llm-scored 554/554 pairs (100%)
-  34 of 64 tickers are single-outlet or single-day (not corroborated — must not veto or sell).
+Exported 63 tickers to news_signal.json (window 7d, 552 scored pairs).
+  pipeline_ok=True data_through=2026-12-12T03:00:10+00:00 llm-scored 552/552 pairs (100%)
+  33 of 63 tickers are single-outlet or single-day (not corroborated — must not veto or sell).
   most negative: SBICARD.NS -0.50, INFY.NS -0.43, LUPIN.NS -0.40
   most positive: GODREJPROP.NS +0.70, SUNPHARMA.NS +0.68, COALINDIA.NS +0.56
 ```
