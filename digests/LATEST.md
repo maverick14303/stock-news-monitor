@@ -1,9 +1,9 @@
-# Stock digest — 2026-12-13 12:30
+# Stock digest — 2026-12-13 13:30
 
 ## Rescan history (tickers, noise, after-hours)
 
 ```
-Rescanning 169576 articles against 259 alias patterns...
+Rescanning 169625 articles against 259 alias patterns...
   ...2000
   ...4000
   ...6000
@@ -89,76 +89,72 @@ Rescanning 169576 articles against 259 alias patterns...
   ...166000
   ...168000
 
-Done. 169576 articles rescanned.
-  ticker-matched articles: 18000
+Done. 169625 articles rescanned.
+  ticker-matched articles: 18006
   flagged as noise:        9790
-  (article, company) pairs: 15362  — 0 awaiting LLM scoring
+  (article, company) pairs: 15368  — 0 awaiting LLM scoring
 ```
 
 ## News & signals
 
 ```
-[OK] Economic Times Markets: 50 entries, 3 new
+[OK] Economic Times Markets: 50 entries, 1 new
 [OK] Economic Times Stocks: 50 entries, 0 new
-[OK] Economic Times Economy: 50 entries, 0 new
-[OK] Economic Times Industry: 50 entries, 2 new
-[OK] LiveMint Markets: 35 entries, 0 new
-[OK] LiveMint Companies: 35 entries, 1 new
-[OK] LiveMint Money: 35 entries, 2 new
+[OK] Economic Times Economy: 50 entries, 1 new
+[OK] Economic Times Industry: 50 entries, 1 new
+[OK] LiveMint Markets: 35 entries, 2 new
+[OK] LiveMint Companies: 35 entries, 2 new
+[OK] LiveMint Money: 35 entries, 1 new
 [OK] LiveMint Economy: 35 entries, 0 new
 [OK] BusinessLine Markets: 60 entries, 0 new
 [OK] BusinessLine Stock Markets: 60 entries, 0 new
-[OK] BusinessLine Companies: 60 entries, 4 new
-[OK] BusinessLine Economy: 60 entries, 0 new
-[OK] Business Standard Markets: 35 entries, 2 new
-[OK] Business Standard Companies: 35 entries, 3 new
+[OK] BusinessLine Companies: 60 entries, 1 new
+[OK] BusinessLine Economy: 60 entries, 1 new
+[OK] Business Standard Markets: 35 entries, 0 new
+[OK] Business Standard Companies: 35 entries, 2 new
 [OK] Business Standard Finance: 35 entries, 0 new
-[OK] Business Standard Economy: 35 entries, 0 new
-[OK] NDTV Profit Latest: 20 entries, 6 new
+[OK] Business Standard Economy: 35 entries, 1 new
+[OK] NDTV Profit Latest: 20 entries, 5 new
 [OK] TOI Business: 20 entries, 0 new
 [OK] The Hindu Business: 60 entries, 0 new
 [OK] The Hindu Economy: 60 entries, 0 new
 [OK] News18 Business: 200 entries, 0 new
 [OK] CNBC TV18 Markets: 200 entries, 0 new
 [OK] Investing.com India Stocks: 10 entries, 10 new
-[OK] ET International: 50 entries, 1 new
+[OK] ET International: 50 entries, 2 new
 [OK] BBC Business: 54 entries, 1 new
-[OK] BBC World: 32 entries, 4 new
-[OK] Guardian Business: 38 entries, 1 new
-[OK] Al Jazeera: 25 entries, 7 new
-[OK] CNBC Top News: 30 entries, 2 new
+[OK] BBC World: 32 entries, 1 new
+[OK] Guardian Business: 40 entries, 2 new
+[OK] Al Jazeera: 25 entries, 1 new
+[OK] CNBC Top News: 30 entries, 0 new
 [OK] CNBC World Markets: 30 entries, 0 new
 [OK] MarketWatch Top: 10 entries, 0 new
 [OK] NYT Business: 49 entries, 0 new
 [WARN] Yahoo Finance: could not fetch (<unknown>:53:4: mismatched tag)
 [OK] OilPrice: 15 entries, 0 new
 [OK] DW Business: 20 entries, 0 new
-[OK] SCMP Business: 50 entries, 0 new
+[OK] SCMP Business: 50 entries, 1 new
 
-49 new articles stored, 6 matched to tickers (0 flagged as tracker/listicle/index noise).
+36 new articles stored, 4 matched to tickers (2 flagged as tracker/listicle/index noise).
 
 === New signals ===
-[BULLISH] ITC.NS  (+0.94) [off-hours] ITC's Dark Fantasy looks beyond metros to fuel growth, as premium biscuit demand rises  — Economic Times Industry
-[BULLISH] ADANIGREEN.NS  (+0.74) [off-hours] CM Fadnavis orders probe into alleged Adani Green irregularities in Maharashtra's Tarali project  — Economic Times Industry
-[BULLISH] ITC.NS  (+0.54) [off-hours] ITC takes Dark Fantasy beyond metros, taps quick commerce for growth  — Business Standard Companies
-[neutral] VEDL.NS  (+0.00) [off-hours] Vedanta Iron and Steel Merger: A Step-By-Step Guide To The Share-Swap Terms  — NDTV Profit Latest
-[BEARISH] SBIN.NS  (-0.31) [off-hours] India's 10-year G-sec yield may ease to 7.1% by December-end, 6.75-7% by March 2027: SBI  — Economic Times Markets
-[BEARISH] ADANIGREEN.NS  (-0.42) [off-hours] Fadnavis orders probe into Adani Green’s Tarali project proposal, says company violated rules  — BusinessLine Companies
+[neutral] ONGC.NS  (+0.05) [off-hours] From election-day petition to vindication: ONGC's 13-year gas migration battle ends with Rs 16,371 cr Reliance settlement  — Economic Times Industry
+[neutral] ONGC.NS,RELIANCE.NS  (-0.15) [off-hours] From election-day petition to settlement: ONGC's 13 yr gas dispute ends  — Business Standard Companies
+[BEARISH] MARUTI.NS  (-0.74) [off-hours] Maruti Suzuki flags potential production disruption after fire incident at supplier's premises  — BusinessLine Companies
 ```
 
 ## LLM analyst (per-ticker)
 
 ```
-LLM analyst: queued 6 pair(s) — 6 newest-first, 0 gradeable backlog (28d..1d, headline mentions).
-  parse failed: no JSON array in 2 chars
-  gemini gemini-2.0-flash: http 404
-LLM analyst: scored 6 (headline, company) pair(s) with meta/muse-ember-1.1:free.
+LLM analyst: queued 4 pair(s) — 4 newest-first, 0 gradeable backlog (28d..1d, headline mentions).
+LLM analyst: scored 4 (headline, company) pair(s) with google/gemini-2.5-flash.
+  novel & strong — ONGC.NS +0.80: From election-day petition to vindication: ONGC's 13-year gas mig
 ```
 
 ## Signal scoreboard (last 30 days)
 
 ```
-=== Recent signals (last 15 of 691, 1-day horizon) ===
+=== Recent signals (last 15 of 689, 1-day horizon) ===
 date        symbol           sent   move%  hit  headline
 2026-12-10  JINDALSTEL.NS   -0.30   -1.19  YES  Negative breakout: These 5 stocks closed below their 20
 2026-12-10  LUPIN.NS        -0.40   -0.85  YES  Lupin subsidiary agrees to $30 million settlement in US
@@ -178,9 +174,9 @@ date        symbol           sent   move%  hit  headline
 
 === Hit rate by horizon ===
 horizon                    n    raw%  excess%   ±95%   verdict
-1d                       691    52.8     52.8    5.3   no edge
-3d                       635    49.9     50.6    5.5   no edge
-5d                       555    49.9     47.2    5.9   no edge
+1d                       689    52.8     52.8    5.3   no edge
+3d                       633    49.9     50.6    5.5   no edge
+5d                       553    49.9     47.2    5.9   no edge
   raw%   = direction correct (inflated by market drift)
   excess% = beat NIFTY over the same window — baseline is a clean 50%
   ±95% is Bonferroni-widened for 9 simultaneous tests: at plain
@@ -190,23 +186,23 @@ horizon                    n    raw%  excess%   ±95%   verdict
 === 1-day split: after-hours vs in-session ===
 group                      n    raw%  excess%   ±95%   verdict
 after-hours              418    55.0     53.6    6.8   no edge
-in-session               273    49.5     51.6    8.4   no edge
+in-session               271    49.4     51.7    8.4   no edge
 
 === 1-day split: novel vs descriptive ===
 group                      n    raw%  excess%   ±95%   verdict
 descriptive               79    59.5     67.1   14.7     EDGE?
-novel                    612    52.0     51.0    5.6   no edge
+novel                    610    52.0     51.0    5.6   no edge
 
 === 1-day split: headline vs body mention ===
 group                      n    raw%  excess%   ±95%   verdict
 body mention             102    48.0     52.9   13.7   no edge
-headline                 589    53.7     52.8    5.7   no edge
+headline                 587    53.7     52.8    5.7   no edge
 
 === By source (1-day, raw direction) ===
   CNBC TV18 Markets              78/146 (53%)
-  BusinessLine Companies         50/97 (52%)
+  BusinessLine Companies         49/96 (51%)
   NDTV Profit Latest             44/80 (55%)
-  Business Standard Companies    33/71 (46%)
+  Business Standard Companies    33/70 (47%)
   LiveMint Companies             32/54 (59%)
   LiveMint Markets               26/51 (51%)
   Economic Times Industry        17/43 (40%)
@@ -215,8 +211,8 @@ headline                 589    53.7     52.8    5.7   no edge
   Business Standard Markets      13/23 (57%)
 
 === VADER vs LLM analyst (same pairs, 1-day) ===
-  VADER  767/1596 (48%)
-  LLM    365/691 (53%)
+  VADER  766/1593 (48%)
+  LLM    364/689 (53%)
 
 ML dataset: 15333 labelled (article, company) rows — see ROADMAP_ML.md for the phase gates.
 
@@ -382,7 +378,7 @@ ML dataset: 15333 labelled (article, company) rows — see ROADMAP_ML.md for the
 ## Bot account (self-trading)
 
 ```
-NSE shut (Sun 13 Dec 12:33 IST) — news gathering only, no trades. Prices below are the last close.
+NSE shut (Sun 13 Dec 13:34 IST) — news gathering only, no trades. Prices below are the last close.
 
 Bot equity: Rs 4,574.41 (-8.51% since start) — cash Rs 3,795.31, 1 position(s)
   COALINDIA.NS      2 @ 391.83 -> 389.55 (-0.58%)
@@ -395,15 +391,15 @@ Learned sector weights: {"metals": 0.764, "consumer": 0.789, "energy": 0.606, "i
 ## Alert scan
 
 ```
-Alert written: 2 macro item(s)
+Alert written: 1 buy idea(s), 1 macro item(s)
 ```
 
 ## Sentiment export
 
 ```
-Exported 65 tickers to news_signal.json (window 7d, 580 scored pairs).
-  pipeline_ok=True data_through=2026-12-13T06:50:09+00:00 llm-scored 580/580 pairs (100%)
-  33 of 65 tickers are single-outlet or single-day (not corroborated — must not veto or sell).
+Exported 65 tickers to news_signal.json (window 7d, 582 scored pairs).
+  pipeline_ok=True data_through=2026-12-13T08:00:11+00:00 llm-scored 582/582 pairs (100%)
+  32 of 65 tickers are single-outlet or single-day (not corroborated — must not veto or sell).
   most negative: SBICARD.NS -0.50, INFY.NS -0.43, LUPIN.NS -0.40
   most positive: GODREJPROP.NS +0.70, SUNPHARMA.NS +0.68, COALINDIA.NS +0.64
 ```
