@@ -1,9 +1,9 @@
-# Stock digest — 2026-12-18 15:30
+# Stock digest — 2026-12-18 20:31
 
 ## Rescan history (tickers, noise, after-hours)
 
 ```
-Rescanning 174854 articles against 259 alias patterns...
+Rescanning 174910 articles against 259 alias patterns...
   ...2000
   ...4000
   ...6000
@@ -92,93 +92,103 @@ Rescanning 174854 articles against 259 alias patterns...
   ...172000
   ...174000
 
-Done. 174854 articles rescanned.
-  ticker-matched articles: 18494
+Done. 174910 articles rescanned.
+  ticker-matched articles: 18497
   flagged as noise:        10015
-  (article, company) pairs: 15896  — 0 awaiting LLM scoring
+  (article, company) pairs: 15904  — 0 awaiting LLM scoring
 ```
 
 ## News & signals
 
 ```
-[OK] Economic Times Markets: 50 entries, 1 new
+[OK] Economic Times Markets: 50 entries, 6 new
 [OK] Economic Times Stocks: 50 entries, 0 new
-[OK] Economic Times Economy: 50 entries, 1 new
-[OK] Economic Times Industry: 50 entries, 2 new
-[OK] LiveMint Markets: 35 entries, 2 new
-[OK] LiveMint Companies: 35 entries, 0 new
-[OK] LiveMint Money: 35 entries, 3 new
+[OK] Economic Times Economy: 50 entries, 4 new
+[OK] Economic Times Industry: 50 entries, 3 new
+[OK] LiveMint Markets: 35 entries, 13 new
+[OK] LiveMint Companies: 35 entries, 8 new
+[OK] LiveMint Money: 35 entries, 6 new
 [OK] LiveMint Economy: 35 entries, 0 new
-[OK] BusinessLine Markets: 60 entries, 0 new
+[OK] BusinessLine Markets: 60 entries, 10 new
 [OK] BusinessLine Stock Markets: 60 entries, 0 new
-[OK] BusinessLine Companies: 60 entries, 2 new
-[OK] BusinessLine Economy: 60 entries, 2 new
+[OK] BusinessLine Companies: 60 entries, 13 new
+[OK] BusinessLine Economy: 60 entries, 17 new
 [OK] Business Standard Markets: 35 entries, 2 new
-[OK] Business Standard Companies: 35 entries, 0 new
-[OK] Business Standard Finance: 35 entries, 0 new
-[OK] Business Standard Economy: 35 entries, 1 new
-[OK] NDTV Profit Latest: 20 entries, 12 new
-[OK] TOI Business: 20 entries, 0 new
-[OK] The Hindu Business: 60 entries, 1 new
+[OK] Business Standard Companies: 35 entries, 10 new
+[OK] Business Standard Finance: 35 entries, 6 new
+[OK] Business Standard Economy: 35 entries, 9 new
+[OK] NDTV Profit Latest: 20 entries, 20 new
+[OK] TOI Business: 20 entries, 1 new
+[OK] The Hindu Business: 60 entries, 10 new
 [OK] The Hindu Economy: 60 entries, 0 new
-[OK] News18 Business: 200 entries, 1 new
-[OK] CNBC TV18 Markets: 200 entries, 6 new
+[OK] News18 Business: 200 entries, 5 new
+[OK] CNBC TV18 Markets: 200 entries, 22 new
 [OK] Investing.com India Stocks: 10 entries, 10 new
-[OK] ET International: 50 entries, 0 new
-[OK] BBC Business: 49 entries, 0 new
-[OK] BBC World: 22 entries, 0 new
-[OK] Guardian Business: 40 entries, 2 new
-[OK] Al Jazeera: 25 entries, 3 new
-[OK] CNBC Top News: 30 entries, 1 new
+[OK] ET International: 50 entries, 4 new
+[OK] BBC Business: 49 entries, 4 new
+[OK] BBC World: 21 entries, 6 new
+[OK] Guardian Business: 40 entries, 4 new
+[OK] Al Jazeera: 25 entries, 24 new
+[OK] CNBC Top News: 30 entries, 13 new
 [OK] CNBC World Markets: 30 entries, 0 new
 [OK] MarketWatch Top: 10 entries, 2 new
-[OK] NYT Business: 50 entries, 0 new
+[OK] NYT Business: 49 entries, 12 new
 [WARN] Yahoo Finance: could not fetch (<unknown>:53:4: mismatched tag)
-[OK] OilPrice: 15 entries, 1 new
+[OK] OilPrice: 15 entries, 8 new
 [OK] DW Business: 20 entries, 0 new
-[OK] SCMP Business: 50 entries, 1 new
+[OK] SCMP Business: 50 entries, 2 new
 
-56 new articles stored, 3 matched to tickers (0 flagged as tracker/listicle/index noise).
+254 new articles stored, 15 matched to tickers (8 flagged as tracker/listicle/index noise).
 
 === New signals ===
-[BULLISH] BANKBARODA.NS,CANBK.NS,PNB.NS,SBIN.NS  (+0.60)  PSU bank stocks rally up to 3.5% on reports of proposed FDI limit hike to 49%  — The Hindu Business
-[BULLISH] BIOCON.NS,HDFCBANK.NS,SHRIRAMFIN.NS  (+0.47)  Shriram Finance, HDFC Bank to Biocon: Which stocks should investors buy, hold or sell?  — CNBC TV18 Markets
-[neutral] DMART.NS  (-0.08)  Radhakishan Damani-owned stock gets bearish call; brokerage sees shift in consumer habits as threat | Avenue Supermarts  — LiveMint Markets
+[BULLISH] AXISBANK.NS,CANBK.NS,HDFCBANK.NS  (+0.99) [off-hours] Credit card users alert! Check revised fees, rewards and benefits across banks from January 2027; here's what changes  — LiveMint Money
+[BULLISH] HAVELLS.NS  (+0.93) [off-hours] Atomberg vs Havells vs Orient Electric: Can new-age fan maker beat legacy players on D-Street after stellar IPO listing?  — LiveMint Markets
+[BULLISH] NYKAA.NS  (+0.68) [off-hours] Nykaa names three Gen Z winners as new faces  — BusinessLine Companies
+[BULLISH] SBIN.NS  (+0.64) [off-hours] Govt plans to raise foreign investment cap in SBI, 11 PSBs to 49%; mandate woman directors  — BusinessLine Economy
+[BULLISH] COALINDIA.NS  (+0.64) [off-hours] Govt aims to meet ₹1.5 trn stake sale, dividend target in FY27: Dipam secy  — Business Standard Economy
+[BULLISH] LUPIN.NS  (+0.64) [off-hours] Lupin to divest entire stake in Brazilian arm Medquímica to Biolab & Co for $40 million  — CNBC TV18 Markets
+[BULLISH] TECHM.NS,WIPRO.NS  (+0.54) [off-hours] Tech Mahindra overtakes Wipro in market capitalisation at ₹1.88 trillion  — Business Standard Companies
+[BULLISH] INDIGO.NS  (+0.48) [off-hours] IndiGo clarifies Rakesh Gangwal's reported talks with Adani Group are in personal capacity  — CNBC TV18 Markets
+[BULLISH] LUPIN.NS  (+0.38) [off-hours] Lupin to sell Brazilian subsidiary MedQuímica to Biolab after 11 years  — Business Standard Companies
+[neutral] COALINDIA.NS,LICI.NS,NHPC.NS,SAIL.NS  (+0.00) [off-hours] DIPAM targets Rs 1.5 lakh crore from disinvestment, dividends and InvITs in FY27  — Economic Times Economy
+[neutral] BPCL.NS  (+0.00) [off-hours] Broker’s call: BPCL (Reduce)  — BusinessLine Markets
+[neutral] VEDL.NS  (+0.00) [off-hours] Vedanta Aluminium joins FTSE index; Nuvama sees $320 million inflow  — BusinessLine Markets
+[neutral] ASHOKLEY.NS  (+0.00) [off-hours] Ashok Leyland incorporates wholly owned subsidiary in Indonesia  — BusinessLine Companies
 ```
 
 ## LLM analyst (per-ticker)
 
 ```
-LLM analyst: queued 8 pair(s) — 8 newest-first, 0 gradeable backlog (28d..1d, headline mentions).
-LLM analyst: scored 8 (headline, company) pair(s) with google/gemini-2.5-flash.
+LLM analyst: queued 19 pair(s) — 19 newest-first, 0 gradeable backlog (28d..1d, headline mentions).
+LLM analyst: scored 19 (headline, company) pair(s) with google/gemini-2.5-flash.
 ```
 
 ## Signal scoreboard (last 30 days)
 
 ```
-=== Recent signals (last 15 of 705, 1-day horizon) ===
+=== Recent signals (last 15 of 707, 1-day horizon) ===
 date        symbol           sent   move%  hit  headline
-2026-12-16  TMPV.NS         +0.40   -1.34  no   Tata Motors PV signs MoU with Gujarat for ₹4,000 crore 
-2026-12-16  TMPV.NS         +0.40   -1.34  no   Tata Motors Passenger Vehicles signs $435 million inves
-2026-12-16  VOLTAS.NS       -0.30   -1.63  YES  Voltas turned up the heat on competition amid margin pr
-2026-12-17  ADANIGREEN.NS   -0.50   +0.29  no   Rs 1.17 lakh crore wipeout! TCS, Adani Green, among top
-2026-12-17  AMBUJACEM.NS    +0.50   -1.35  no   NCLT approves Ambuja Cements merger with Orient Cement,
-2026-12-17  BPCL.NS         +0.50   +0.30  YES  BPCL has significant 're-rating' potential despite cape
-2026-12-17  COFORGE.NS      +0.50   +1.57  YES  Coforge Shares: HDFC Securities Initiates Coverage, Cal
-2026-12-17  DELHIVERY.NS    +0.30   -1.30  no   Delhivery opens 4,580 centres for walk-in bookings acro
-2026-12-17  MUTHOOTFIN.NS   -0.50   +0.52  no   Gold rates fluctuations impact: IIFL Finance vs Muthoot
-2026-12-17  ONGC.NS         +0.30   +1.30  YES  ONGC Videsh, Reliance and Repsol ink agreement to devel
-2026-12-17  ONGC.NS         +0.50   +1.30  YES  Reliance enters Venezuela oil production with ONGC, Rep
-2026-12-17  RELIANCE.NS     +0.50   +0.96  YES  Reliance enters Venezuela oil production with ONGC, Rep
-2026-12-17  TCS.NS          -0.90   +0.64  no   Rs 1.17 lakh crore wipeout! TCS, Adani Green, among top
-2026-12-17  ZYDUSLIFE.NS    +0.40   +0.04  YES  Zydus Lifesciences receives USFDA EIR for Ahmedabad man
-2026-12-17  ZYDUSLIFE.NS    +0.40   +0.04  YES  Zydus Lifesciences receives USFDA EIR for Ahmedabad pla
+2026-12-17  ADANIGREEN.NS   -0.50   +0.91  no   Rs 1.17 lakh crore wipeout! TCS, Adani Green, among top
+2026-12-17  AMBUJACEM.NS    +0.50   -1.12  no   NCLT approves Ambuja Cements merger with Orient Cement,
+2026-12-17  BPCL.NS         +0.50   +0.64  YES  BPCL has significant 're-rating' potential despite cape
+2026-12-17  COFORGE.NS      +0.30   +3.19  YES  Broker’s Call: Coforge (Buy)
+2026-12-17  COFORGE.NS      +0.50   +3.19  YES  Coforge Shares: HDFC Securities Initiates Coverage, Cal
+2026-12-17  DELHIVERY.NS    +0.30   -0.57  no   Delhivery opens 4,580 centres for walk-in bookings acro
+2026-12-17  MUTHOOTFIN.NS   -0.50   +0.02  no   Gold rates fluctuations impact: IIFL Finance vs Muthoot
+2026-12-17  ONGC.NS         +0.30   +0.70  YES  ONGC Videsh, Reliance and Repsol ink agreement to devel
+2026-12-17  ONGC.NS         +0.50   +0.70  YES  Reliance enters Venezuela oil production with ONGC, Rep
+2026-12-17  RELIANCE.NS     +0.50   +0.16  YES  Reliance enters Venezuela oil production with ONGC, Rep
+2026-12-17  TCS.NS          -0.90   +1.80  no   Rs 1.17 lakh crore wipeout! TCS, Adani Green, among top
+2026-12-17  VEDL.NS         +0.30   +1.93  YES  Vedanta in talks with Odisha for fresh bauxite supplies
+2026-12-17  ZYDUSLIFE.NS    +0.30   +0.43  YES  Why Bernstein remains bullish on Zydus Lifesciences aft
+2026-12-17  ZYDUSLIFE.NS    +0.40   +0.43  YES  Zydus Lifesciences receives USFDA EIR for Ahmedabad man
+2026-12-17  ZYDUSLIFE.NS    +0.40   +0.43  YES  Zydus Lifesciences receives USFDA EIR for Ahmedabad pla
 
 === Hit rate by horizon ===
 horizon                    n    raw%  excess%   ±95%   verdict
-1d                       705    56.5     58.3    5.1     EDGE?
-3d                       656    55.2     53.2    5.4   no edge
-5d                       579    53.0     53.2    5.8   no edge
+1d                       707    56.6     58.6    5.1     EDGE?
+3d                       655    55.1     54.0    5.4   no edge
+5d                       578    53.1     53.3    5.8   no edge
   raw%   = direction correct (inflated by market drift)
   excess% = beat NIFTY over the same window — baseline is a clean 50%
   ±95% is Bonferroni-widened for 9 simultaneous tests: at plain
@@ -187,36 +197,36 @@ horizon                    n    raw%  excess%   ±95%   verdict
 
 === 1-day split: after-hours vs in-session ===
 group                      n    raw%  excess%   ±95%   verdict
-after-hours              408    58.3     59.6    6.7     EDGE?
-in-session               297    53.9     56.6    8.0   no edge
+after-hours              410    58.5     59.8    6.7     EDGE?
+in-session               297    53.9     56.9    8.0   no edge
 
 === 1-day split: novel vs descriptive ===
 group                      n    raw%  excess%   ±95%   verdict
-descriptive               91    61.5     68.1   13.5     EDGE?
-novel                    614    55.7     56.8    5.5     EDGE?
+descriptive               93    62.4     67.7   13.4     EDGE?
+novel                    614    55.7     57.2    5.5     EDGE?
 
 === 1-day split: headline vs body mention ===
 group                      n    raw%  excess%   ±95%   verdict
-body mention             107    57.0     64.5   12.8     EDGE?
-headline                 598    56.4     57.2    5.6     EDGE?
+body mention             107    57.0     63.6   12.9     EDGE?
+headline                 600    56.5     57.7    5.6     EDGE?
 
 === By source (1-day, raw direction) ===
   CNBC TV18 Markets              96/166 (58%)
   BusinessLine Companies         49/92 (53%)
   NDTV Profit Latest             48/83 (58%)
-  Business Standard Companies    34/62 (55%)
+  Business Standard Companies    35/63 (56%)
   LiveMint Companies             33/51 (65%)
   LiveMint Markets               25/49 (51%)
   Economic Times Industry        20/43 (47%)
   Business Standard Markets      17/34 (50%)
-  BusinessLine Markets           24/31 (77%)
+  BusinessLine Markets           25/32 (78%)
   The Hindu Business             18/29 (62%)
 
 === VADER vs LLM analyst (same pairs, 1-day) ===
-  VADER  858/1744 (49%)
-  LLM    398/705 (56%)
+  VADER  864/1742 (50%)
+  LLM    400/707 (57%)
 
-ML dataset: 15914 labelled (article, company) rows — see ROADMAP_ML.md for the phase gates.
+ML dataset: 15941 labelled (article, company) rows — see ROADMAP_ML.md for the phase gates.
 
 === ✅ verdict journal (5-day outcomes) ===
   2026-07-02  COALINDIA.NS     -6.95%  Coal India's SECL strengthens monsoon measures for
@@ -374,18 +384,18 @@ ML dataset: 15914 labelled (article, company) rows — see ROADMAP_ML.md for the
   2026-12-08  ADANIPOWER.NS    +2.92%  Adani Power best placed to benefit from Rs 15/unit
   2026-12-08  HDFCBANK.NS      +0.38%  This beaten-down stock under  ₹50 bags orders from
   2026-12-09  COALINDIA.NS     -2.28%  Coal India bags Rs 8,000-cr order for 975-MW solar
-  2026-12-16  INDUSINDBK.NS    +1.36%  IndusInd Bank targets 65% retail assets share by F
-  2026-12-16  SBIN.NS          +3.07%  SBI lending rates rise by 50 bps: Check revised EB
-  → 88/157 positive, avg +0.07%
+  2026-12-16  INDUSINDBK.NS    +3.42%  IndusInd Bank targets 65% retail assets share by F
+  2026-12-16  SBIN.NS          +3.54%  SBI lending rates rise by 50 bps: Check revised EB
+  → 88/157 positive, avg +0.09%
 ```
 
 ## Bot account (self-trading)
 
 ```
-NSE shut (Fri 18 Dec 15:33 IST) — news gathering only, no trades. Prices below are the last close.
+NSE shut (Fri 18 Dec 20:33 IST) — news gathering only, no trades. Prices below are the last close.
 
-Bot equity: Rs 4,573.91 (-8.52% since start) — cash Rs 3,795.31, 1 position(s)
-  COALINDIA.NS      2 @ 391.83 -> 389.30 (-0.64%)
+Bot equity: Rs 4,571.61 (-8.57% since start) — cash Rs 3,795.31, 1 position(s)
+  COALINDIA.NS      2 @ 391.83 -> 388.15 (-0.94%)
 Record: 13/38 wins, avg -1.21% per trade
 Learned source trust — high: LiveMint Economy 1.40, Business Standard Economy 1.36, LiveMint Companies 1.14
                        low: Business Standard Markets 0.95, Business Standard Finance 0.83, LiveMint Money 0.67
@@ -395,15 +405,15 @@ Learned sector weights: {"metals": 0.764, "consumer": 0.789, "energy": 0.606, "i
 ## Alert scan
 
 ```
-No alerts this window.
+Alert written: 4 macro item(s)
 ```
 
 ## Sentiment export
 
 ```
-Exported 68 tickers to news_signal.json (window 7d, 623 scored pairs).
-  pipeline_ok=True data_through=2026-12-18T10:00:22+00:00 llm-scored 623/623 pairs (100%)
-  31 of 68 tickers are single-outlet or single-day (not corroborated — must not veto or sell).
+Exported 68 tickers to news_signal.json (window 7d, 619 scored pairs).
+  pipeline_ok=True data_through=2026-12-18T15:00:53+00:00 llm-scored 619/619 pairs (100%)
+  32 of 68 tickers are single-outlet or single-day (not corroborated — must not veto or sell).
   most negative: PETRONET.NS -0.56, ADANIGREEN.NS -0.50, HINDZINC.NS -0.50
-  most positive: MOTHERSON.NS +0.80, SUNPHARMA.NS +0.56, AMBUJACEM.NS +0.50
+  most positive: MOTHERSON.NS +0.80, SUNPHARMA.NS +0.60, AMBUJACEM.NS +0.50
 ```
