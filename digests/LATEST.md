@@ -1,9 +1,9 @@
-# Stock digest — 2026-12-19 13:30
+# Stock digest — 2026-12-19 14:30
 
 ## Rescan history (tickers, noise, after-hours)
 
 ```
-Rescanning 175587 articles against 259 alias patterns...
+Rescanning 175633 articles against 259 alias patterns...
   ...2000
   ...4000
   ...6000
@@ -92,43 +92,43 @@ Rescanning 175587 articles against 259 alias patterns...
   ...172000
   ...174000
 
-Done. 175587 articles rescanned.
-  ticker-matched articles: 18534
+Done. 175633 articles rescanned.
+  ticker-matched articles: 18536
   flagged as noise:        10032
-  (article, company) pairs: 15947  — 0 awaiting LLM scoring
+  (article, company) pairs: 15949  — 0 awaiting LLM scoring
 ```
 
 ## News & signals
 
 ```
-[OK] Economic Times Markets: 50 entries, 3 new
+[OK] Economic Times Markets: 50 entries, 0 new
 [OK] Economic Times Stocks: 50 entries, 0 new
-[OK] Economic Times Economy: 50 entries, 1 new
-[OK] Economic Times Industry: 50 entries, 0 new
-[OK] LiveMint Markets: 35 entries, 2 new
+[OK] Economic Times Economy: 50 entries, 0 new
+[OK] Economic Times Industry: 50 entries, 1 new
+[OK] LiveMint Markets: 35 entries, 0 new
 [OK] LiveMint Companies: 35 entries, 0 new
-[OK] LiveMint Money: 35 entries, 2 new
-[OK] LiveMint Economy: 35 entries, 1 new
-[OK] BusinessLine Markets: 60 entries, 0 new
+[OK] LiveMint Money: 35 entries, 3 new
+[OK] LiveMint Economy: 35 entries, 0 new
+[OK] BusinessLine Markets: 60 entries, 2 new
 [OK] BusinessLine Stock Markets: 60 entries, 0 new
-[OK] BusinessLine Companies: 60 entries, 1 new
+[OK] BusinessLine Companies: 60 entries, 0 new
 [OK] BusinessLine Economy: 60 entries, 0 new
-[OK] Business Standard Markets: 35 entries, 1 new
-[OK] Business Standard Companies: 35 entries, 0 new
+[OK] Business Standard Markets: 35 entries, 0 new
+[OK] Business Standard Companies: 35 entries, 1 new
 [OK] Business Standard Finance: 35 entries, 0 new
-[OK] Business Standard Economy: 35 entries, 0 new
-[OK] NDTV Profit Latest: 20 entries, 14 new
-[OK] TOI Business: 20 entries, 1 new
+[OK] Business Standard Economy: 35 entries, 1 new
+[OK] NDTV Profit Latest: 20 entries, 0 new
+[OK] TOI Business: 20 entries, 0 new
 [OK] The Hindu Business: 60 entries, 0 new
 [OK] The Hindu Economy: 60 entries, 0 new
 [OK] News18 Business: 200 entries, 0 new
-[OK] CNBC TV18 Markets: 200 entries, 0 new
+[OK] CNBC TV18 Markets: 200 entries, 2 new
 [OK] Investing.com India Stocks: 10 entries, 10 new
-[OK] ET International: 50 entries, 0 new
-[OK] BBC Business: 49 entries, 2 new
-[OK] BBC World: 22 entries, 0 new
-[OK] Guardian Business: 40 entries, 2 new
-[OK] Al Jazeera: 25 entries, 5 new
+[OK] ET International: 50 entries, 1 new
+[OK] BBC Business: 49 entries, 0 new
+[OK] BBC World: 22 entries, 2 new
+[OK] Guardian Business: 40 entries, 0 new
+[OK] Al Jazeera: 25 entries, 4 new
 [OK] CNBC Top News: 30 entries, 0 new
 [OK] CNBC World Markets: 30 entries, 0 new
 [OK] MarketWatch Top: 10 entries, 0 new
@@ -136,36 +136,39 @@ Done. 175587 articles rescanned.
 [WARN] Yahoo Finance: could not fetch (<unknown>:53:4: mismatched tag)
 [OK] OilPrice: 15 entries, 0 new
 [OK] DW Business: 20 entries, 0 new
-[OK] SCMP Business: 50 entries, 1 new
+[OK] SCMP Business: 50 entries, 0 new
 
-46 new articles stored, 2 matched to tickers (0 flagged as tracker/listicle/index noise).
+27 new articles stored, 3 matched to tickers (0 flagged as tracker/listicle/index noise).
 
 === New signals ===
-[BULLISH] SBIN.NS  (+0.60) [off-hours] RBI likely to hold rates steady until Union Budget, shift stance to neutral: SBI Research  — Economic Times Economy
-[BEARISH] UBL.NS  (-0.38) [off-hours] ​Radhakishan Damani’s portfolio: Top 5 laggards of 2026 and stocks that bucked the trend  — Economic Times Markets
+[BULLISH] ONGC.NS  (+0.83) [off-hours] ONGC sets up wholly owned subsidiary in US to expand overseas energy presence  — Economic Times Industry
+[BULLISH] RELIANCE.NS  (+0.51) [off-hours] Reliance Industries shuts down China-based subsidiary Radisys Shanghai  — Business Standard Companies
+[BEARISH] SBIN.NS  (-0.81) [off-hours] SBI warns customers against fake reward points messages carrying malicious APK links: What you should know  — LiveMint Money
 ```
 
 ## LLM analyst (per-ticker)
 
 ```
-LLM analyst: queued 2 pair(s) — 2 newest-first, 0 gradeable backlog (28d..1d, headline mentions).
-LLM analyst: scored 2 (headline, company) pair(s) with google/gemini-2.5-flash.
+LLM analyst: queued 3 pair(s) — 3 newest-first, 0 gradeable backlog (28d..1d, headline mentions).
+  parse failed: no JSON array in 3 chars
+  gemini gemini-2.0-flash: http 404
+LLM analyst: scored 3 (headline, company) pair(s) with prime-intellect/intellect-4:free.
 ```
 
 ## Signal scoreboard (last 30 days)
 
 ```
-=== Recent signals (last 15 of 687, 1-day horizon) ===
+=== Recent signals (last 15 of 689, 1-day horizon) ===
 date        symbol           sent   move%  hit  headline
-2026-12-17  COFORGE.NS      +0.30   +3.19  YES  Broker’s Call: Coforge (Buy)
-2026-12-17  COFORGE.NS      +0.50   +3.19  YES  Coforge Shares: HDFC Securities Initiates Coverage, Cal
-2026-12-17  DELHIVERY.NS    +0.30   -0.57  no   Delhivery opens 4,580 centres for walk-in bookings acro
 2026-12-17  INDIGO.NS       -0.40   -2.24  YES  Adani Group in talks with IndiGo co-founder Gangwal ove
 2026-12-17  INDIGO.NS       -0.40   -2.24  YES  Adani eyes airline venture with IndiGo co-founder Rakes
 2026-12-17  INDIGO.NS       -0.40   -2.24  YES  Adani in talks with IndiGo co-founder Gangwal over airl
 2026-12-17  INDIGO.NS       -0.40   -2.24  YES  Adani in talks with IndiGo co-founder Gangwal over airl
+2026-12-17  MUTHOOTFIN.NS   -0.50   +0.02  no   Gold rates fluctuations impact: IIFL Finance vs Muthoot
 2026-12-17  ONGC.NS         +0.30   +0.70  YES  ONGC Videsh, Reliance and Repsol ink agreement to devel
 2026-12-17  ONGC.NS         +0.50   +0.70  YES  Reliance enters Venezuela oil production with ONGC, Rep
+2026-12-17  PAYTM.NS        +0.30   +1.16  YES  Allahabad High Court stays ₹704 crore GST demand order 
+2026-12-17  PAYTM.NS        +0.30   +1.16  YES  Paytm shares in focus: Allahabad HC stays  ₹704 crore G
 2026-12-17  RELIANCE.NS     +0.50   +0.16  YES  Reliance enters Venezuela oil production with ONGC, Rep
 2026-12-17  TCS.NS          -0.90   +1.80  no   Rs 1.17 lakh crore wipeout! TCS, Adani Green, among top
 2026-12-17  VEDL.NS         +0.30   +1.93  YES  Vedanta in talks with Odisha for fresh bauxite supplies
@@ -175,9 +178,9 @@ date        symbol           sent   move%  hit  headline
 
 === Hit rate by horizon ===
 horizon                    n    raw%  excess%   ±95%   verdict
-1d                       687    57.4     58.8    5.2     EDGE?
-3d                       630    55.1     54.3    5.5   no edge
-5d                       546    54.0     54.8    5.9   no edge
+1d                       689    57.5     58.9    5.2     EDGE?
+3d                       631    55.0     54.0    5.5   no edge
+5d                       554    53.8     54.5    5.9   no edge
   raw%   = direction correct (inflated by market drift)
   excess% = beat NIFTY over the same window — baseline is a clean 50%
   ±95% is Bonferroni-widened for 9 simultaneous tests: at plain
@@ -186,36 +189,36 @@ horizon                    n    raw%  excess%   ±95%   verdict
 
 === 1-day split: after-hours vs in-session ===
 group                      n    raw%  excess%   ±95%   verdict
-after-hours              405    58.5     60.5    6.7     EDGE?
+after-hours              407    58.7     60.7    6.7     EDGE?
 in-session               282    55.7     56.4    8.2   no edge
 
 === 1-day split: novel vs descriptive ===
 group                      n    raw%  excess%   ±95%   verdict
-descriptive               91    65.9     67.0   13.7     EDGE?
-novel                    596    56.0     57.6    5.6     EDGE?
+descriptive               92    66.3     67.4   13.6     EDGE?
+novel                    597    56.1     57.6    5.6     EDGE?
 
 === 1-day split: headline vs body mention ===
 group                      n    raw%  excess%   ±95%   verdict
-body mention             105    58.1     63.8   13.0     EDGE?
-headline                 582    57.2     57.9    5.7     EDGE?
+body mention             106    57.5     64.2   12.9     EDGE?
+headline                 583    57.5     58.0    5.7     EDGE?
 
 === By source (1-day, raw direction) ===
-  CNBC TV18 Markets              95/162 (59%)
+  CNBC TV18 Markets              96/162 (59%)
   BusinessLine Companies         47/90 (52%)
   NDTV Profit Latest             47/81 (58%)
   Business Standard Companies    36/64 (56%)
   LiveMint Companies             32/49 (65%)
-  LiveMint Markets               24/45 (53%)
+  LiveMint Markets               25/47 (53%)
   Economic Times Industry        20/43 (47%)
   BusinessLine Markets           25/31 (81%)
   Business Standard Markets      17/31 (55%)
   The Hindu Business             18/29 (62%)
 
 === VADER vs LLM analyst (same pairs, 1-day) ===
-  VADER  850/1710 (50%)
-  LLM    394/687 (57%)
+  VADER  850/1714 (50%)
+  LLM    396/689 (57%)
 
-ML dataset: 15968 labelled (article, company) rows — see ROADMAP_ML.md for the phase gates.
+ML dataset: 15972 labelled (article, company) rows — see ROADMAP_ML.md for the phase gates.
 
 === ✅ verdict journal (5-day outcomes) ===
   2026-07-02  COALINDIA.NS     -6.95%  Coal India's SECL strengthens monsoon measures for
@@ -381,7 +384,7 @@ ML dataset: 15968 labelled (article, company) rows — see ROADMAP_ML.md for the
 ## Bot account (self-trading)
 
 ```
-NSE shut (Sat 19 Dec 13:33 IST) — news gathering only, no trades. Prices below are the last close.
+NSE shut (Sat 19 Dec 14:34 IST) — news gathering only, no trades. Prices below are the last close.
 
 Bot equity: Rs 4,571.61 (-8.57% since start) — cash Rs 3,795.31, 1 position(s)
   COALINDIA.NS      2 @ 391.83 -> 388.15 (-0.94%)
@@ -394,14 +397,14 @@ Learned sector weights: {"metals": 0.764, "consumer": 0.789, "energy": 0.606, "i
 ## Alert scan
 
 ```
-Alert written: 1 macro item(s)
+No alerts this window.
 ```
 
 ## Sentiment export
 
 ```
-Exported 68 tickers to news_signal.json (window 7d, 622 scored pairs).
-  pipeline_ok=True data_through=2026-12-19T08:00:11+00:00 llm-scored 622/622 pairs (100%)
+Exported 68 tickers to news_signal.json (window 7d, 616 scored pairs).
+  pipeline_ok=True data_through=2026-12-19T08:55:33+00:00 llm-scored 616/616 pairs (100%)
   31 of 68 tickers are single-outlet or single-day (not corroborated — must not veto or sell).
   most negative: DRREDDY.NS -0.60, PETRONET.NS -0.56, ADANIGREEN.NS -0.50
   most positive: MOTHERSON.NS +0.80, AMBUJACEM.NS +0.50, SAIL.NS +0.50
