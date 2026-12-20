@@ -1,9 +1,9 @@
-# Stock digest — 2026-12-20 08:30
+# Stock digest — 2026-12-20 09:30
 
 ## Rescan history (tickers, noise, after-hours)
 
 ```
-Rescanning 175924 articles against 259 alias patterns...
+Rescanning 175993 articles against 259 alias patterns...
   ...2000
   ...4000
   ...6000
@@ -92,10 +92,10 @@ Rescanning 175924 articles against 259 alias patterns...
   ...172000
   ...174000
 
-Done. 175924 articles rescanned.
-  ticker-matched articles: 18557
-  flagged as noise:        10037
-  (article, company) pairs: 15971  — 0 awaiting LLM scoring
+Done. 175993 articles rescanned.
+  ticker-matched articles: 18564
+  flagged as noise:        10039
+  (article, company) pairs: 15978  — 0 awaiting LLM scoring
 ```
 
 ## News & signals
@@ -104,55 +104,47 @@ Done. 175924 articles rescanned.
 [OK] Economic Times Markets: 50 entries, 0 new
 [OK] Economic Times Stocks: 50 entries, 0 new
 [OK] Economic Times Economy: 50 entries, 0 new
-[OK] Economic Times Industry: 50 entries, 1 new
-[OK] LiveMint Markets: 35 entries, 5 new
-[OK] LiveMint Companies: 35 entries, 7 new
-[OK] LiveMint Money: 35 entries, 5 new
+[OK] Economic Times Industry: 50 entries, 0 new
+[OK] LiveMint Markets: 35 entries, 1 new
+[OK] LiveMint Companies: 35 entries, 2 new
+[OK] LiveMint Money: 35 entries, 2 new
 [OK] LiveMint Economy: 35 entries, 0 new
 [OK] BusinessLine Markets: 60 entries, 0 new
 [OK] BusinessLine Stock Markets: 60 entries, 0 new
 [OK] BusinessLine Companies: 60 entries, 0 new
-[OK] BusinessLine Economy: 60 entries, 0 new
-[OK] Business Standard Markets: 35 entries, 1 new
+[OK] BusinessLine Economy: 60 entries, 1 new
+[OK] Business Standard Markets: 35 entries, 0 new
 [OK] Business Standard Companies: 35 entries, 0 new
-[OK] Business Standard Finance: 35 entries, 0 new
+[OK] Business Standard Finance: 35 entries, 1 new
 [OK] Business Standard Economy: 35 entries, 0 new
-[OK] NDTV Profit Latest: 20 entries, 11 new
+[OK] NDTV Profit Latest: 20 entries, 9 new
 [OK] TOI Business: 20 entries, 0 new
 [OK] The Hindu Business: 60 entries, 0 new
 [OK] The Hindu Economy: 60 entries, 0 new
 [OK] News18 Business: 200 entries, 0 new
 [OK] CNBC TV18 Markets: 200 entries, 0 new
 [OK] Investing.com India Stocks: 10 entries, 10 new
-[OK] ET International: 50 entries, 6 new
+[OK] ET International: 50 entries, 1 new
 [OK] BBC Business: 49 entries, 0 new
-[OK] BBC World: 22 entries, 3 new
+[OK] BBC World: 22 entries, 0 new
 [OK] Guardian Business: 40 entries, 0 new
-[OK] Al Jazeera: 25 entries, 17 new
+[OK] Al Jazeera: 25 entries, 5 new
 [OK] CNBC Top News: 30 entries, 0 new
 [OK] CNBC World Markets: 30 entries, 0 new
 [OK] MarketWatch Top: 10 entries, 0 new
 [OK] NYT Business: 49 entries, 0 new
 [WARN] Yahoo Finance: could not fetch (<unknown>:53:4: mismatched tag)
-[OK] OilPrice: 15 entries, 2 new
+[OK] OilPrice: 15 entries, 0 new
 [OK] DW Business: 20 entries, 0 new
-[OK] SCMP Business: 50 entries, 1 new
+[OK] SCMP Business: 50 entries, 0 new
 
-69 new articles stored, 7 matched to tickers (2 flagged as tracker/listicle/index noise).
-
-=== New signals ===
-[BULLISH] BANKBARODA.NS  (+0.91) [off-hours] Bank of Baroda Golden Goal FD rates rise: What  ₹5 lakh,  ₹10 lakh and  ₹20 lakh deposits can earn over 555 days right now  — LiveMint Money
-[BULLISH] SUNPHARMA.NS  (+0.53) [off-hours] Sun Pharma eyes revenue growth, cost synergies after Organon acquisition  — Business Standard Markets
-[BULLISH] ASHOKLEY.NS  (+0.32) [off-hours] Ashok Leyland sets up Indonesia subsidiary to expand commercial vehicle business in Southeast Asia  — LiveMint Companies
-[neutral] GAIL.NS  (+0.00) [off-hours] Corporate Actions This Week: GAIL, Bosch, Bambino Agro Industries In Focus | Full List  — NDTV Profit Latest
-[neutral] BIOCON.NS,CIPLA.NS,DRREDDY.NS  (-0.09) [off-hours] US biosimilars law could boost Indian drugmakers, but access remains a challenge  — LiveMint Companies
+32 new articles stored, 1 matched to tickers (1 flagged as tracker/listicle/index noise).
 ```
 
 ## LLM analyst (per-ticker)
 
 ```
-LLM analyst: queued 7 pair(s) — 7 newest-first, 0 gradeable backlog (28d..1d, headline mentions).
-LLM analyst: scored 7 (headline, company) pair(s) with google/gemini-2.5-flash.
+LLM analyst: nothing new to score.
 ```
 
 ## Signal scoreboard (last 30 days)
@@ -215,7 +207,7 @@ headline                 575    57.9     58.6    5.7     EDGE?
   The Hindu Business             18/29 (62%)
 
 === VADER vs LLM analyst (same pairs, 1-day) ===
-  VADER  834/1687 (49%)
+  VADER  833/1686 (49%)
   LLM    392/678 (58%)
 
 ML dataset: 15972 labelled (article, company) rows — see ROADMAP_ML.md for the phase gates.
@@ -384,7 +376,7 @@ ML dataset: 15972 labelled (article, company) rows — see ROADMAP_ML.md for the
 ## Bot account (self-trading)
 
 ```
-NSE shut (Sun 20 Dec 08:34 IST) — news gathering only, no trades. Prices below are the last close.
+NSE shut (Sun 20 Dec 09:33 IST) — news gathering only, no trades. Prices below are the last close.
 
 Bot equity: Rs 4,571.61 (-8.57% since start) — cash Rs 3,795.31, 1 position(s)
   COALINDIA.NS      2 @ 391.83 -> 388.15 (-0.94%)
