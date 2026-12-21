@@ -1,9 +1,9 @@
-# Stock digest — 2026-12-21 12:30
+# Stock digest — 2026-12-21 13:31
 
 ## Rescan history (tickers, noise, after-hours)
 
 ```
-Rescanning 176788 articles against 259 alias patterns...
+Rescanning 176848 articles against 259 alias patterns...
   ...2000
   ...4000
   ...6000
@@ -93,95 +93,97 @@ Rescanning 176788 articles against 259 alias patterns...
   ...174000
   ...176000
 
-Done. 176788 articles rescanned.
-  ticker-matched articles: 18612
+Done. 176848 articles rescanned.
+  ticker-matched articles: 18615
   flagged as noise:        10075
-  (article, company) pairs: 16023  — 0 awaiting LLM scoring
+  (article, company) pairs: 16027  — 0 awaiting LLM scoring
 ```
 
 ## News & signals
 
 ```
-[OK] Economic Times Markets: 50 entries, 1 new
+[OK] Economic Times Markets: 50 entries, 3 new
 [OK] Economic Times Stocks: 50 entries, 0 new
 [OK] Economic Times Economy: 50 entries, 0 new
-[OK] Economic Times Industry: 50 entries, 2 new
-[OK] LiveMint Markets: 35 entries, 6 new
-[OK] LiveMint Companies: 35 entries, 1 new
+[OK] Economic Times Industry: 50 entries, 1 new
+[OK] LiveMint Markets: 35 entries, 4 new
+[OK] LiveMint Companies: 35 entries, 4 new
 [OK] LiveMint Money: 35 entries, 2 new
 [OK] LiveMint Economy: 35 entries, 0 new
-[OK] BusinessLine Markets: 60 entries, 2 new
+[OK] BusinessLine Markets: 60 entries, 0 new
 [OK] BusinessLine Stock Markets: 60 entries, 0 new
 [OK] BusinessLine Companies: 60 entries, 2 new
 [OK] BusinessLine Economy: 60 entries, 1 new
-[OK] Business Standard Markets: 35 entries, 2 new
-[OK] Business Standard Companies: 35 entries, 1 new
-[OK] Business Standard Finance: 35 entries, 2 new
+[OK] Business Standard Markets: 35 entries, 3 new
+[OK] Business Standard Companies: 35 entries, 2 new
+[OK] Business Standard Finance: 35 entries, 1 new
 [OK] Business Standard Economy: 35 entries, 0 new
 [OK] NDTV Profit Latest: 20 entries, 10 new
 [OK] TOI Business: 20 entries, 1 new
-[OK] The Hindu Business: 60 entries, 0 new
+[OK] The Hindu Business: 60 entries, 1 new
 [OK] The Hindu Economy: 60 entries, 0 new
-[OK] News18 Business: 200 entries, 0 new
-[OK] CNBC TV18 Markets: 200 entries, 8 new
+[OK] News18 Business: 200 entries, 2 new
+[OK] CNBC TV18 Markets: 200 entries, 3 new
 [OK] Investing.com India Stocks: 10 entries, 10 new
-[OK] ET International: 50 entries, 1 new
+[OK] ET International: 50 entries, 0 new
 [OK] BBC Business: 49 entries, 0 new
-[OK] BBC World: 22 entries, 1 new
-[OK] Guardian Business: 40 entries, 1 new
-[OK] Al Jazeera: 25 entries, 3 new
-[OK] CNBC Top News: 30 entries, 1 new
+[OK] BBC World: 22 entries, 0 new
+[OK] Guardian Business: 40 entries, 5 new
+[OK] Al Jazeera: 25 entries, 0 new
+[OK] CNBC Top News: 30 entries, 2 new
 [OK] CNBC World Markets: 30 entries, 0 new
 [OK] MarketWatch Top: 10 entries, 0 new
 [OK] NYT Business: 49 entries, 0 new
 [WARN] Yahoo Finance: could not fetch (<unknown>:53:4: mismatched tag)
-[OK] OilPrice: 15 entries, 0 new
+[OK] OilPrice: 15 entries, 1 new
 [OK] DW Business: 20 entries, 0 new
-[OK] SCMP Business: 50 entries, 2 new
+[OK] SCMP Business: 50 entries, 0 new
 
-60 new articles stored, 3 matched to tickers (0 flagged as tracker/listicle/index noise).
+58 new articles stored, 7 matched to tickers (1 flagged as tracker/listicle/index noise).
 
 === New signals ===
-[BULLISH] ADANIENT.NS  (+0.89)  Adani Enterprises bond: Earn fixed return of 8.80% annually; check interest income on  ₹1 lakh, 2 lakh investments  — LiveMint Markets
-[BEARISH] BEL.NS,MAZDOCK.NS  (-0.30)  HAL vs BEL vs BDL vs Mazagon Dock Shipbuilders: Best defence stock to buy? Know experts' views, target price, stop-loss  — LiveMint Markets
-[BEARISH] SBIN.NS  (-0.57)  SBI plans to discontinue YONO Lite: How users can migrate to YONO  — Business Standard Finance
+[BULLISH] TRENT.NS,UNITDSPR.NS  (+0.92)  Allied Blenders, United Spirits among Karan Taurani’s top AlcoBev picks; prefers spirits over beer  — CNBC TV18 Markets
+[BULLISH] HAL.NS  (+0.84)  Nifty India Defence index rallies 14% in 1 month, hits new high; here's why  — Business Standard Markets
+[BULLISH] HDFCBANK.NS,NESTLEIND.NS  (+0.82)  Stocks to buy in 2027: HDFC Bank, Nestle, and 4 others with up to 36% upside potential. Own any?  — Economic Times Markets
+[BULLISH] INDIGO.NS  (+0.75)  IndiGo Ventures invests in enterprise agentic AI firm NuPlay AI  — BusinessLine Companies
+[BULLISH] ABB.NS  (+0.68)  ABB bags ₹271 crore order to supply traction systems for 153 locomotives  — Business Standard Companies
+[BULLISH] IOC.NS  (+0.61)  Five top Indian Oil Corporation executives retire after serving the PUS for more than three decades  — LiveMint Companies
+[neutral] TMPV.NS  (-0.23)  Tata Motors vs Foxconn: Madras HC blocks Model A SUV's manufacture, sale and advertising — here's why  — LiveMint Companies
 ```
 
 ## LLM analyst (per-ticker)
 
 ```
-LLM analyst: queued 4 pair(s) — 4 newest-first, 0 gradeable backlog (28d..1d, headline mentions).
-  parse failed: no JSON array in 3 chars
-  gemini gemini-2.0-flash: http 404
-LLM analyst: scored 4 (headline, company) pair(s) with recursive/flint-v1.1:free.
+LLM analyst: queued 9 pair(s) — 9 newest-first, 0 gradeable backlog (28d..1d, headline mentions).
+LLM analyst: scored 9 (headline, company) pair(s) with google/gemini-2.5-flash.
 ```
 
 ## Signal scoreboard (last 30 days)
 
 ```
-=== Recent signals (last 15 of 699, 1-day horizon) ===
+=== Recent signals (last 15 of 698, 1-day horizon) ===
 date        symbol           sent   move%  hit  headline
-2026-12-18  INDUSINDBK.NS   +0.30   -2.36  no   RBI approves Kotak Mahindra Bank's proposal to acquire 
-2026-12-18  INDUSINDBK.NS   +0.40   -2.36  no   Kotak Mahindra Bank gets RBI nod to acquire up to 9.99%
-2026-12-18  INDUSINDBK.NS   +0.40   -2.36  no   Kotak Mahindra Bank gets RBI nod to buy up to 9.99% in 
-2026-12-18  INDUSINDBK.NS   +0.40   -2.36  no   RBI Approves Kotak Mahindra Proposal To Acquire 9.99% S
-2026-12-18  INDUSINDBK.NS   +0.40   -2.36  no   RBI allows Kotak Mahindra Bank to buy up to 9.99% stake
-2026-12-18  LUPIN.NS        +0.30   -4.92  no   Lupin to divest entire stake in Brazilian arm Medquímic
-2026-12-18  LUPIN.NS        +0.30   -4.92  no   Lupin to sell Brazilian subsidiary MedQuímica to Biolab
-2026-12-18  PNB.NS          +0.30   -4.05  no   PSU bank stocks rally up to 3.5% on reports of proposed
-2026-12-18  SBIN.NS         +0.30   -1.73  no   PSU bank stocks rally up to 3.5% on reports of proposed
-2026-12-18  SBIN.NS         +0.50   -1.73  no   Govt plans to raise foreign investment cap in SBI, 11 P
-2026-12-18  SBIN.NS         +0.60   -1.73  no   India to propose raising FII limit in PSBs to 49% throu
-2026-12-18  VEDL.NS         +0.40   -2.59  no   Vedanta Aluminium shares down 33% in 2026: Can FTSE inc
-2026-12-18  VEDL.NS         +0.50   -2.59  no   Buyback after demerger: Vedanta Group company set to an
-2026-12-18  VEDL.NS         +0.50   -2.59  no   Vedanta Aluminium joins FTSE index; Nuvama sees $320 mi
-2026-12-18  ZYDUSLIFE.NS    +0.40   -0.63  no   Zydus Lifesciences share price: Nomura sees further ups
+2026-12-18  INDUSINDBK.NS   +0.30   -2.17  no   RBI approves Kotak Mahindra Bank's proposal to acquire 
+2026-12-18  INDUSINDBK.NS   +0.40   -2.17  no   Kotak Mahindra Bank gets RBI nod to acquire up to 9.99%
+2026-12-18  INDUSINDBK.NS   +0.40   -2.17  no   Kotak Mahindra Bank gets RBI nod to buy up to 9.99% in 
+2026-12-18  INDUSINDBK.NS   +0.40   -2.17  no   RBI Approves Kotak Mahindra Proposal To Acquire 9.99% S
+2026-12-18  INDUSINDBK.NS   +0.40   -2.17  no   RBI allows Kotak Mahindra Bank to buy up to 9.99% stake
+2026-12-18  LUPIN.NS        +0.30   -5.02  no   Lupin to divest entire stake in Brazilian arm Medquímic
+2026-12-18  LUPIN.NS        +0.30   -5.02  no   Lupin to sell Brazilian subsidiary MedQuímica to Biolab
+2026-12-18  PNB.NS          +0.30   -4.38  no   PSU bank stocks rally up to 3.5% on reports of proposed
+2026-12-18  SBIN.NS         +0.30   -1.89  no   PSU bank stocks rally up to 3.5% on reports of proposed
+2026-12-18  SBIN.NS         +0.50   -1.89  no   Govt plans to raise foreign investment cap in SBI, 11 P
+2026-12-18  SBIN.NS         +0.60   -1.89  no   India to propose raising FII limit in PSBs to 49% throu
+2026-12-18  VEDL.NS         +0.40   -2.35  no   Vedanta Aluminium shares down 33% in 2026: Can FTSE inc
+2026-12-18  VEDL.NS         +0.50   -2.35  no   Buyback after demerger: Vedanta Group company set to an
+2026-12-18  VEDL.NS         +0.50   -2.35  no   Vedanta Aluminium joins FTSE index; Nuvama sees $320 mi
+2026-12-18  ZYDUSLIFE.NS    +0.40   -0.37  no   Zydus Lifesciences share price: Nomura sees further ups
 
 === Hit rate by horizon ===
 horizon                    n    raw%  excess%   ±95%   verdict
-1d                       699    56.5     58.1    5.2     EDGE?
-3d                       644    54.2     54.5    5.4   no edge
-5d                       576    55.6     56.1    5.7     EDGE?
+1d                       698    56.4     58.0    5.2     EDGE?
+3d                       643    54.0     54.0    5.5   no edge
+5d                       575    55.7     56.2    5.7     EDGE?
   raw%   = direction correct (inflated by market drift)
   excess% = beat NIFTY over the same window — baseline is a clean 50%
   ±95% is Bonferroni-widened for 9 simultaneous tests: at plain
@@ -190,23 +192,23 @@ horizon                    n    raw%  excess%   ±95%   verdict
 
 === 1-day split: after-hours vs in-session ===
 group                      n    raw%  excess%   ±95%   verdict
-after-hours              413    58.4     60.3    6.7     EDGE?
+after-hours              412    58.3     60.2    6.7     EDGE?
 in-session               286    53.8     54.9    8.2   no edge
 
 === 1-day split: novel vs descriptive ===
 group                      n    raw%  excess%   ±95%   verdict
 descriptive               96    63.5     65.6   13.4     EDGE?
-novel                    603    55.4     56.9    5.6     EDGE?
+novel                    602    55.3     56.8    5.6     EDGE?
 
 === 1-day split: headline vs body mention ===
 group                      n    raw%  excess%   ±95%   verdict
 body mention             107    54.2     60.7   13.1   no edge
-headline                 592    56.9     57.6    5.6     EDGE?
+headline                 591    56.9     57.5    5.6     EDGE?
 
 === By source (1-day, raw direction) ===
   CNBC TV18 Markets              96/162 (59%)
   BusinessLine Companies         50/92 (54%)
-  NDTV Profit Latest             46/82 (56%)
+  NDTV Profit Latest             45/81 (56%)
   Business Standard Companies    35/64 (55%)
   LiveMint Companies             32/51 (63%)
   LiveMint Markets               24/48 (50%)
@@ -216,8 +218,8 @@ headline                 592    56.9     57.6    5.6     EDGE?
   Business Standard Markets      17/31 (55%)
 
 === VADER vs LLM analyst (same pairs, 1-day) ===
-  VADER  834/1720 (48%)
-  LLM    395/699 (57%)
+  VADER  836/1718 (49%)
+  LLM    394/698 (56%)
 
 ML dataset: 16094 labelled (article, company) rows — see ROADMAP_ML.md for the phase gates.
 
@@ -377,8 +379,8 @@ ML dataset: 16094 labelled (article, company) rows — see ROADMAP_ML.md for the
   2026-12-08  ADANIPOWER.NS    +2.92%  Adani Power best placed to benefit from Rs 15/unit
   2026-12-08  HDFCBANK.NS      +0.38%  This beaten-down stock under  ₹50 bags orders from
   2026-12-09  COALINDIA.NS     -2.28%  Coal India bags Rs 8,000-cr order for 975-MW solar
-  2026-12-16  INDUSINDBK.NS    +0.98%  IndusInd Bank targets 65% retail assets share by F
-  2026-12-16  SBIN.NS          +1.75%  SBI lending rates rise by 50 bps: Check revised EB
+  2026-12-16  INDUSINDBK.NS    +1.18%  IndusInd Bank targets 65% retail assets share by F
+  2026-12-16  SBIN.NS          +1.58%  SBI lending rates rise by 50 bps: Check revised EB
   → 88/157 positive, avg +0.06%
 ```
 
@@ -387,8 +389,8 @@ ML dataset: 16094 labelled (article, company) rows — see ROADMAP_ML.md for the
 ```
 Today's plan is already done — exits checked, holding.
 
-Bot equity: Rs 4,567.91 (-8.64% since start) — cash Rs 3,795.31, 1 position(s)
-  COALINDIA.NS      2 @ 391.83 -> 386.30 (-1.41%)
+Bot equity: Rs 4,568.71 (-8.63% since start) — cash Rs 3,795.31, 1 position(s)
+  COALINDIA.NS      2 @ 391.83 -> 386.70 (-1.31%)
 Record: 13/38 wins, avg -1.21% per trade
 Learned source trust — high: LiveMint Economy 1.40, Business Standard Economy 1.36, News18 Business 1.14
                        low: Business Standard Finance 0.83, The Hindu Economy 0.80, LiveMint Money 0.67
@@ -398,15 +400,15 @@ Learned sector weights: {"metals": 0.764, "consumer": 0.789, "energy": 0.606, "i
 ## Alert scan
 
 ```
-No alerts this window.
+Alert written: 1 macro item(s)
 ```
 
 ## Sentiment export
 
 ```
-Exported 69 tickers to news_signal.json (window 7d, 573 scored pairs).
-  pipeline_ok=True data_through=2026-12-21T07:00:12+00:00 llm-scored 573/573 pairs (100%)
-  34 of 69 tickers are single-outlet or single-day (not corroborated — must not veto or sell).
+Exported 70 tickers to news_signal.json (window 7d, 574 scored pairs).
+  pipeline_ok=True data_through=2026-12-21T07:57:04+00:00 llm-scored 574/574 pairs (100%)
+  36 of 70 tickers are single-outlet or single-day (not corroborated — must not veto or sell).
   most negative: PETRONET.NS -0.56, DRREDDY.NS -0.52, HINDZINC.NS -0.50
-  most positive: MOTHERSON.NS +0.80, AMBUJACEM.NS +0.50, SAIL.NS +0.50
+  most positive: MOTHERSON.NS +0.80, ABB.NS +0.50, AMBUJACEM.NS +0.50
 ```
