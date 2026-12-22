@@ -1,9 +1,9 @@
-# Stock digest — 2026-12-22 20:30
+# Stock digest — 2026-12-23 02:30
 
 ## Rescan history (tickers, noise, after-hours)
 
 ```
-Rescanning 178029 articles against 259 alias patterns...
+Rescanning 178282 articles against 259 alias patterns...
   ...2000
   ...4000
   ...6000
@@ -94,114 +94,102 @@ Rescanning 178029 articles against 259 alias patterns...
   ...176000
   ...178000
 
-Done. 178029 articles rescanned.
-  ticker-matched articles: 18718
-  flagged as noise:        10134
-  (article, company) pairs: 16134  — 0 awaiting LLM scoring
+Done. 178282 articles rescanned.
+  ticker-matched articles: 18750
+  flagged as noise:        10149
+  (article, company) pairs: 16162  — 0 awaiting LLM scoring
 ```
 
 ## News & signals
 
 ```
-[OK] Economic Times Markets: 50 entries, 7 new
+[OK] Economic Times Markets: 50 entries, 1 new
 [OK] Economic Times Stocks: 50 entries, 0 new
-[OK] Economic Times Economy: 50 entries, 2 new
-[OK] Economic Times Industry: 50 entries, 1 new
-[OK] LiveMint Markets: 35 entries, 15 new
-[OK] LiveMint Companies: 35 entries, 5 new
-[OK] LiveMint Money: 35 entries, 13 new
-[OK] LiveMint Economy: 35 entries, 1 new
-[OK] BusinessLine Markets: 60 entries, 16 new
+[OK] Economic Times Economy: 50 entries, 0 new
+[OK] Economic Times Industry: 50 entries, 0 new
+[OK] LiveMint Markets: 35 entries, 7 new
+[OK] LiveMint Companies: 35 entries, 6 new
+[OK] LiveMint Money: 35 entries, 4 new
+[OK] LiveMint Economy: 35 entries, 0 new
+[OK] BusinessLine Markets: 60 entries, 1 new
 [OK] BusinessLine Stock Markets: 60 entries, 0 new
-[OK] BusinessLine Companies: 60 entries, 13 new
-[OK] BusinessLine Economy: 60 entries, 23 new
-[OK] Business Standard Markets: 35 entries, 3 new
-[OK] Business Standard Companies: 35 entries, 7 new
-[OK] Business Standard Finance: 35 entries, 11 new
-[OK] Business Standard Economy: 35 entries, 3 new
-[OK] NDTV Profit Latest: 20 entries, 19 new
-[OK] TOI Business: 20 entries, 5 new
-[OK] The Hindu Business: 60 entries, 7 new
+[OK] BusinessLine Companies: 60 entries, 3 new
+[OK] BusinessLine Economy: 60 entries, 11 new
+[OK] Business Standard Markets: 35 entries, 2 new
+[OK] Business Standard Companies: 35 entries, 4 new
+[OK] Business Standard Finance: 35 entries, 2 new
+[OK] Business Standard Economy: 35 entries, 9 new
+[OK] NDTV Profit Latest: 20 entries, 18 new
+[OK] TOI Business: 20 entries, 0 new
+[OK] The Hindu Business: 60 entries, 4 new
 [OK] The Hindu Economy: 60 entries, 0 new
-[OK] News18 Business: 200 entries, 4 new
-[OK] CNBC TV18 Markets: 200 entries, 28 new
+[OK] News18 Business: 200 entries, 0 new
+[OK] CNBC TV18 Markets: 200 entries, 12 new
 [OK] Investing.com India Stocks: 10 entries, 10 new
-[OK] ET International: 50 entries, 4 new
+[OK] ET International: 50 entries, 21 new
 [OK] BBC Business: 50 entries, 1 new
-[OK] BBC World: 28 entries, 6 new
-[OK] Guardian Business: 40 entries, 4 new
-[OK] Al Jazeera: 25 entries, 24 new
-[OK] CNBC Top News: 30 entries, 3 new
+[OK] BBC World: 29 entries, 6 new
+[OK] Guardian Business: 40 entries, 3 new
+[OK] Al Jazeera: 25 entries, 23 new
+[OK] CNBC Top News: 30 entries, 14 new
 [OK] CNBC World Markets: 30 entries, 0 new
-[OK] MarketWatch Top: 10 entries, 5 new
-[OK] NYT Business: 49 entries, 6 new
+[OK] MarketWatch Top: 10 entries, 6 new
+[OK] NYT Business: 49 entries, 2 new
 [WARN] Yahoo Finance: could not fetch (<unknown>:53:4: mismatched tag)
-[OK] OilPrice: 15 entries, 5 new
-[OK] DW Business: 20 entries, 1 new
-[OK] SCMP Business: 50 entries, 1 new
+[OK] OilPrice: 15 entries, 10 new
+[OK] DW Business: 20 entries, 0 new
+[OK] SCMP Business: 50 entries, 0 new
 
-253 new articles stored, 32 matched to tickers (15 flagged as tracker/listicle/index noise).
+180 new articles stored, 13 matched to tickers (3 flagged as tracker/listicle/index noise).
 
 === New signals ===
-[BULLISH] VEDL.NS  (+0.90) [off-hours] Vedanta Aluminium announces ₹3,400 crore share buyback at ₹425 per share; record date Dec 29  — CNBC TV18 Markets
-[BULLISH] VEDL.NS  (+0.84) [off-hours] Vedanta Aluminium share buyback: Anil Agarwal’s firm approves  ₹3,400 crore plan at  ₹425 apiece, check record date  — LiveMint Markets
-[BULLISH] DABUR.NS  (+0.81) [off-hours] Dabur launches Réal Trio campaign for party season  — BusinessLine Companies
-[BULLISH] VEDL.NS  (+0.79) [off-hours] Vedanta Aluminium Metal approves share buyback worth $377 million  — BusinessLine Companies
-[BULLISH] VEDL.NS  (+0.78) [off-hours] Vedanta Aluminium announces Rs 3,400 crore share buyback; fixes December 29 as record date  — Economic Times Markets
-[BULLISH] ADANIENT.NS,INDIGO.NS  (+0.75) [off-hours] Adani Enterprises plays down airline venture reports with IndiGo co-founder Rakesh Gangwal: What we know so far  — LiveMint Companies
-[BULLISH] SUNPHARMA.NS,ZYDUSLIFE.NS  (+0.30) [off-hours] Zydus Lifesciences partners with Sun Pharma, shares up  — BusinessLine Markets
-[BULLISH] INFY.NS  (+0.30) [off-hours] Infosys, NHAI among top 10 companies named in GST irregularities matter  — BusinessLine Economy
-[BULLISH] TCS.NS  (+0.28) [off-hours] Does transferring NRO funds to an NRE account attract TCS?  — LiveMint Money
-[BULLISH] TMPV.NS  (+0.27) [off-hours] The wheel comes full circle in Singur with JSW’s EV plans  — LiveMint Companies
-[BULLISH] LT.NS  (+0.27) [off-hours] Larsen & Toubro to acquire full ownership of power boiler and turbine JV firms for ₹662 crore  — CNBC TV18 Markets
-[neutral] INFY.NS  (+0.20) [off-hours] Infosys, NHAI among top firms involved in GST irregularities: Govt  — Business Standard Companies
-[neutral] SIEMENS.NS  (+0.00) [off-hours] TVS Electronics appoints new CEO  — BusinessLine Companies
-[neutral] HCLTECH.NS  (+0.00) [off-hours] HCLTech, AMD launch AI infrastructure testing hub in Chennai  — The Hindu Business
-[neutral] BEL.NS  (-0.20) [off-hours] BEL bags ₹440-crore Navy order for two indigenous electronic warfare systems  — CNBC TV18 Markets
-[neutral] LT.NS  (-0.23) [off-hours] L&T Takes Full Control Of Its Boiler, Turbine JVs With Mitsubishi In Rs 661-Crore Deal  — NDTV Profit Latest
-[BEARISH] CANBK.NS,SBIN.NS  (-0.36) [off-hours] SBI to raise ₹10,000 crore via infra bonds after a gap of over two years  — Business Standard Finance
-[BEARISH] MARUTI.NS  (-0.44) [off-hours] Maruti Suzuki’s FY27 production at risk: Supplier fire may impact up to 35,000 vehicles  — BusinessLine Companies
-[BEARISH] ADANIPOWER.NS  (-0.54) [off-hours] Solar manufacturing may see supply glut in FY28; Bernstein stays cautious on sector  — CNBC TV18 Markets
-[BEARISH] BEL.NS  (-0.57) [off-hours] Def Ministry inks ₹440-cr deal with BEL to equip Navy warships with protection Shakti EW systems  — BusinessLine Economy
-[BEARISH] TMPV.NS  (-0.60)  JSW eyes Singur for EV plant 18 years after Tata Motors' Nano pullout  — Business Standard Companies
-[BEARISH] BPCL.NS  (-0.67) [off-hours] BPCL to contest the ₹3,306-crore penalty by Tamil Nadu Commercial Taxes department  — BusinessLine Companies
-[BEARISH] MARUTI.NS  (-0.67) [off-hours] Maruti Suzuki warns supplier fire could hit FY27 production by 35,000 cars  — CNBC TV18 Markets
-[BEARISH] GAIL.NS,PETRONET.NS  (-0.75) [off-hours] GAIL vs Petronet: PL Capital turns cautious on PSU stock, downgrades LNG major too | What should investors do? Target  — LiveMint Markets
+[BULLISH] VOLTAS.NS  (+0.94) [off-hours] Voltas vs Blue Star vs LG: Which stock to benefit from Jan 2027 AC price hikes as copper prices rise? Expert answers  — LiveMint Markets
+[BULLISH] VEDL.NS  (+0.86) [off-hours] Vedanta Aluminium share buyback: Stock repurchase plan size, per-share price and record date — full details  — LiveMint Markets
+[BULLISH] CANBK.NS  (+0.85) [off-hours] Can Fin Homes Dividend 2026: Canara Bank-backed company declares ₹8.50 interim payout; check record date  — CNBC TV18 Markets
+[BULLISH] HCLTECH.NS  (+0.53) [off-hours] HCLTech expands partnership with Swedish commercial vehicle maker, to deploy AI-powered self-healing IT systems  — LiveMint Companies
+[BULLISH] DRREDDY.NS  (+0.42) [off-hours] Dr Reddy's receives USFDA post-application action letter for Hyderabad biologics facility  — CNBC TV18 Markets
+[BULLISH] BHARTIARTL.NS  (+0.40) [off-hours] Airtel launches IPTV in Chandigarh starting at ₹599/ month  — BusinessLine Companies
+[BULLISH] ADANIPOWER.NS  (+0.40) [off-hours] Ion Exchange India bags ₹199 crore order from Adani Power  — CNBC TV18 Markets
+[BULLISH] PAYTM.NS  (+0.32) [off-hours] Paytm Bets On Financial Services Again With New Subsidiary. Here's What The Filing Reveals  — NDTV Profit Latest
+[BULLISH] ADANIGREEN.NS  (+0.27) [off-hours] Adani Green targets 30 GW pumped storage portfolio, flags regulatory clearances as key hurdle  — BusinessLine Companies
+[neutral] TMPV.NS  (+0.00) [off-hours] JSW Group proposes EV manufacturing hub in Singur, plans ₹45,000 crore investment  — BusinessLine Companies
+[BEARISH] LT.NS,VEDL.NS  (-0.29) [off-hours] Market Pulse: Key triggers to watch before the December 23 trading session  — CNBC TV18 Markets
+[BEARISH] MANAPPURAM.NS,MUTHOOTFIN.NS  (-0.37) [off-hours] Gold price fall may slow Muthoot, Manappuram, IIFL Finance loan growth to 13-15% in FY27: Jefferies  — LiveMint Money
 ```
 
 ## LLM analyst (per-ticker)
 
 ```
-LLM analyst: queued 28 pair(s) — 28 newest-first, 0 gradeable backlog (28d..1d, headline mentions).
-LLM analyst: scored 28 (headline, company) pair(s) with google/gemini-2.5-flash.
+LLM analyst: queued 14 pair(s) — 14 newest-first, 0 gradeable backlog (28d..1d, headline mentions).
+LLM analyst: scored 14 (headline, company) pair(s) with google/gemini-2.5-flash.
 ```
 
 ## Signal scoreboard (last 30 days)
 
 ```
-=== Recent signals (last 15 of 701, 1-day horizon) ===
+=== Recent signals (last 15 of 682, 1-day horizon) ===
 date        symbol           sent   move%  hit  headline
+2026-12-18  INDUSINDBK.NS   +0.40   -1.95  no   Kotak Mahindra Bank gets RBI nod to buy up to 9.99% in 
+2026-12-18  INDUSINDBK.NS   +0.40   -1.95  no   RBI Approves Kotak Mahindra Proposal To Acquire 9.99% S
+2026-12-18  INDUSINDBK.NS   +0.40   -1.95  no   RBI allows Kotak Mahindra Bank to buy up to 9.99% stake
+2026-12-18  LUPIN.NS        +0.30   -5.09  no   Lupin to divest entire stake in Brazilian arm Medquímic
+2026-12-18  LUPIN.NS        +0.30   -5.09  no   Lupin to sell Brazilian subsidiary MedQuímica to Biolab
+2026-12-18  PNB.NS          +0.30   -5.03  no   PSU bank stocks rally up to 3.5% on reports of proposed
+2026-12-18  SBIN.NS         +0.30   -2.61  no   PSU bank stocks rally up to 3.5% on reports of proposed
+2026-12-18  SBIN.NS         +0.50   -2.61  no   Govt plans to raise foreign investment cap in SBI, 11 P
+2026-12-18  SBIN.NS         +0.60   -2.61  no   India to propose raising FII limit in PSBs to 49% throu
+2026-12-18  VEDL.NS         +0.30   -2.38  no   Vedanta Aluminium shares in focus on Mon, Dec 21 ahead 
+2026-12-18  VEDL.NS         +0.40   -2.38  no   Vedanta Aluminium shares down 33% in 2026: Can FTSE inc
+2026-12-18  VEDL.NS         +0.50   -2.38  no   Buyback after demerger: Vedanta Group company set to an
 2026-12-18  VEDL.NS         +0.50   -2.38  no   Vedanta Aluminium joins FTSE index; Nuvama sees $320 mi
 2026-12-18  VEDL.NS         +0.50   -2.38  no   Vedanta Group chairman announces ₹1 trillion investment
 2026-12-18  ZYDUSLIFE.NS    +0.40   -0.69  no   Zydus Lifesciences share price: Nomura sees further ups
-2026-12-21  ABB.NS          +0.50   -0.34  no   ABB bags ₹271 crore order to supply traction systems fo
-2026-12-21  ABB.NS          +0.50   -0.34  no   ABB wins ₹271 crore order to supply advanced traction t
-2026-12-21  ADANIENT.NS     -0.40   +0.11  no   GQG Partners offloads $1 bn stake in Adani Enterprises 
-2026-12-21  ADANIENT.NS     -0.30   +0.11  no   Adani Enterprises shares fall 6% after equity worth ₹10
-2026-12-21  ADANIENT.NS     -0.30   +0.11  no   Adani Enterprises slides after large block deal
-2026-12-21  DRREDDY.NS      -0.50   -0.44  YES  Dr. Reddy's Shares Fall Over 4% After USFDA Delays Appr
-2026-12-21  INDIGO.NS       -0.60   -1.30  YES  Rakesh Gangwal helped build IndiGo. Now he may help Ada
-2026-12-21  LUPIN.NS        +0.50   -1.09  no   Lupin gets US FDA approval for vortioxetine tablets
-2026-12-21  TMPV.NS         +0.50   -0.20  no   Tata Motors vs Foxconn: Madras HC blocks Model A SUV's 
-2026-12-21  VEDL.NS         -0.50   -0.94  YES  NSE, Jio Platforms, LG Electronics could enter large-ca
-2026-12-21  VEDL.NS         +0.40   -0.94  no   Anil Agarwal unveils Vedanta’s  ₹1 lakh cr investment p
-2026-12-21  ZYDUSLIFE.NS    +0.30   +0.29  YES  Zydus Lifesciences to acquire Hospira's 50% stake in JV
 
 === Hit rate by horizon ===
 horizon                    n    raw%  excess%   ±95%   verdict
-1d                       701    56.9     57.2    5.2     EDGE?
-3d                       649    54.7     55.3    5.4   no edge
-5d                       591    54.8     56.3    5.7     EDGE?
+1d                       682    57.9     57.6    5.2     EDGE?
+3d                       621    54.9     55.4    5.5   no edge
+5d                       553    56.6     57.3    5.8     EDGE?
   raw%   = direction correct (inflated by market drift)
   excess% = beat NIFTY over the same window — baseline is a clean 50%
   ±95% is Bonferroni-widened for 9 simultaneous tests: at plain
@@ -210,34 +198,34 @@ horizon                    n    raw%  excess%   ±95%   verdict
 
 === 1-day split: after-hours vs in-session ===
 group                      n    raw%  excess%   ±95%   verdict
-after-hours              407    59.5     59.0    6.8     EDGE?
-in-session               294    53.4     54.8    8.0   no edge
+after-hours              396    60.9     59.8    6.8     EDGE?
+in-session               286    53.8     54.5    8.2   no edge
 
 === 1-day split: novel vs descriptive ===
 group                      n    raw%  excess%   ±95%   verdict
-descriptive               96    63.5     65.6   13.4     EDGE?
-novel                    605    55.9     55.9    5.6     EDGE?
+descriptive               91    67.0     69.2   13.4     EDGE?
+novel                    591    56.5     55.8    5.7     EDGE?
 
 === 1-day split: headline vs body mention ===
 group                      n    raw%  excess%   ±95%   verdict
-body mention             105    56.2     60.0   13.3   no edge
-headline                 596    57.0     56.7    5.6     EDGE?
+body mention             104    55.8     59.6   13.3   no edge
+headline                 578    58.3     57.3    5.7     EDGE?
 
 === By source (1-day, raw direction) ===
-  CNBC TV18 Markets              97/165 (59%)
-  BusinessLine Companies         51/90 (57%)
-  NDTV Profit Latest             47/80 (59%)
-  Business Standard Companies    35/63 (56%)
-  LiveMint Companies             32/52 (62%)
-  LiveMint Markets               25/50 (50%)
-  Economic Times Industry        18/37 (49%)
-  The Hindu Business             18/33 (55%)
-  BusinessLine Markets           25/33 (76%)
-  Business Standard Markets      17/32 (53%)
+  CNBC TV18 Markets              97/162 (60%)
+  BusinessLine Companies         50/88 (57%)
+  NDTV Profit Latest             46/77 (60%)
+  Business Standard Companies    35/61 (57%)
+  LiveMint Markets               24/49 (49%)
+  LiveMint Companies             32/49 (65%)
+  Economic Times Industry        17/35 (49%)
+  The Hindu Business             18/32 (56%)
+  BusinessLine Markets           25/32 (78%)
+  Business Standard Markets      17/31 (55%)
 
 === VADER vs LLM analyst (same pairs, 1-day) ===
-  VADER  848/1765 (48%)
-  LLM    399/701 (57%)
+  VADER  827/1706 (48%)
+  LLM    395/682 (58%)
 
 ML dataset: 16183 labelled (article, company) rows — see ROADMAP_ML.md for the phase gates.
 
@@ -397,15 +385,15 @@ ML dataset: 16183 labelled (article, company) rows — see ROADMAP_ML.md for the
   2026-12-08  ADANIPOWER.NS    +2.92%  Adani Power best placed to benefit from Rs 15/unit
   2026-12-08  HDFCBANK.NS      +0.38%  This beaten-down stock under  ₹50 bags orders from
   2026-12-09  COALINDIA.NS     -2.28%  Coal India bags Rs 8,000-cr order for 975-MW solar
-  2026-12-16  INDUSINDBK.NS    +0.92%  IndusInd Bank targets 65% retail assets share by F
-  2026-12-16  SBIN.NS          +1.14%  SBI lending rates rise by 50 bps: Check revised EB
+  2026-12-16  INDUSINDBK.NS    +1.41%  IndusInd Bank targets 65% retail assets share by F
+  2026-12-16  SBIN.NS          +0.84%  SBI lending rates rise by 50 bps: Check revised EB
   → 87/157 positive, avg +0.02%
 ```
 
 ## Bot account (self-trading)
 
 ```
-NSE shut (Tue 22 Dec 20:33 IST) — news gathering only, no trades. Prices below are the last close.
+NSE shut (Wed 23 Dec 02:32 IST) — news gathering only, no trades. Prices below are the last close.
 
 Bot equity: Rs 4,572.01 (-8.56% since start) — cash Rs 3,795.31, 1 position(s)
   COALINDIA.NS      2 @ 391.83 -> 388.35 (-0.89%)
@@ -418,15 +406,15 @@ Learned sector weights: {"metals": 0.764, "consumer": 0.789, "energy": 0.606, "i
 ## Alert scan
 
 ```
-Alert written: 1 macro item(s)
+Alert written: 3 macro item(s)
 ```
 
 ## Sentiment export
 
 ```
-Exported 61 tickers to news_signal.json (window 7d, 548 scored pairs).
-  pipeline_ok=True data_through=2026-12-22T15:01:38+00:00 llm-scored 548/548 pairs (100%)
+Exported 61 tickers to news_signal.json (window 7d, 556 scored pairs).
+  pipeline_ok=True data_through=2026-12-22T21:00:10+00:00 llm-scored 556/556 pairs (100%)
   33 of 61 tickers are single-outlet or single-day (not corroborated — must not veto or sell).
-  most negative: HINDZINC.NS -0.50, ADANIGREEN.NS -0.50, DRREDDY.NS -0.46
+  most negative: HINDZINC.NS -0.50, ADANIGREEN.NS -0.50, DRREDDY.NS -0.40
   most positive: MOTHERSON.NS +0.80, SJVN.NS +0.50, ABB.NS +0.50
 ```
