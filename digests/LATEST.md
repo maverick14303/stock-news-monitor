@@ -1,9 +1,9 @@
-# Stock digest — 2026-12-26 12:30
+# Stock digest — 2026-12-26 13:30
 
 ## Rescan history (tickers, noise, after-hours)
 
 ```
-Rescanning 180929 articles against 259 alias patterns...
+Rescanning 180947 articles against 259 alias patterns...
   ...2000
   ...4000
   ...6000
@@ -95,21 +95,21 @@ Rescanning 180929 articles against 259 alias patterns...
   ...178000
   ...180000
 
-Done. 180929 articles rescanned.
-  ticker-matched articles: 18954
+Done. 180947 articles rescanned.
+  ticker-matched articles: 18955
   flagged as noise:        10259
-  (article, company) pairs: 16386  — 0 awaiting LLM scoring
+  (article, company) pairs: 16387  — 0 awaiting LLM scoring
 ```
 
 ## News & signals
 
 ```
-[OK] Economic Times Markets: 50 entries, 0 new
+[OK] Economic Times Markets: 50 entries, 1 new
 [OK] Economic Times Stocks: 50 entries, 0 new
 [OK] Economic Times Economy: 50 entries, 0 new
 [OK] Economic Times Industry: 50 entries, 0 new
-[OK] LiveMint Markets: 35 entries, 2 new
-[OK] LiveMint Companies: 35 entries, 2 new
+[OK] LiveMint Markets: 35 entries, 0 new
+[OK] LiveMint Companies: 35 entries, 4 new
 [OK] LiveMint Money: 35 entries, 2 new
 [OK] LiveMint Economy: 35 entries, 0 new
 [OK] BusinessLine Markets: 60 entries, 0 new
@@ -128,10 +128,10 @@ Done. 180929 articles rescanned.
 [OK] CNBC TV18 Markets: 200 entries, 2 new
 [OK] Investing.com India Stocks: 10 entries, 0 new
 [OK] ET International: 50 entries, 0 new
-[OK] BBC Business: 50 entries, 0 new
-[OK] BBC World: 23 entries, 0 new
-[OK] Guardian Business: 40 entries, 0 new
-[OK] Al Jazeera: 25 entries, 4 new
+[OK] BBC Business: 50 entries, 1 new
+[OK] BBC World: 24 entries, 1 new
+[OK] Guardian Business: 40 entries, 1 new
+[OK] Al Jazeera: 25 entries, 6 new
 [OK] CNBC Top News: 30 entries, 0 new
 [OK] CNBC World Markets: 30 entries, 0 new
 [OK] MarketWatch Top: 10 entries, 0 new
@@ -139,25 +139,28 @@ Done. 180929 articles rescanned.
 [WARN] Yahoo Finance: could not fetch (<unknown>:53:4: mismatched tag)
 [OK] OilPrice: 15 entries, 0 new
 [OK] DW Business: 20 entries, 0 new
-[OK] SCMP Business: 50 entries, 0 new
+[OK] SCMP Business: 50 entries, 1 new
 
-18 new articles stored, 1 matched to tickers (0 flagged as tracker/listicle/index noise).
+25 new articles stored, 3 matched to tickers (0 flagged as tracker/listicle/index noise).
 
 === New signals ===
-[BULLISH] ULTRACEMCO.NS  (+0.85) [off-hours] UltraTech Cement gets  ₹42 crore GST relief, but faces  ₹3.33 crore interest and penalty | Here is why  — LiveMint Companies
+[BULLISH] BHEL.NS  (+0.44) [off-hours] BHEL clears key testing milestone for propulsion systems of 80 Vande Bharat trains | Key Details  — LiveMint Companies
+[BEARISH] DRREDDY.NS  (-0.27) [off-hours] Who is Erez Israeli? Meet Dr. Reddy’s CEO who is stepping down after nearly nine years; here's why he resigned  — LiveMint Companies
+[BEARISH] IOC.NS  (-0.92) [off-hours] Indian oil companies face rising debt risks in FY27 as crude costs, LPG losses and capex pile up  — LiveMint Companies
 ```
 
 ## LLM analyst (per-ticker)
 
 ```
-LLM analyst: queued 1 pair(s) — 1 newest-first, 0 gradeable backlog (28d..1d, headline mentions).
-LLM analyst: scored 1 (headline, company) pair(s) with google/gemini-2.5-flash.
+LLM analyst: queued 3 pair(s) — 3 newest-first, 0 gradeable backlog (28d..1d, headline mentions).
+LLM analyst: scored 3 (headline, company) pair(s) with google/gemini-2.5-flash.
+  novel & strong — IOC.NS -0.60: Indian oil companies face rising debt risks in FY27 as crude cost
 ```
 
 ## Signal scoreboard (last 30 days)
 
 ```
-=== Recent signals (last 15 of 667, 1-day horizon) ===
+=== Recent signals (last 15 of 666, 1-day horizon) ===
 date        symbol           sent   move%  hit  headline
 2026-12-23  AXISBANK.NS     +0.50   -0.56  no   India Weathered The Worst Of 2026. Now 'Anti-AI trade' 
 2026-12-23  BEL.NS          +0.30   -2.72  no   ICICI Securities favours HAL, BEL on Tejas deliveries a
@@ -177,9 +180,9 @@ date        symbol           sent   move%  hit  headline
 
 === Hit rate by horizon ===
 horizon                    n    raw%  excess%   ±95%   verdict
-1d                       667    55.2     58.0    5.3     EDGE?
-3d                       619    54.9     54.3    5.6   no edge
-5d                       558    55.9     55.7    5.8   no edge
+1d                       666    55.3     58.1    5.3     EDGE?
+3d                       618    55.0     54.4    5.6   no edge
+5d                       557    56.0     55.8    5.8     EDGE?
   raw%   = direction correct (inflated by market drift)
   excess% = beat NIFTY over the same window — baseline is a clean 50%
   ±95% is Bonferroni-widened for 9 simultaneous tests: at plain
@@ -189,20 +192,20 @@ horizon                    n    raw%  excess%   ±95%   verdict
 === 1-day split: after-hours vs in-session ===
 group                      n    raw%  excess%   ±95%   verdict
 after-hours              397    58.4     60.2    6.8     EDGE?
-in-session               270    50.4     54.8    8.4   no edge
+in-session               269    50.6     55.0    8.4   no edge
 
 === 1-day split: novel vs descriptive ===
 group                      n    raw%  excess%   ±95%   verdict
 descriptive               93    58.1     61.3   14.0   no edge
-novel                    574    54.7     57.5    5.7     EDGE?
+novel                    573    54.8     57.6    5.7     EDGE?
 
 === 1-day split: headline vs body mention ===
 group                      n    raw%  excess%   ±95%   verdict
 body mention             108    52.8     59.3   13.1   no edge
-headline                 559    55.6     57.8    5.8     EDGE?
+headline                 558    55.7     57.9    5.8     EDGE?
 
 === By source (1-day, raw direction) ===
-  CNBC TV18 Markets              93/164 (57%)
+  CNBC TV18 Markets              93/163 (57%)
   BusinessLine Companies         47/82 (57%)
   NDTV Profit Latest             47/79 (59%)
   LiveMint Markets               23/55 (42%)
@@ -214,8 +217,8 @@ headline                 559    55.6     57.8    5.8     EDGE?
   The Hindu Business             16/30 (53%)
 
 === VADER vs LLM analyst (same pairs, 1-day) ===
-  VADER  799/1691 (47%)
-  LLM    368/667 (55%)
+  VADER  799/1690 (47%)
+  LLM    368/666 (55%)
 
 ML dataset: 16374 labelled (article, company) rows — see ROADMAP_ML.md for the phase gates.
 
@@ -383,7 +386,7 @@ ML dataset: 16374 labelled (article, company) rows — see ROADMAP_ML.md for the
 ## Bot account (self-trading)
 
 ```
-NSE shut (Sat 26 Dec 12:33 IST) — news gathering only, no trades. Prices below are the last close.
+NSE shut (Sat 26 Dec 13:34 IST) — news gathering only, no trades. Prices below are the last close.
 
 Bot equity: Rs 4,561.31 (-8.77% since start) — cash Rs 3,795.31, 1 position(s)
   COALINDIA.NS      2 @ 391.83 -> 383.00 (-2.25%)
@@ -396,15 +399,15 @@ Learned sector weights: {"metals": 0.764, "consumer": 0.789, "energy": 0.606, "i
 ## Alert scan
 
 ```
-No alerts this window.
+Alert written: 1 macro item(s)
 ```
 
 ## Sentiment export
 
 ```
-Exported 49 tickers to news_signal.json (window 7d, 439 scored pairs).
-  pipeline_ok=True data_through=2026-12-26T06:57:07+00:00 llm-scored 439/439 pairs (100%)
-  25 of 49 tickers are single-outlet or single-day (not corroborated — must not veto or sell).
-  most negative: MARUTI.NS -0.47, DRREDDY.NS -0.37, INFY.NS -0.35
+Exported 49 tickers to news_signal.json (window 7d, 441 scored pairs).
+  pipeline_ok=True data_through=2026-12-26T08:00:07+00:00 llm-scored 441/441 pairs (100%)
+  24 of 49 tickers are single-outlet or single-day (not corroborated — must not veto or sell).
+  most negative: MARUTI.NS -0.47, DRREDDY.NS -0.38, INFY.NS -0.35
   most positive: BHARATFORG.NS +0.85, ITC.NS +0.81, IDFCFIRSTB.NS +0.50
 ```
