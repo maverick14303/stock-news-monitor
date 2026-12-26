@@ -1,9 +1,9 @@
-# Stock digest — 2026-12-26 14:30
+# Stock digest — 2026-12-26 15:31
 
 ## Rescan history (tickers, noise, after-hours)
 
 ```
-Rescanning 180972 articles against 259 alias patterns...
+Rescanning 180989 articles against 259 alias patterns...
   ...2000
   ...4000
   ...6000
@@ -95,65 +95,65 @@ Rescanning 180972 articles against 259 alias patterns...
   ...178000
   ...180000
 
-Done. 180972 articles rescanned.
-  ticker-matched articles: 18958
+Done. 180989 articles rescanned.
+  ticker-matched articles: 18960
   flagged as noise:        10259
-  (article, company) pairs: 16390  — 0 awaiting LLM scoring
+  (article, company) pairs: 16393  — 0 awaiting LLM scoring
 ```
 
 ## News & signals
 
 ```
-[OK] Economic Times Markets: 50 entries, 0 new
+[OK] Economic Times Markets: 50 entries, 3 new
 [OK] Economic Times Stocks: 50 entries, 0 new
 [OK] Economic Times Economy: 50 entries, 0 new
-[OK] Economic Times Industry: 50 entries, 1 new
-[OK] LiveMint Markets: 35 entries, 1 new
+[OK] Economic Times Industry: 50 entries, 0 new
+[OK] LiveMint Markets: 35 entries, 2 new
 [OK] LiveMint Companies: 35 entries, 1 new
-[OK] LiveMint Money: 35 entries, 1 new
+[OK] LiveMint Money: 35 entries, 2 new
 [OK] LiveMint Economy: 35 entries, 0 new
-[OK] BusinessLine Markets: 60 entries, 0 new
+[OK] BusinessLine Markets: 60 entries, 1 new
 [OK] BusinessLine Stock Markets: 60 entries, 0 new
 [OK] BusinessLine Companies: 60 entries, 0 new
-[OK] BusinessLine Economy: 60 entries, 1 new
+[OK] BusinessLine Economy: 60 entries, 2 new
 [OK] Business Standard Markets: 35 entries, 0 new
-[OK] Business Standard Companies: 35 entries, 0 new
+[OK] Business Standard Companies: 35 entries, 1 new
 [OK] Business Standard Finance: 35 entries, 0 new
 [OK] Business Standard Economy: 35 entries, 0 new
-[OK] NDTV Profit Latest: 20 entries, 4 new
-[OK] TOI Business: 20 entries, 1 new
+[OK] NDTV Profit Latest: 20 entries, 19 new
+[OK] TOI Business: 20 entries, 0 new
 [OK] The Hindu Business: 60 entries, 0 new
 [OK] The Hindu Economy: 60 entries, 0 new
 [OK] News18 Business: 200 entries, 0 new
-[OK] CNBC TV18 Markets: 200 entries, 0 new
-[OK] Investing.com India Stocks: 10 entries, 1 new
-[OK] ET International: 50 entries, 1 new
+[OK] CNBC TV18 Markets: 200 entries, 1 new
+[OK] Investing.com India Stocks: 10 entries, 0 new
+[OK] ET International: 50 entries, 0 new
 [OK] BBC Business: 50 entries, 0 new
-[OK] BBC World: 25 entries, 1 new
-[OK] Guardian Business: 39 entries, 2 new
-[OK] Al Jazeera: 25 entries, 2 new
+[OK] BBC World: 25 entries, 0 new
+[OK] Guardian Business: 40 entries, 5 new
+[OK] Al Jazeera: 25 entries, 3 new
 [OK] CNBC Top News: 30 entries, 0 new
 [OK] CNBC World Markets: 30 entries, 0 new
 [OK] MarketWatch Top: 10 entries, 0 new
-[OK] NYT Business: 50 entries, 0 new
+[OK] NYT Business: 50 entries, 1 new
 [WARN] Yahoo Finance: could not fetch (<unknown>:53:4: mismatched tag)
 [OK] OilPrice: 15 entries, 0 new
 [OK] DW Business: 20 entries, 0 new
 [OK] SCMP Business: 50 entries, 0 new
 
-17 new articles stored, 2 matched to tickers (0 flagged as tracker/listicle/index noise).
+41 new articles stored, 5 matched to tickers (2 flagged as tracker/listicle/index noise).
 
 === New signals ===
-[BULLISH] HCLTECH.NS,WIPRO.NS  (+0.93) [off-hours] Cyberattacks surge: Can Wipro, HCLTech turn rising cyber threats into revenue growth? Experts decode opportunity  — LiveMint Markets
-[BULLISH] BHARATFORG.NS  (+0.50) [off-hours] Bharat Forge beats Tata and L&amp;T to build India’s fifth-generation fighter; Baba Kalyani calls it ‘defining moment’  — LiveMint Companies
+[BULLISH] INFY.NS,TCS.NS  (+0.63) [off-hours] Infosys, TCS H-1B Approvals Soar, But There’s A Catch: Fresh Applications Have Collapsed Over 90%  — NDTV Profit Latest
+[neutral] GRASIM.NS  (+0.08) [off-hours] Grasim Industries to raise up to ₹1,380 crore via NCDs from ADB  — BusinessLine Markets
+[neutral] GRASIM.NS  (-0.02) [off-hours] Grasim Industries plans to raise up to ₹1,380 crore from ADB via NCD issue  — Business Standard Companies
 ```
 
 ## LLM analyst (per-ticker)
 
 ```
-LLM analyst: queued 3 pair(s) — 3 newest-first, 0 gradeable backlog (28d..1d, headline mentions).
-LLM analyst: scored 3 (headline, company) pair(s) with google/gemini-2.5-flash.
-  novel & strong — BHARATFORG.NS +0.90: Bharat Forge beats Tata and L&amp;T to build India’s fifth-genera
+LLM analyst: queued 4 pair(s) — 4 newest-first, 0 gradeable backlog (28d..1d, headline mentions).
+LLM analyst: scored 4 (headline, company) pair(s) with google/gemini-2.5-flash.
 ```
 
 ## Signal scoreboard (last 30 days)
@@ -216,7 +216,7 @@ headline                 557    55.8     58.0    5.8     EDGE?
   The Hindu Business             16/30 (53%)
 
 === VADER vs LLM analyst (same pairs, 1-day) ===
-  VADER  798/1687 (47%)
+  VADER  797/1683 (47%)
   LLM    368/665 (55%)
 
 ML dataset: 16374 labelled (article, company) rows — see ROADMAP_ML.md for the phase gates.
@@ -385,7 +385,7 @@ ML dataset: 16374 labelled (article, company) rows — see ROADMAP_ML.md for the
 ## Bot account (self-trading)
 
 ```
-NSE shut (Sat 26 Dec 14:33 IST) — news gathering only, no trades. Prices below are the last close.
+NSE shut (Sat 26 Dec 15:34 IST) — news gathering only, no trades. Prices below are the last close.
 
 Bot equity: Rs 4,561.31 (-8.77% since start) — cash Rs 3,795.31, 1 position(s)
   COALINDIA.NS      2 @ 391.83 -> 383.00 (-2.25%)
@@ -398,15 +398,15 @@ Learned sector weights: {"metals": 0.764, "consumer": 0.789, "energy": 0.606, "i
 ## Alert scan
 
 ```
-Alert written: 1 buy idea(s), 1 macro item(s)
+Alert written: 1 buy idea(s)
 ```
 
 ## Sentiment export
 
 ```
-Exported 49 tickers to news_signal.json (window 7d, 439 scored pairs).
-  pipeline_ok=True data_through=2026-12-26T08:46:41+00:00 llm-scored 439/439 pairs (100%)
-  23 of 49 tickers are single-outlet or single-day (not corroborated — must not veto or sell).
-  most negative: MARUTI.NS -0.47, DRREDDY.NS -0.38, INFY.NS -0.35
+Exported 49 tickers to news_signal.json (window 7d, 437 scored pairs).
+  pipeline_ok=True data_through=2026-12-26T10:00:09+00:00 llm-scored 437/437 pairs (100%)
+  22 of 49 tickers are single-outlet or single-day (not corroborated — must not veto or sell).
+  most negative: MARUTI.NS -0.47, DRREDDY.NS -0.38, INFY.NS -0.32
   most positive: BHARATFORG.NS +0.87, ITC.NS +0.81, IDFCFIRSTB.NS +0.50
 ```
