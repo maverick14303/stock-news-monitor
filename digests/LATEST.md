@@ -1,9 +1,9 @@
-# Stock digest — 2026-12-28 12:30
+# Stock digest — 2026-12-28 13:30
 
 ## Rescan history (tickers, noise, after-hours)
 
 ```
-Rescanning 181881 articles against 259 alias patterns...
+Rescanning 181929 articles against 259 alias patterns...
   ...2000
   ...4000
   ...6000
@@ -95,91 +95,95 @@ Rescanning 181881 articles against 259 alias patterns...
   ...178000
   ...180000
 
-Done. 181881 articles rescanned.
-  ticker-matched articles: 19030
-  flagged as noise:        10292
-  (article, company) pairs: 16472  — 0 awaiting LLM scoring
+Done. 181929 articles rescanned.
+  ticker-matched articles: 19031
+  flagged as noise:        10293
+  (article, company) pairs: 16473  — 0 awaiting LLM scoring
 ```
 
 ## News & signals
 
 ```
-[OK] Economic Times Markets: 50 entries, 2 new
+[OK] Economic Times Markets: 50 entries, 0 new
 [OK] Economic Times Stocks: 50 entries, 0 new
 [OK] Economic Times Economy: 50 entries, 1 new
-[OK] Economic Times Industry: 50 entries, 2 new
-[OK] LiveMint Markets: 35 entries, 6 new
-[OK] LiveMint Companies: 35 entries, 0 new
-[OK] LiveMint Money: 35 entries, 1 new
+[OK] Economic Times Industry: 50 entries, 0 new
+[OK] LiveMint Markets: 35 entries, 3 new
+[OK] LiveMint Companies: 35 entries, 1 new
+[OK] LiveMint Money: 35 entries, 2 new
 [OK] LiveMint Economy: 35 entries, 0 new
-[OK] BusinessLine Markets: 60 entries, 0 new
+[OK] BusinessLine Markets: 60 entries, 1 new
 [OK] BusinessLine Stock Markets: 60 entries, 0 new
-[OK] BusinessLine Companies: 60 entries, 0 new
-[OK] BusinessLine Economy: 60 entries, 2 new
-[OK] Business Standard Markets: 35 entries, 3 new
-[OK] Business Standard Companies: 35 entries, 1 new
+[OK] BusinessLine Companies: 60 entries, 1 new
+[OK] BusinessLine Economy: 60 entries, 0 new
+[OK] Business Standard Markets: 35 entries, 2 new
+[OK] Business Standard Companies: 35 entries, 0 new
 [OK] Business Standard Finance: 35 entries, 2 new
-[OK] Business Standard Economy: 35 entries, 1 new
-[OK] NDTV Profit Latest: 20 entries, 14 new
+[OK] Business Standard Economy: 35 entries, 0 new
+[OK] NDTV Profit Latest: 20 entries, 13 new
 [OK] TOI Business: 20 entries, 2 new
-[OK] The Hindu Business: 60 entries, 0 new
+[OK] The Hindu Business: 60 entries, 1 new
 [OK] The Hindu Economy: 60 entries, 0 new
-[OK] News18 Business: 200 entries, 1 new
+[OK] News18 Business: 200 entries, 2 new
 [OK] CNBC TV18 Markets: 200 entries, 6 new
-[OK] Investing.com India Stocks: 10 entries, 2 new
-[OK] ET International: 50 entries, 0 new
+[OK] Investing.com India Stocks: 10 entries, 8 new
+[OK] ET International: 50 entries, 1 new
 [OK] BBC Business: 50 entries, 0 new
-[OK] BBC World: 23 entries, 0 new
-[OK] Guardian Business: 40 entries, 0 new
-[OK] Al Jazeera: 25 entries, 1 new
-[OK] CNBC Top News: 30 entries, 0 new
+[OK] BBC World: 22 entries, 0 new
+[OK] Guardian Business: 40 entries, 1 new
+[OK] Al Jazeera: 25 entries, 8 new
+[OK] CNBC Top News: 30 entries, 1 new
 [OK] CNBC World Markets: 30 entries, 0 new
 [OK] MarketWatch Top: 10 entries, 0 new
-[OK] NYT Business: 50 entries, 1 new
+[OK] NYT Business: 50 entries, 0 new
 [WARN] Yahoo Finance: could not fetch (<unknown>:53:4: mismatched tag)
-[OK] OilPrice: 15 entries, 0 new
+[OK] OilPrice: 15 entries, 1 new
 [OK] DW Business: 20 entries, 0 new
-[OK] SCMP Business: 50 entries, 0 new
+[OK] SCMP Business: 50 entries, 2 new
 
-48 new articles stored, 1 matched to tickers (1 flagged as tracker/listicle/index noise).
+59 new articles stored, 5 matched to tickers (1 flagged as tracker/listicle/index noise).
 
 === New signals ===
-[BULLISH] DRREDDY.NS  (+0.83)  Dr Reddy's shares rise nearly 3% despite CEO's exit; Nomura remains bullish  — Business Standard Markets
+[BULLISH] IRCTC.NS  (+0.73)  Dividend Alert: IRCTC Approves Rs 6 Per Share Payout; Check Record Date  — NDTV Profit Latest
+[BULLISH] IRCTC.NS  (+0.30)  Dividend Stocks: Railway PSU announces 300% payout for 19 lakh retail shareholders; Details here  — CNBC TV18 Markets
+[neutral] HDFCBANK.NS  (+0.15)  HDFC Bank Merchant App Access Hit By Third-Party Service Glitch; Core Banking Unaffected  — NDTV Profit Latest
+[neutral] AXISBANK.NS  (+0.00)  10 Banks, 12 Days: How Cyber Incidents Impacted India's Banking System And Customers  — NDTV Profit Latest
+[BEARISH] ETERNAL.NS,SBIN.NS  (-0.36)  From Eternal, Titan to SBI: Which Nifty stock delivered the highest returns for Indian stock market investors in 2026?  — LiveMint Markets
 ```
 
 ## LLM analyst (per-ticker)
 
 ```
-LLM analyst: queued 1 pair(s) — 1 newest-first, 0 gradeable backlog (28d..1d, headline mentions).
-LLM analyst: scored 1 (headline, company) pair(s) with google/gemini-2.5-flash.
+LLM analyst: queued 6 pair(s) — 6 newest-first, 0 gradeable backlog (28d..1d, headline mentions).
+LLM analyst: scored 6 (headline, company) pair(s) with google/gemini-2.5-flash.
 ```
 
 ## Signal scoreboard (last 30 days)
 
 ```
-=== Recent signals (last 15 of 664, 1-day horizon) ===
+=== Recent signals (last 15 of 662, 1-day horizon) ===
 date        symbol           sent   move%  hit  headline
-2026-12-24  INDUSINDBK.NS   +0.40   -1.66  no   Banks Q3 Results: Citi highlights lenders who can see m
-2026-12-24  INFY.NS         -0.50   +0.35  no   IT giants Infosys, TCS see over 90% fall in new H-1B re
-2026-12-24  INFY.NS         -0.30   +0.35  no   Infosys, TCS H-1B Approvals Soar, But There’s A Catch: 
-2026-12-24  IOC.NS          -0.60   -0.10  YES  Indian oil companies face rising debt risks in FY27 as 
-2026-12-24  IRCTC.NS        +0.50   -0.52  no   RVNL vs IRFC vs RailTel vs IRCTC: Which railway PSU del
-2026-12-24  ITC.NS          +0.90   -0.67  no   GSTAT allows ITC to Bharti Airtel for goods and service
-2026-12-24  KOTAKBANK.NS    -0.40   +0.34  no   Banking cyber attack in India: List of banks hit by so 
-2026-12-24  LUPIN.NS        +0.50   -1.33  no   Lupin’s Denosumab biosimilar gets approval in Japan
-2026-12-24  MARUTI.NS       -0.50   +0.03  no   Maruti Suzuki sees production impact of up to 35,000 un
-2026-12-24  PAYTM.NS        -0.50   +0.27  no   UPI MDR rollout decision deferred: Paytm, Pine Labs, Mo
-2026-12-24  RELIANCE.NS     +0.30   -0.15  no   Jio, Bharti Airtel look attractive at current valuation
-2026-12-24  SBIN.NS         +0.50   +0.23  YES  Best 10 bank stocks to buy: SBI, ICICI Bank, IDFC First
-2026-12-24  SBIN.NS         +0.50   +0.23  YES  SBI raises ₹10,000 crore through 10-year infrastructure
-2026-12-24  TCS.NS          -0.50   -0.12  YES  IT giants Infosys, TCS see over 90% fall in new H-1B re
-2026-12-24  TCS.NS          -0.30   -0.12  YES  Infosys, TCS H-1B Approvals Soar, But There’s A Catch: 
+2026-12-24  INDUSINDBK.NS   +0.40   -0.86  no   Banks Q3 Results: Citi highlights lenders who can see m
+2026-12-24  INFY.NS         -0.50   +0.18  no   IT giants Infosys, TCS see over 90% fall in new H-1B re
+2026-12-24  INFY.NS         -0.30   +0.18  no   Infosys, TCS H-1B Approvals Soar, But There’s A Catch: 
+2026-12-24  IOC.NS          -0.60   -0.08  YES  Indian oil companies face rising debt risks in FY27 as 
+2026-12-24  IRCTC.NS        +0.50   -0.31  no   RVNL vs IRFC vs RailTel vs IRCTC: Which railway PSU del
+2026-12-24  ITC.NS          +0.90   -0.37  no   GSTAT allows ITC to Bharti Airtel for goods and service
+2026-12-24  KOTAKBANK.NS    -0.40   +0.77  no   Banking cyber attack in India: List of banks hit by so 
+2026-12-24  LUPIN.NS        +0.50   -0.70  no   Lupin’s Denosumab biosimilar gets approval in Japan
+2026-12-24  MARUTI.NS       -0.50   -0.20  YES  Maruti Suzuki sees production impact of up to 35,000 un
+2026-12-24  PAYTM.NS        -0.50   +0.06  no   UPI MDR rollout decision deferred: Paytm, Pine Labs, Mo
+2026-12-24  RELIANCE.NS     +0.30   -0.13  no   Jio, Bharti Airtel look attractive at current valuation
+2026-12-24  SBIN.NS         +0.50   +0.42  YES  Best 10 bank stocks to buy: SBI, ICICI Bank, IDFC First
+2026-12-24  SBIN.NS         +0.50   +0.42  YES  SBI raises ₹10,000 crore through 10-year infrastructure
+2026-12-24  TCS.NS          -0.50   -0.27  YES  IT giants Infosys, TCS see over 90% fall in new H-1B re
+2026-12-24  TCS.NS          -0.30   -0.27  YES  Infosys, TCS H-1B Approvals Soar, But There’s A Catch: 
 
 === Hit rate by horizon ===
 horizon                    n    raw%  excess%   ±95%   verdict
-1d                       664    55.0     56.8    5.3     EDGE?
-3d                       611    53.7     54.3    5.6   no edge
-5d                       558    53.2     56.5    5.8     EDGE?
+1d                       662    55.7     57.1    5.3     EDGE?
+3d                       609    53.7     53.4    5.6   no edge
+5d                       556    54.1     56.3    5.8     EDGE?
   raw%   = direction correct (inflated by market drift)
   excess% = beat NIFTY over the same window — baseline is a clean 50%
   ±95% is Bonferroni-widened for 9 simultaneous tests: at plain
@@ -188,34 +192,34 @@ horizon                    n    raw%  excess%   ±95%   verdict
 
 === 1-day split: after-hours vs in-session ===
 group                      n    raw%  excess%   ±95%   verdict
-after-hours              407    57.2     59.0    6.8     EDGE?
-in-session               257    51.4     53.3    8.6   no edge
+after-hours              405    58.5     59.3    6.8     EDGE?
+in-session               257    51.4     53.7    8.6   no edge
 
 === 1-day split: novel vs descriptive ===
 group                      n    raw%  excess%   ±95%   verdict
-descriptive               88    60.2     60.2   14.5   no edge
-novel                    576    54.2     56.2    5.7     EDGE?
+descriptive               88    61.4     61.4   14.4   no edge
+novel                    574    54.9     56.4    5.7     EDGE?
 
 === 1-day split: headline vs body mention ===
 group                      n    raw%  excess%   ±95%   verdict
-body mention             105    51.4     57.1   13.4   no edge
-headline                 559    55.6     56.7    5.8     EDGE?
+body mention             104    51.9     56.7   13.5   no edge
+headline                 558    56.5     57.2    5.8     EDGE?
 
 === By source (1-day, raw direction) ===
-  CNBC TV18 Markets              90/157 (57%)
+  CNBC TV18 Markets              90/156 (58%)
   NDTV Profit Latest             48/82 (59%)
   BusinessLine Companies         43/77 (56%)
-  LiveMint Markets               25/59 (42%)
-  LiveMint Companies             33/53 (62%)
-  Business Standard Companies    27/49 (55%)
+  LiveMint Markets               27/59 (46%)
+  LiveMint Companies             34/53 (64%)
+  Business Standard Companies    28/49 (57%)
   The Hindu Business             16/32 (50%)
   BusinessLine Markets           22/31 (71%)
   Business Standard Markets      14/29 (48%)
   Economic Times Industry        13/27 (48%)
 
 === VADER vs LLM analyst (same pairs, 1-day) ===
-  VADER  813/1718 (47%)
-  LLM    365/664 (55%)
+  VADER  818/1716 (48%)
+  LLM    369/662 (56%)
 
 ML dataset: 16533 labelled (article, company) rows — see ROADMAP_ML.md for the phase gates.
 
@@ -377,7 +381,7 @@ ML dataset: 16533 labelled (article, company) rows — see ROADMAP_ML.md for the
   2026-12-09  COALINDIA.NS     -2.28%  Coal India bags Rs 8,000-cr order for 975-MW solar
   2026-12-16  INDUSINDBK.NS    +1.17%  IndusInd Bank targets 65% retail assets share by F
   2026-12-16  SBIN.NS          +1.66%  SBI lending rates rise by 50 bps: Check revised EB
-  2026-12-25  BHARATFORG.NS    +1.03%  Bharat Forge-led consortium selected for India's i
+  2026-12-25  BHARATFORG.NS    +0.92%  Bharat Forge-led consortium selected for India's i
   → 88/158 positive, avg +0.03%
 ```
 
@@ -402,8 +406,8 @@ No alerts this window.
 ## Sentiment export
 
 ```
-Exported 51 tickers to news_signal.json (window 7d, 446 scored pairs).
-  pipeline_ok=True data_through=2026-12-28T06:59:20+00:00 llm-scored 446/446 pairs (100%)
+Exported 51 tickers to news_signal.json (window 7d, 443 scored pairs).
+  pipeline_ok=True data_through=2026-12-28T08:00:12+00:00 llm-scored 443/443 pairs (100%)
   25 of 51 tickers are single-outlet or single-day (not corroborated — must not veto or sell).
   most negative: MARUTI.NS -0.47, ADANIENT.NS -0.40, INFY.NS -0.39
   most positive: BHARATFORG.NS +0.85, ITC.NS +0.81, IDFCFIRSTB.NS +0.50
