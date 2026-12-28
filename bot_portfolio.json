@@ -1,16 +1,6 @@
 {
-  "cash": 3795.3061569404613,
-  "positions": {
-    "COALINDIA.NS": {
-      "qty": 2,
-      "avg_cost": 391.8271311187744,
-      "opened": "2026-12-10T04:04:09.005277+00:00",
-      "sources": [
-        "CNBC TV18 Markets"
-      ],
-      "thesis": "Coal India wins \u20b98,000 crore solar-plus-storage project in Rajasthan"
-    }
-  },
+  "cash": 4556.1991447639475,
+  "positions": {},
   "trades": [
     {
       "time": "2026-07-30T04:08:05.673716+00:00",
@@ -704,6 +694,15 @@
       "price": 198.14,
       "fee": 1.98,
       "reason": "negative news (-0.50) at +2.4%"
+    },
+    {
+      "time": "2026-12-28T04:03:41.017905+00:00",
+      "action": "sell",
+      "symbol": "COALINDIA.NS",
+      "qty": 2,
+      "price": 381.4,
+      "fee": 1.91,
+      "reason": "time stop after 17d (-2.7%)"
     }
   ],
   "closed": [
@@ -1124,12 +1123,23 @@
       "win": true,
       "reason": "negative news (-0.50) at +2.4%",
       "thesis": "Wipro takes over 3,000 BP employees in new deal: What's behind the British oil giant's big move?"
+    },
+    {
+      "time": "2026-12-28T04:03:41.017905+00:00",
+      "symbol": "COALINDIA.NS",
+      "sector": "energy",
+      "entry": 391.83,
+      "exit": 381.4,
+      "pnl_pct": -2.66,
+      "win": false,
+      "reason": "time stop after 17d (-2.7%)",
+      "thesis": "Coal India wins \u20b98,000 crore solar-plus-storage project in Rajasthan"
     }
   ],
   "sector_weights": {
     "metals": 0.764,
     "consumer": 0.789,
-    "energy": 0.606,
+    "energy": 0.558,
     "it": 0.966,
     "fmcg": 0.932,
     "financials": 0.831,
