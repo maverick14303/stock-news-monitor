@@ -1,9 +1,9 @@
-# Stock digest — 2026-12-29 09:30
+# Stock digest — 2026-12-29 10:30
 
 ## Rescan history (tickers, noise, after-hours)
 
 ```
-Rescanning 182589 articles against 259 alias patterns...
+Rescanning 182637 articles against 259 alias patterns...
   ...2000
   ...4000
   ...6000
@@ -96,44 +96,44 @@ Rescanning 182589 articles against 259 alias patterns...
   ...180000
   ...182000
 
-Done. 182589 articles rescanned.
-  ticker-matched articles: 19078
-  flagged as noise:        10317
-  (article, company) pairs: 16520  — 0 awaiting LLM scoring
+Done. 182637 articles rescanned.
+  ticker-matched articles: 19084
+  flagged as noise:        10321
+  (article, company) pairs: 16526  — 0 awaiting LLM scoring
 ```
 
 ## News & signals
 
 ```
-[OK] Economic Times Markets: 50 entries, 1 new
-[OK] Economic Times Stocks: 50 entries, 0 new
-[OK] Economic Times Economy: 50 entries, 0 new
+[OK] Economic Times Markets: 50 entries, 4 new
+[OK] Economic Times Stocks: 50 entries, 2 new
+[OK] Economic Times Economy: 50 entries, 2 new
 [OK] Economic Times Industry: 50 entries, 0 new
-[OK] LiveMint Markets: 35 entries, 3 new
-[OK] LiveMint Companies: 35 entries, 3 new
-[OK] LiveMint Money: 35 entries, 4 new
+[OK] LiveMint Markets: 35 entries, 4 new
+[OK] LiveMint Companies: 35 entries, 1 new
+[OK] LiveMint Money: 35 entries, 2 new
 [OK] LiveMint Economy: 35 entries, 0 new
-[OK] BusinessLine Markets: 60 entries, 2 new
+[OK] BusinessLine Markets: 60 entries, 1 new
 [OK] BusinessLine Stock Markets: 60 entries, 0 new
-[OK] BusinessLine Companies: 60 entries, 1 new
-[OK] BusinessLine Economy: 60 entries, 2 new
-[OK] Business Standard Markets: 35 entries, 1 new
+[OK] BusinessLine Companies: 60 entries, 0 new
+[OK] BusinessLine Economy: 60 entries, 0 new
+[OK] Business Standard Markets: 35 entries, 4 new
 [OK] Business Standard Companies: 35 entries, 0 new
 [OK] Business Standard Finance: 35 entries, 0 new
-[OK] Business Standard Economy: 35 entries, 0 new
-[OK] NDTV Profit Latest: 20 entries, 15 new
-[OK] TOI Business: 20 entries, 3 new
-[OK] The Hindu Business: 60 entries, 0 new
+[OK] Business Standard Economy: 35 entries, 1 new
+[OK] NDTV Profit Latest: 20 entries, 14 new
+[OK] TOI Business: 20 entries, 1 new
+[OK] The Hindu Business: 60 entries, 1 new
 [OK] The Hindu Economy: 60 entries, 0 new
 [OK] News18 Business: 200 entries, 0 new
-[OK] CNBC TV18 Markets: 200 entries, 5 new
-[OK] Investing.com India Stocks: 10 entries, 5 new
+[OK] CNBC TV18 Markets: 200 entries, 6 new
+[OK] Investing.com India Stocks: 10 entries, 7 new
 [OK] ET International: 50 entries, 0 new
 [OK] BBC Business: 50 entries, 0 new
 [OK] BBC World: 23 entries, 0 new
 [OK] Guardian Business: 40 entries, 0 new
-[OK] Al Jazeera: 25 entries, 1 new
-[OK] CNBC Top News: 30 entries, 2 new
+[OK] Al Jazeera: 25 entries, 2 new
+[OK] CNBC Top News: 30 entries, 0 new
 [OK] CNBC World Markets: 30 entries, 0 new
 [OK] MarketWatch Top: 10 entries, 0 new
 [OK] NYT Business: 50 entries, 0 new
@@ -142,28 +142,29 @@ Done. 182589 articles rescanned.
 [OK] DW Business: 20 entries, 0 new
 [OK] SCMP Business: 50 entries, 0 new
 
-48 new articles stored, 6 matched to tickers (4 flagged as tracker/listicle/index noise).
+52 new articles stored, 8 matched to tickers (5 flagged as tracker/listicle/index noise).
 
 === New signals ===
-[BULLISH] INDIGO.NS  (+0.63) [off-hours] Can IndiGo Challenge Ryanair? Emkay Gives Indian Carrier Its Highest Target Price Yet  — NDTV Profit Latest
-[neutral] VEDL.NS  (+0.00) [off-hours] Dividend, buyback record date today: Can Fin Homes, Vedanta Aluminium Metal - Details  — LiveMint Markets
-[neutral] AXISBANK.NS,KOTAKBANK.NS,SBIN.NS  (-0.13) [off-hours] SBI restores digital banking services including YONO, UPI after hours-long outage amid cybersecurity incidents | Details  — LiveMint Companies
-[neutral] VEDL.NS  (-0.15)  Two CFO resignations in single day at 2 Vedanta Group companies - Vedanta Aluminium Metal and Vedanta Oil &amp; ​Gas  — LiveMint Companies
+[BULLISH] AXISBANK.NS,SBIN.NS  (+0.72)  Cyberattacks keep banks on edge; Bandhan Bank reports fresh incident  — TOI Business
+[BULLISH] IOC.NS  (+0.53)  Indian Oil Corporation Dividend Record Date: Last Day To Buy Shares To Qualify  — NDTV Profit Latest
+[BULLISH] SBIN.NS,UNIONBANK.NS  (+0.40)  Union Bank of India eyes $1 billion infrastructure bond sale, bankers say  — Economic Times Markets
+[BEARISH] VEDL.NS  (-0.40)  Chief Financial Officer of Vedanta Oil and Gas steps down - Who is Arpit Mundra, and why did he resign?  — LiveMint Companies
+[BEARISH] VEDL.NS  (-0.54)  Vedanta Aluminium shares fall 2% on buyback record date, CFO's exit  — Business Standard Markets
+[BEARISH] INFY.NS,WIPRO.NS  (-0.84)  IT Stocks Under Pressure: Infosys, Wipro Lead Losses; Fractal Analytics, Zensar Tech Buck The Trend  — NDTV Profit Latest
 ```
 
 ## LLM analyst (per-ticker)
 
 ```
-LLM analyst: queued 6 pair(s) — 6 newest-first, 0 gradeable backlog (28d..1d, headline mentions).
-LLM analyst: scored 6 (headline, company) pair(s) with google/gemini-2.5-flash.
+LLM analyst: queued 9 pair(s) — 9 newest-first, 0 gradeable backlog (28d..1d, headline mentions).
+LLM analyst: scored 9 (headline, company) pair(s) with google/gemini-2.5-flash.
 ```
 
 ## Signal scoreboard (last 30 days)
 
 ```
-=== Recent signals (last 15 of 660, 1-day horizon) ===
+=== Recent signals (last 15 of 661, 1-day horizon) ===
 date        symbol           sent   move%  hit  headline
-2026-12-24  IOC.NS          -0.60   +0.20  no   Indian oil companies face rising debt risks in FY27 as 
 2026-12-24  IRCTC.NS        +0.50   -0.41  no   RVNL vs IRFC vs RailTel vs IRCTC: Which railway PSU del
 2026-12-24  ITC.NS          +0.90   +0.24  YES  GSTAT allows ITC to Bharti Airtel for goods and service
 2026-12-24  KOTAKBANK.NS    -0.40   +1.32  no   Banking cyber attack in India: List of banks hit by so 
@@ -178,12 +179,13 @@ date        symbol           sent   move%  hit  headline
 2026-12-24  TCS.NS          -0.50   +0.71  no   IT giants Infosys, TCS see over 90% fall in new H-1B re
 2026-12-24  TCS.NS          -0.30   +0.71  no   Infosys, TCS H-1B Approvals Soar, But There’s A Catch: 
 2026-12-24  VEDL.NS         +0.50   +0.18  YES  Vedanta Aluminium share buyback record date this week: 
+2026-12-28  LT.NS           +0.50   -0.45  no   L&T's Vyoma.AI launches Nvidia-backed AI computing plat
 
 === Hit rate by horizon ===
 horizon                    n    raw%  excess%   ±95%   verdict
-1d                       660    55.3     56.2    5.4     EDGE?
-3d                       613    53.5     52.7    5.6   no edge
-5d                       559    53.3     55.3    5.8   no edge
+1d                       661    55.1     56.1    5.4     EDGE?
+3d                       613    53.3     52.5    5.6   no edge
+5d                       559    54.7     54.6    5.8   no edge
   raw%   = direction correct (inflated by market drift)
   excess% = beat NIFTY over the same window — baseline is a clean 50%
   ±95% is Bonferroni-widened for 9 simultaneous tests: at plain
@@ -193,17 +195,17 @@ horizon                    n    raw%  excess%   ±95%   verdict
 === 1-day split: after-hours vs in-session ===
 group                      n    raw%  excess%   ±95%   verdict
 after-hours              403    57.3     58.3    6.8     EDGE?
-in-session               257    52.1     52.9    8.6   no edge
+in-session               258    51.6     52.7    8.6   no edge
 
 === 1-day split: novel vs descriptive ===
 group                      n    raw%  excess%   ±95%   verdict
 descriptive               89    61.8     61.8   14.3   no edge
-novel                    571    54.3     55.3    5.8   no edge
+novel                    572    54.0     55.2    5.8   no edge
 
 === 1-day split: headline vs body mention ===
 group                      n    raw%  excess%   ±95%   verdict
 body mention             103    50.5     54.4   13.6   no edge
-headline                 557    56.2     56.6    5.8     EDGE?
+headline                 558    55.9     56.5    5.8     EDGE?
 
 === By source (1-day, raw direction) ===
   CNBC TV18 Markets              88/153 (58%)
@@ -211,17 +213,17 @@ headline                 557    56.2     56.6    5.8     EDGE?
   BusinessLine Companies         43/77 (56%)
   LiveMint Markets               30/61 (49%)
   LiveMint Companies             30/51 (59%)
-  Business Standard Companies    27/48 (56%)
+  Business Standard Companies    27/49 (55%)
   BusinessLine Markets           22/31 (71%)
   The Hindu Business             15/31 (48%)
-  Business Standard Markets      15/29 (52%)
+  Business Standard Markets      14/29 (48%)
   Economic Times Industry        12/26 (46%)
 
 === VADER vs LLM analyst (same pairs, 1-day) ===
-  VADER  828/1721 (48%)
-  LLM    365/660 (55%)
+  VADER  825/1723 (48%)
+  LLM    364/661 (55%)
 
-ML dataset: 16575 labelled (article, company) rows — see ROADMAP_ML.md for the phase gates.
+ML dataset: 16579 labelled (article, company) rows — see ROADMAP_ML.md for the phase gates.
 
 === ✅ verdict journal (5-day outcomes) ===
   2026-07-02  COALINDIA.NS     -6.95%  Coal India's SECL strengthens monsoon measures for
@@ -381,14 +383,14 @@ ML dataset: 16575 labelled (article, company) rows — see ROADMAP_ML.md for the
   2026-12-09  COALINDIA.NS     -2.28%  Coal India bags Rs 8,000-cr order for 975-MW solar
   2026-12-16  INDUSINDBK.NS    +1.17%  IndusInd Bank targets 65% retail assets share by F
   2026-12-16  SBIN.NS          +1.66%  SBI lending rates rise by 50 bps: Check revised EB
-  2026-12-25  BHARATFORG.NS    +1.06%  Bharat Forge-led consortium selected for India's i
+  2026-12-25  BHARATFORG.NS    +0.66%  Bharat Forge-led consortium selected for India's i
   → 88/158 positive, avg +0.03%
 ```
 
 ## Bot account (self-trading)
 
 ```
-CANCELLED LT.NS — 1 share (Rs 4,215.90) exceeds the sizing cap
+Today's plan is already done — exits checked, holding.
 
 Bot equity: Rs 4,556.20 (-8.88% since start) — cash Rs 4,556.20, 0 position(s)
 Record: 13/39 wins, avg -1.25% per trade
@@ -400,14 +402,14 @@ Learned sector weights: {"metals": 0.764, "consumer": 0.789, "energy": 0.558, "i
 ## Alert scan
 
 ```
-Alert written: 4 macro item(s)
+Alert written: 1 macro item(s)
 ```
 
 ## Sentiment export
 
 ```
-Exported 49 tickers to news_signal.json (window 7d, 432 scored pairs).
-  pipeline_ok=True data_through=2026-12-29T04:01:49+00:00 llm-scored 432/432 pairs (100%)
+Exported 49 tickers to news_signal.json (window 7d, 430 scored pairs).
+  pipeline_ok=True data_through=2026-12-29T04:59:39+00:00 llm-scored 430/430 pairs (100%)
   26 of 49 tickers are single-outlet or single-day (not corroborated — must not veto or sell).
   most negative: MARUTI.NS -0.47, WIPRO.NS -0.40, INFY.NS -0.33
   most positive: BHARATFORG.NS +0.85, ITC.NS +0.81, LT.NS +0.52
