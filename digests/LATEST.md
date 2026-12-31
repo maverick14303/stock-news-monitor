@@ -1,9 +1,9 @@
-# Stock digest — 2026-12-31 09:30
+# Stock digest — 2026-12-31 10:30
 
 ## Rescan history (tickers, noise, after-hours)
 
 ```
-Rescanning 184484 articles against 259 alias patterns...
+Rescanning 184529 articles against 259 alias patterns...
   ...2000
   ...4000
   ...6000
@@ -97,76 +97,79 @@ Rescanning 184484 articles against 259 alias patterns...
   ...182000
   ...184000
 
-Done. 184484 articles rescanned.
-  ticker-matched articles: 19228
-  flagged as noise:        10407
-  (article, company) pairs: 16663  — 0 awaiting LLM scoring
+Done. 184529 articles rescanned.
+  ticker-matched articles: 19231
+  flagged as noise:        10408
+  (article, company) pairs: 16669  — 0 awaiting LLM scoring
 ```
 
 ## News & signals
 
 ```
-[OK] Economic Times Markets: 50 entries, 2 new
+[OK] Economic Times Markets: 50 entries, 6 new
 [OK] Economic Times Stocks: 50 entries, 0 new
 [OK] Economic Times Economy: 50 entries, 0 new
 [OK] Economic Times Industry: 50 entries, 0 new
-[OK] LiveMint Markets: 35 entries, 4 new
-[OK] LiveMint Companies: 35 entries, 1 new
-[OK] LiveMint Money: 35 entries, 2 new
-[OK] LiveMint Economy: 35 entries, 0 new
-[OK] BusinessLine Markets: 60 entries, 1 new
+[OK] LiveMint Markets: 35 entries, 5 new
+[OK] LiveMint Companies: 35 entries, 0 new
+[OK] LiveMint Money: 35 entries, 0 new
+[OK] LiveMint Economy: 35 entries, 1 new
+[OK] BusinessLine Markets: 60 entries, 2 new
 [OK] BusinessLine Stock Markets: 60 entries, 0 new
-[OK] BusinessLine Companies: 60 entries, 0 new
-[OK] BusinessLine Economy: 60 entries, 3 new
-[OK] Business Standard Markets: 35 entries, 1 new
-[OK] Business Standard Companies: 35 entries, 1 new
-[OK] Business Standard Finance: 35 entries, 0 new
+[OK] BusinessLine Companies: 60 entries, 1 new
+[OK] BusinessLine Economy: 60 entries, 0 new
+[OK] Business Standard Markets: 35 entries, 3 new
+[OK] Business Standard Companies: 35 entries, 0 new
+[OK] Business Standard Finance: 35 entries, 1 new
 [OK] Business Standard Economy: 35 entries, 0 new
-[OK] NDTV Profit Latest: 20 entries, 10 new
-[OK] TOI Business: 20 entries, 0 new
-[OK] The Hindu Business: 60 entries, 1 new
+[OK] NDTV Profit Latest: 20 entries, 19 new
+[OK] TOI Business: 20 entries, 1 new
+[OK] The Hindu Business: 60 entries, 2 new
 [OK] The Hindu Economy: 60 entries, 0 new
 [OK] News18 Business: 200 entries, 1 new
-[OK] CNBC TV18 Markets: 200 entries, 8 new
-[OK] Investing.com India Stocks: 10 entries, 2 new
-[OK] ET International: 50 entries, 5 new
-[OK] BBC Business: 49 entries, 0 new
-[OK] BBC World: 27 entries, 0 new
+[OK] CNBC TV18 Markets: 200 entries, 4 new
+[OK] Investing.com India Stocks: 10 entries, 1 new
+[OK] ET International: 50 entries, 0 new
+[OK] BBC Business: 49 entries, 1 new
+[OK] BBC World: 27 entries, 1 new
 [OK] Guardian Business: 40 entries, 0 new
-[OK] Al Jazeera: 25 entries, 2 new
-[OK] CNBC Top News: 30 entries, 1 new
+[OK] Al Jazeera: 25 entries, 1 new
+[OK] CNBC Top News: 30 entries, 0 new
 [OK] CNBC World Markets: 30 entries, 0 new
-[OK] MarketWatch Top: 10 entries, 0 new
+[OK] MarketWatch Top: 10 entries, 1 new
 [OK] NYT Business: 43 entries, 0 new
 [WARN] Yahoo Finance: could not fetch (<unknown>:53:4: mismatched tag)
 [OK] OilPrice: 15 entries, 0 new
 [OK] DW Business: 20 entries, 0 new
-[OK] SCMP Business: 50 entries, 0 new
+[OK] SCMP Business: 50 entries, 2 new
 
-45 new articles stored, 3 matched to tickers (1 flagged as tracker/listicle/index noise).
+53 new articles stored, 11 matched to tickers (9 flagged as tracker/listicle/index noise).
 
 === New signals ===
-[BULLISH] HAVELLS.NS,KEI.NS,POLYCAB.NS  (+0.93)  Polycab, RR Kabel, KEI, Havells shares jump up to 8% on Thursday - This is the key reason  — CNBC TV18 Markets
-[neutral] COFORGE.NS,INFY.NS,TCS.NS  (+0.00) [off-hours] IT Q3 Earnings Preview: Nomura Expects Persistent, Coforge To Outpace TCS, Infosys; Rupee May Squeeze Margins  — NDTV Profit Latest
+[BULLISH] NATIONALUM.NS  (+0.91)  NALCO shares: Down 9% in one month! Navratna PSU stock jumps 5% despite Trump's tariff jolt; here's why  — LiveMint Markets
+[BULLISH] NTPC.NS  (+0.78)  NTPC Green Energy plans second debt sale for FY27 in January, bankers say  — Economic Times Markets
+[BULLISH] KEI.NS,POLYCAB.NS  (+0.60)  Hindustan Copper, Polycab, KEI Industries Rally Up To 9% As US Copper Tariffs Lift Prices  — NDTV Profit Latest
+[BULLISH] HINDALCO.NS,NATIONALUM.NS  (+0.48)  Hindustan Copper, Hindalco, NALCO rally up to 10%; here's why  — Business Standard Markets
+[BULLISH] NTPC.NS  (+0.42)  NTPC Green Energy plans second debt sale for FY27 in January, bankers say  — BusinessLine Companies
 ```
 
 ## LLM analyst (per-ticker)
 
 ```
-LLM analyst: queued 6 pair(s) — 6 newest-first, 0 gradeable backlog (28d..1d, headline mentions).
-LLM analyst: scored 6 (headline, company) pair(s) with google/gemini-2.5-flash.
+LLM analyst: queued 7 pair(s) — 7 newest-first, 0 gradeable backlog (28d..1d, headline mentions).
+LLM analyst: scored 7 (headline, company) pair(s) with google/gemini-2.5-flash.
 ```
 
 ## Signal scoreboard (last 30 days)
 
 ```
-=== Recent signals (last 15 of 643, 1-day horizon) ===
+=== Recent signals (last 15 of 642, 1-day horizon) ===
 date        symbol           sent   move%  hit  headline
 2026-12-29  HDFCBANK.NS     -0.40   -2.23  YES  Dutch fund to lead US class action against HDFC Bank ov
 2026-12-29  HDFCBANK.NS     -0.40   -2.23  YES  HDFC Bank lawsuit: US court picks Dutch fund as lead pl
 2026-12-29  HDFCBANK.NS     -0.30   -2.23  YES  HDFC Bank US Class Action: Dutch Fund Appointed Lead Pl
-2026-12-29  INDIGO.NS       +0.30   +1.09  YES  IndiGo to start international flights from Navi Mumbai 
-2026-12-29  INDIGO.NS       +0.40   +1.09  YES  Emkay upgrades IndiGo to Buy, raises December 2027 targ
+2026-12-29  INDIGO.NS       +0.30   +1.08  YES  IndiGo to start international flights from Navi Mumbai 
+2026-12-29  INDIGO.NS       +0.40   +1.08  YES  Emkay upgrades IndiGo to Buy, raises December 2027 targ
 2026-12-29  ITC.NS          -0.50   -1.66  YES  Will businesses risk losing ITC over RCM lapses from Ja
 2026-12-29  MAZDOCK.NS      +0.30   +1.24  YES  Mazagon Dock Shipbuilders launches first two of 14 fast
 2026-12-29  PAYTM.NS        -0.40   +4.63  no   Paytm's Rs 165 Target Cut Comes With A Twist, BofA Sees
@@ -180,9 +183,9 @@ date        symbol           sent   move%  hit  headline
 
 === Hit rate by horizon ===
 horizon                    n    raw%  excess%   ±95%   verdict
-1d                       643    54.7     55.8    5.4     EDGE?
-3d                       623    51.2     49.4    5.6   no edge
-5d                       565    52.7     53.6    5.8   no edge
+1d                       642    54.8     55.9    5.4     EDGE?
+3d                       622    51.8     49.5    5.6   no edge
+5d                       564    53.0     53.4    5.8   no edge
   raw%   = direction correct (inflated by market drift)
   excess% = beat NIFTY over the same window — baseline is a clean 50%
   ±95% is Bonferroni-widened for 9 simultaneous tests: at plain
@@ -192,35 +195,35 @@ horizon                    n    raw%  excess%   ±95%   verdict
 === 1-day split: after-hours vs in-session ===
 group                      n    raw%  excess%   ±95%   verdict
 after-hours              388    57.0     58.2    6.9     EDGE?
-in-session               255    51.4     52.2    8.7   no edge
+in-session               254    51.6     52.4    8.7   no edge
 
 === 1-day split: novel vs descriptive ===
 group                      n    raw%  excess%   ±95%   verdict
 descriptive               84    59.5     61.9   14.7   no edge
-novel                    559    54.0     54.9    5.8   no edge
+novel                    558    54.1     55.0    5.8   no edge
 
 === 1-day split: headline vs body mention ===
 group                      n    raw%  excess%   ±95%   verdict
 body mention             101    48.5     55.4   13.7   no edge
-headline                 542    55.9     55.9    5.9   no edge
+headline                 541    56.0     56.0    5.9     EDGE?
 
 === By source (1-day, raw direction) ===
   CNBC TV18 Markets              83/147 (56%)
   NDTV Profit Latest             51/91 (56%)
   BusinessLine Companies         42/72 (58%)
   LiveMint Markets               30/60 (50%)
-  LiveMint Companies             29/50 (58%)
   Business Standard Companies    27/49 (55%)
+  LiveMint Companies             29/49 (59%)
   The Hindu Business             14/30 (47%)
   Business Standard Markets      15/29 (52%)
   BusinessLine Markets           19/28 (68%)
   Economic Times Industry        8/22 (36%)
 
 === VADER vs LLM analyst (same pairs, 1-day) ===
-  VADER  808/1672 (48%)
-  LLM    352/643 (55%)
+  VADER  810/1674 (48%)
+  LLM    352/642 (55%)
 
-ML dataset: 16709 labelled (article, company) rows — see ROADMAP_ML.md for the phase gates.
+ML dataset: 16714 labelled (article, company) rows — see ROADMAP_ML.md for the phase gates.
 
 === ✅ verdict journal (5-day outcomes) ===
   2026-07-02  COALINDIA.NS     -6.95%  Coal India's SECL strengthens monsoon measures for
@@ -380,7 +383,7 @@ ML dataset: 16709 labelled (article, company) rows — see ROADMAP_ML.md for the
   2026-12-09  COALINDIA.NS     -2.28%  Coal India bags Rs 8,000-cr order for 975-MW solar
   2026-12-16  INDUSINDBK.NS    +1.17%  IndusInd Bank targets 65% retail assets share by F
   2026-12-16  SBIN.NS          +1.66%  SBI lending rates rise by 50 bps: Check revised EB
-  2026-12-25  BHARATFORG.NS    -3.01%  Bharat Forge-led consortium selected for India's i
+  2026-12-25  BHARATFORG.NS    -1.75%  Bharat Forge-led consortium selected for India's i
   → 86/158 positive, avg -0.02%
 ```
 
@@ -399,15 +402,15 @@ Learned sector weights: {"metals": 0.764, "consumer": 0.789, "energy": 0.558, "i
 ## Alert scan
 
 ```
-Alert written: 4 macro item(s)
+Alert written: 1 macro item(s)
 ```
 
 ## Sentiment export
 
 ```
-Exported 48 tickers to news_signal.json (window 7d, 402 scored pairs).
-  pipeline_ok=True data_through=2026-12-31T04:01:21+00:00 llm-scored 402/402 pairs (100%)
-  28 of 48 tickers are single-outlet or single-day (not corroborated — must not veto or sell).
-  most negative: MARUTI.NS -0.50, PAYTM.NS -0.42, HDFCBANK.NS -0.37
+Exported 49 tickers to news_signal.json (window 7d, 401 scored pairs).
+  pipeline_ok=True data_through=2026-12-31T05:01:00+00:00 llm-scored 401/401 pairs (100%)
+  30 of 49 tickers are single-outlet or single-day (not corroborated — must not veto or sell).
+  most negative: BHARTIARTL.NS -0.69, MARUTI.NS -0.50, PAYTM.NS -0.40
   most positive: SBILIFE.NS +0.90, BHARATFORG.NS +0.85, ZYDUSLIFE.NS +0.58
 ```
