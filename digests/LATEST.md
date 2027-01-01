@@ -1,9 +1,9 @@
-# Stock digest — 2027-01-01 09:30
+# Stock digest — 2027-01-01 10:30
 
 ## Rescan history (tickers, noise, after-hours)
 
 ```
-Rescanning 185378 articles against 259 alias patterns...
+Rescanning 185434 articles against 259 alias patterns...
   ...2000
   ...4000
   ...6000
@@ -97,10 +97,10 @@ Rescanning 185378 articles against 259 alias patterns...
   ...182000
   ...184000
 
-Done. 185378 articles rescanned.
-  ticker-matched articles: 19327
-  flagged as noise:        10464
-  (article, company) pairs: 16764  — 0 awaiting LLM scoring
+Done. 185434 articles rescanned.
+  ticker-matched articles: 19335
+  flagged as noise:        10471
+  (article, company) pairs: 16774  — 0 awaiting LLM scoring
 ```
 
 ## News & signals
@@ -108,27 +108,27 @@ Done. 185378 articles rescanned.
 ```
 [OK] Economic Times Markets: 50 entries, 5 new
 [OK] Economic Times Stocks: 50 entries, 0 new
-[OK] Economic Times Economy: 50 entries, 0 new
-[OK] Economic Times Industry: 50 entries, 1 new
+[OK] Economic Times Economy: 50 entries, 1 new
+[OK] Economic Times Industry: 50 entries, 0 new
 [OK] LiveMint Markets: 35 entries, 3 new
 [OK] LiveMint Companies: 35 entries, 1 new
-[OK] LiveMint Money: 35 entries, 4 new
+[OK] LiveMint Money: 35 entries, 2 new
 [OK] LiveMint Economy: 35 entries, 0 new
-[OK] BusinessLine Markets: 60 entries, 4 new
+[OK] BusinessLine Markets: 60 entries, 2 new
 [OK] BusinessLine Stock Markets: 60 entries, 0 new
-[OK] BusinessLine Companies: 60 entries, 1 new
+[OK] BusinessLine Companies: 60 entries, 0 new
 [OK] BusinessLine Economy: 60 entries, 2 new
-[OK] Business Standard Markets: 35 entries, 0 new
+[OK] Business Standard Markets: 35 entries, 4 new
 [OK] Business Standard Companies: 35 entries, 0 new
 [OK] Business Standard Finance: 35 entries, 0 new
-[OK] Business Standard Economy: 35 entries, 0 new
-[OK] NDTV Profit Latest: 20 entries, 18 new
-[OK] TOI Business: 20 entries, 5 new
-[OK] The Hindu Business: 60 entries, 0 new
+[OK] Business Standard Economy: 35 entries, 2 new
+[OK] NDTV Profit Latest: 20 entries, 7 new
+[OK] TOI Business: 20 entries, 0 new
+[OK] The Hindu Business: 60 entries, 1 new
 [OK] The Hindu Economy: 60 entries, 0 new
-[OK] News18 Business: 200 entries, 1 new
-[OK] CNBC TV18 Markets: 200 entries, 4 new
-[OK] Investing.com India Stocks: 10 entries, 5 new
+[OK] News18 Business: 200 entries, 2 new
+[OK] CNBC TV18 Markets: 200 entries, 6 new
+[OK] Investing.com India Stocks: 10 entries, 4 new
 [OK] ET International: 50 entries, 0 new
 [OK] BBC Business: 49 entries, 0 new
 [OK] BBC World: 37 entries, 0 new
@@ -141,24 +141,21 @@ Done. 185378 articles rescanned.
 [WARN] Yahoo Finance: could not fetch (<unknown>:53:4: mismatched tag)
 [OK] OilPrice: 15 entries, 0 new
 [OK] DW Business: 20 entries, 0 new
-[OK] SCMP Business: 50 entries, 0 new
+[OK] SCMP Business: 50 entries, 1 new
 
-56 new articles stored, 8 matched to tickers (7 flagged as tracker/listicle/index noise).
+45 new articles stored, 6 matched to tickers (5 flagged as tracker/listicle/index noise).
 
 === New signals ===
-[BULLISH] HDFCBANK.NS,ICICIBANK.NS,IDFCFIRSTB.NS,SBIN.NS  (+0.96)  FD Interest Rates 2027: 5 private banks offering up to 7.5% returns on fixed deposits; beat SBI, HDFC Bank, ICICI Bank  — LiveMint Money
-[BULLISH] LT.NS  (+0.86) [off-hours] L&T Tech shares in focus after bagging $68.6 million five-year deal from global software leader  — CNBC TV18 Markets
-[BULLISH] TMPV.NS  (+0.73) [off-hours] Big inroads into smaller towns help EVs charge up auto sales  — Economic Times Industry
-[BULLISH] IRCTC.NS  (+0.53) [off-hours] Dividend, buyback record date today, 1st January 2027: IRCTC, Kama Holdings; check details, history  — LiveMint Markets
-[neutral] BAJAJ-AUTO.NS,HCLTECH.NS  (+0.00) [off-hours] Four Stocks To Buy Today, January 1: HCL Technologies, Bajaj Auto, Lenskart, Jyoti CNC  — NDTV Profit Latest
-[neutral] AXISBANK.NS  (-0.03) [off-hours] Axis Bank shares in focus after Axis-Max Life deal revised, listing deadline pushed  — CNBC TV18 Markets
+[BULLISH] ADANIPORTS.NS,BAJFINANCE.NS,BEL.NS,HCLTECH.NS,NTPC.NS  (+0.48)  Stock markets begin first trading session of 2027 on bearish note amid sharp rally in oil prices  — The Hindu Business
+[neutral] ITC.NS  (+0.20)  Real estate stock: Why does Motilal Oswal see 49% upside in this Aditya Birla Group company? Name changed in 2024  — LiveMint Markets
+[BEARISH] BPCL.NS,IOC.NS  (-0.33)  IOCL to BPCL: OMC stocks fall up to 3% as crude prices climb back above $90  — Business Standard Markets
 ```
 
 ## LLM analyst (per-ticker)
 
 ```
-LLM analyst: queued 10 pair(s) — 10 newest-first, 0 gradeable backlog (28d..1d, headline mentions).
-LLM analyst: scored 10 (headline, company) pair(s) with google/gemini-2.5-flash.
+LLM analyst: queued 8 pair(s) — 8 newest-first, 0 gradeable backlog (28d..1d, headline mentions).
+LLM analyst: scored 8 (headline, company) pair(s) with google/gemini-2.5-flash.
 ```
 
 ## Signal scoreboard (last 30 days)
@@ -167,7 +164,7 @@ LLM analyst: scored 10 (headline, company) pair(s) with google/gemini-2.5-flash.
 === Recent signals (last 15 of 603, 1-day horizon) ===
 date        symbol           sent   move%  hit  headline
 2026-12-29  ZYDUSLIFE.NS    +0.40   -0.11  no   Zydus Lifesciences arm inks settlement pact in US antit
-2026-12-30  ASIANPAINT.NS   -0.30   +0.68  no   Asian Paints faces over ₹120 crore GST demand and penal
+2026-12-30  ASIANPAINT.NS   -0.30   +1.38  no   Asian Paints faces over ₹120 crore GST demand and penal
 2026-12-30  BHEL.NS         +0.30   +4.05  YES  BHEL secures ₹100-150 crore order from Odisha Power Gen
 2026-12-30  ICICIBANK.NS    -0.40   +0.73  no   ICICI Bank's ₹229 crore GST demand upheld, ₹23 crore pe
 2026-12-30  INFY.NS         -0.50   -0.15  YES  Infosys stock to be in focus as company may announce 4-
@@ -175,7 +172,7 @@ date        symbol           sent   move%  hit  headline
 2026-12-30  MANAPPURAM.NS   -0.50   +1.23  no   Here's why shares of Manappuram, Muthoot, other gold fi
 2026-12-30  MUTHOOTFIN.NS   -0.50   +1.03  no   Here's why shares of Manappuram, Muthoot, other gold fi
 2026-12-30  RELIANCE.NS     +0.50   +0.84  YES  Jio Platforms shares up 22.6% from IPO price - HDFC Sec
-2026-12-30  SBILIFE.NS      +0.90   -2.31  no   SBI Life Insurance's tax demand cut to ₹129 crore from 
+2026-12-30  SBILIFE.NS      +0.90   -2.82  no   SBI Life Insurance's tax demand cut to ₹129 crore from 
 2026-12-30  TATAPOWER.NS    +0.30   -1.53  no   Tata Power eyes 3.8 GW+ data centre opportunity pipelin
 2026-12-30  TATAPOWER.NS    +0.40   -1.53  no   Tata Power eyes 3,800 MW in tenders from global and loc
 2026-12-30  VEDL.NS         +0.40   +5.34  YES  Vedanta targets $50 bn revenue in 2 yrs, sharpens focus
@@ -184,9 +181,9 @@ date        symbol           sent   move%  hit  headline
 
 === Hit rate by horizon ===
 horizon                    n    raw%  excess%   ±95%   verdict
-1d                       603    55.2     54.9    5.6   no edge
+1d                       603    55.2     54.7    5.6   no edge
 3d                       588    51.0     48.5    5.7   no edge
-5d                       552    51.4     52.4    5.9   no edge
+5d                       552    51.6     52.4    5.9   no edge
   raw%   = direction correct (inflated by market drift)
   excess% = beat NIFTY over the same window — baseline is a clean 50%
   ±95% is Bonferroni-widened for 9 simultaneous tests: at plain
@@ -195,18 +192,18 @@ horizon                    n    raw%  excess%   ±95%   verdict
 
 === 1-day split: after-hours vs in-session ===
 group                      n    raw%  excess%   ±95%   verdict
-after-hours              365    57.5     57.5    7.2     EDGE?
+after-hours              365    57.5     57.3    7.2     EDGE?
 in-session               238    51.7     50.8    9.0   no edge
 
 === 1-day split: novel vs descriptive ===
 group                      n    raw%  excess%   ±95%   verdict
 descriptive               81    59.3     60.5   15.1   no edge
-novel                    522    54.6     54.0    6.0   no edge
+novel                    522    54.6     53.8    6.1   no edge
 
 === 1-day split: headline vs body mention ===
 group                      n    raw%  excess%   ±95%   verdict
 body mention              98    48.0     53.1   14.0   no edge
-headline                 505    56.6     55.2    6.1   no edge
+headline                 505    56.6     55.0    6.1   no edge
 
 === By source (1-day, raw direction) ===
   CNBC TV18 Markets              82/145 (57%)
@@ -221,10 +218,10 @@ headline                 505    56.6     55.2    6.1   no edge
   Economic Times Industry        8/19 (42%)
 
 === VADER vs LLM analyst (same pairs, 1-day) ===
-  VADER  797/1630 (49%)
+  VADER  796/1630 (49%)
   LLM    333/603 (55%)
 
-ML dataset: 16782 labelled (article, company) rows — see ROADMAP_ML.md for the phase gates.
+ML dataset: 16790 labelled (article, company) rows — see ROADMAP_ML.md for the phase gates.
 
 === ✅ verdict journal (5-day outcomes) ===
   2026-07-02  COALINDIA.NS     -6.95%  Coal India's SECL strengthens monsoon measures for
@@ -384,17 +381,17 @@ ML dataset: 16782 labelled (article, company) rows — see ROADMAP_ML.md for the
   2026-12-09  COALINDIA.NS     -2.28%  Coal India bags Rs 8,000-cr order for 975-MW solar
   2026-12-16  INDUSINDBK.NS    +1.17%  IndusInd Bank targets 65% retail assets share by F
   2026-12-16  SBIN.NS          +1.66%  SBI lending rates rise by 50 bps: Check revised EB
-  2026-12-25  BHARATFORG.NS    -0.77%  Bharat Forge-led consortium selected for India's i
+  2026-12-25  BHARATFORG.NS    -0.05%  Bharat Forge-led consortium selected for India's i
   → 86/158 positive, avg -0.01%
 ```
 
 ## Bot account (self-trading)
 
 ```
-BOT BOUGHT 2 x BHEL.NS @ Rs 436.80 (planned score 1.03) — Adani Power’s  ₹2 trillion expansion sparks bonanza for L&amp;T, 
+Today's plan is already done — exits checked, holding.
 
-Bot equity: Rs 4,554.02 (-8.92% since start) — cash Rs 3,680.42, 1 position(s)
-  BHEL.NS           2 @ 437.89 -> 436.80 (-0.25%)
+Bot equity: Rs 4,547.42 (-9.05% since start) — cash Rs 3,680.42, 1 position(s)
+  BHEL.NS           2 @ 437.89 -> 433.50 (-1.00%)
 Record: 13/39 wins, avg -1.25% per trade
 Learned source trust — high: LiveMint Economy 1.40, Business Standard Economy 1.36, News18 Business 1.14
                        low: Business Standard Finance 0.83, The Hindu Economy 0.80, LiveMint Money 0.67
@@ -404,15 +401,15 @@ Learned sector weights: {"metals": 0.764, "consumer": 0.789, "energy": 0.558, "i
 ## Alert scan
 
 ```
-Alert written: 1 holding(s) with good news, 1 buy idea(s), bot made 1 trade(s), 4 macro item(s)
+Alert written: bot made 1 trade(s), 2 macro item(s)
 ```
 
 ## Sentiment export
 
 ```
-Exported 51 tickers to news_signal.json (window 7d, 427 scored pairs).
-  pipeline_ok=True data_through=2027-01-01T03:57:40+00:00 llm-scored 427/427 pairs (100%)
-  28 of 51 tickers are single-outlet or single-day (not corroborated — must not veto or sell).
+Exported 52 tickers to news_signal.json (window 7d, 434 scored pairs).
+  pipeline_ok=True data_through=2027-01-01T05:00:35+00:00 llm-scored 434/434 pairs (100%)
+  28 of 52 tickers are single-outlet or single-day (not corroborated — must not veto or sell).
   most negative: BHARTIARTL.NS -0.90, ACC.NS -0.90, MOTHERSON.NS -0.80
   most positive: SBILIFE.NS +0.90, BHARATFORG.NS +0.85, BHEL.NS +0.62
 ```
