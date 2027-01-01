@@ -1,6 +1,16 @@
 {
-  "cash": 4556.1991447639475,
-  "positions": {},
+  "cash": 3680.415169239045,
+  "positions": {
+    "BHEL.NS": {
+      "qty": 2,
+      "avg_cost": 437.89198776245115,
+      "opened": "2027-01-01T04:03:27.539534+00:00",
+      "sources": [
+        "LiveMint Companies"
+      ],
+      "thesis": "Adani Power\u2019s  \u20b92 trillion expansion sparks bonanza for L&amp;T, Bhel, other vendors"
+    }
+  },
   "trades": [
     {
       "time": "2026-07-30T04:08:05.673716+00:00",
@@ -703,6 +713,15 @@
       "price": 381.4,
       "fee": 1.91,
       "reason": "time stop after 17d (-2.7%)"
+    },
+    {
+      "time": "2027-01-01T04:03:27.539534+00:00",
+      "action": "buy",
+      "symbol": "BHEL.NS",
+      "qty": 2,
+      "price": 436.8,
+      "fee": 2.18,
+      "reason": "planned pre-open, score 1.03 (LiveMint Companies): Adani Power\u2019s  \u20b92 trillion expansion sparks bonanza for L&amp;T, Bhel,"
     }
   ],
   "closed": [
@@ -1146,16 +1165,8 @@
     "pharma": 0.846,
     "infra": 1.014
   },
-  "pending": [
-    {
-      "symbol": "BHEL.NS",
-      "score": 1.027,
-      "title": "Adani Power\u2019s  \u20b92 trillion expansion sparks bonanza for L&amp;T, Bhel, other vendors",
-      "source": "LiveMint Companies",
-      "queued": "2027-01-01"
-    }
-  ],
+  "pending": [],
   "epoch_start": "2026-07-29T20:56:19.417106+00:00",
   "epoch_note": "Clean epoch. Every fill from here is inside NSE session hours at an obtainable price. Prior history: bot_portfolio_invalid.json (see LESSONS.md L5).",
-  "traded_day": "2026-12-29"
+  "traded_day": "2027-01-01"
 }
