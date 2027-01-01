@@ -1146,7 +1146,15 @@
     "pharma": 0.846,
     "infra": 1.014
   },
-  "pending": [],
+  "pending": [
+    {
+      "symbol": "BHEL.NS",
+      "score": 1.027,
+      "title": "Adani Power\u2019s  \u20b92 trillion expansion sparks bonanza for L&amp;T, Bhel, other vendors",
+      "source": "LiveMint Companies",
+      "queued": "2027-01-01"
+    }
+  ],
   "epoch_start": "2026-07-29T20:56:19.417106+00:00",
   "epoch_note": "Clean epoch. Every fill from here is inside NSE session hours at an obtainable price. Prior history: bot_portfolio_invalid.json (see LESSONS.md L5).",
   "traded_day": "2026-12-29"
