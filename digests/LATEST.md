@@ -1,9 +1,9 @@
-# Stock digest — 2027-01-02 14:30
+# Stock digest — 2027-01-02 15:30
 
 ## Rescan history (tickers, noise, after-hours)
 
 ```
-Rescanning 186189 articles against 259 alias patterns...
+Rescanning 186219 articles against 259 alias patterns...
   ...2000
   ...4000
   ...6000
@@ -98,63 +98,66 @@ Rescanning 186189 articles against 259 alias patterns...
   ...184000
   ...186000
 
-Done. 186189 articles rescanned.
-  ticker-matched articles: 19425
+Done. 186219 articles rescanned.
+  ticker-matched articles: 19426
   flagged as noise:        10506
-  (article, company) pairs: 16881  — 0 awaiting LLM scoring
+  (article, company) pairs: 16882  — 0 awaiting LLM scoring
 ```
 
 ## News & signals
 
 ```
-[OK] Economic Times Markets: 50 entries, 0 new
+[OK] Economic Times Markets: 50 entries, 1 new
 [OK] Economic Times Stocks: 50 entries, 0 new
 [OK] Economic Times Economy: 50 entries, 0 new
-[OK] Economic Times Industry: 50 entries, 1 new
-[OK] LiveMint Markets: 35 entries, 0 new
+[OK] Economic Times Industry: 50 entries, 0 new
+[OK] LiveMint Markets: 35 entries, 3 new
 [OK] LiveMint Companies: 35 entries, 1 new
-[OK] LiveMint Money: 35 entries, 3 new
+[OK] LiveMint Money: 35 entries, 2 new
 [OK] LiveMint Economy: 35 entries, 0 new
-[OK] BusinessLine Markets: 60 entries, 4 new
+[OK] BusinessLine Markets: 60 entries, 1 new
 [OK] BusinessLine Stock Markets: 60 entries, 0 new
-[OK] BusinessLine Companies: 60 entries, 0 new
-[OK] BusinessLine Economy: 60 entries, 0 new
+[OK] BusinessLine Companies: 60 entries, 1 new
+[OK] BusinessLine Economy: 60 entries, 2 new
 [OK] Business Standard Markets: 35 entries, 0 new
-[OK] Business Standard Companies: 35 entries, 0 new
+[OK] Business Standard Companies: 35 entries, 2 new
 [OK] Business Standard Finance: 35 entries, 0 new
 [OK] Business Standard Economy: 35 entries, 0 new
-[OK] NDTV Profit Latest: 20 entries, 3 new
+[OK] NDTV Profit Latest: 20 entries, 19 new
 [OK] TOI Business: 20 entries, 1 new
 [OK] The Hindu Business: 60 entries, 0 new
 [OK] The Hindu Economy: 60 entries, 0 new
 [OK] News18 Business: 200 entries, 0 new
-[OK] CNBC TV18 Markets: 200 entries, 3 new
+[OK] CNBC TV18 Markets: 200 entries, 2 new
 [OK] Investing.com India Stocks: 10 entries, 0 new
-[OK] ET International: 50 entries, 2 new
+[OK] ET International: 50 entries, 0 new
 [OK] BBC Business: 51 entries, 0 new
-[OK] BBC World: 41 entries, 0 new
-[OK] Guardian Business: 40 entries, 0 new
-[OK] Al Jazeera: 25 entries, 10 new
-[OK] CNBC Top News: 30 entries, 1 new
+[OK] BBC World: 41 entries, 2 new
+[OK] Guardian Business: 40 entries, 1 new
+[OK] Al Jazeera: 25 entries, 5 new
+[OK] CNBC Top News: 30 entries, 0 new
 [OK] CNBC World Markets: 30 entries, 0 new
 [OK] MarketWatch Top: 10 entries, 0 new
-[OK] NYT Business: 42 entries, 0 new
+[OK] NYT Business: 41 entries, 0 new
 [WARN] Yahoo Finance: could not fetch (<unknown>:53:4: mismatched tag)
-[OK] OilPrice: 15 entries, 0 new
+[OK] OilPrice: 15 entries, 2 new
 [OK] DW Business: 20 entries, 0 new
-[OK] SCMP Business: 50 entries, 1 new
+[OK] SCMP Business: 50 entries, 0 new
 
-30 new articles stored, 1 matched to tickers (0 flagged as tracker/listicle/index noise).
+45 new articles stored, 4 matched to tickers (0 flagged as tracker/listicle/index noise).
 
 === New signals ===
-[neutral] RELIANCE.NS  (+0.23) [off-hours] Indonesian President Prabowo to visit Mukesh Ambani’s Jamnagar refinery for fuel talks  — Economic Times Industry
+[BULLISH] HEROMOTOCO.NS,TVSMOTOR.NS  (+0.84) [off-hours] Hero retains two-wheeler crown, TVS leads EV race as market hits 2.42 crore units in 2026  — BusinessLine Companies
+[neutral] ETERNAL.NS  (+0.13) [off-hours] Blinkit Ambulance completes two years, records 50,000+ patient transfers  — Business Standard Companies
+[BEARISH] INDIGO.NS  (-0.70) [off-hours] Iran War: IndiGo cancels 102 flights to and from Middle East between January 2 and 3  — NDTV Profit Latest
+[BEARISH] BPCL.NS,HINDPETRO.NS,IOC.NS  (-0.96) [off-hours] US-Iran war, Dubai strike impact on Indian OMC Stocks: Indian Oil, BPCL, HPCL in focus on Monday; crude hits $90/barrel  — LiveMint Markets
 ```
 
 ## LLM analyst (per-ticker)
 
 ```
-LLM analyst: queued 1 pair(s) — 1 newest-first, 0 gradeable backlog (28d..1d, headline mentions).
-LLM analyst: scored 1 (headline, company) pair(s) with google/gemini-2.5-flash.
+LLM analyst: queued 7 pair(s) — 7 newest-first, 0 gradeable backlog (28d..1d, headline mentions).
+LLM analyst: scored 7 (headline, company) pair(s) with google/gemini-2.5-flash.
 ```
 
 ## Signal scoreboard (last 30 days)
@@ -217,7 +220,7 @@ headline                 496    55.0     53.4    6.2   no edge
   Economic Times Industry        8/19 (42%)
 
 === VADER vs LLM analyst (same pairs, 1-day) ===
-  VADER  773/1613 (48%)
+  VADER  773/1611 (48%)
   LLM    319/590 (54%)
 
 ML dataset: 16881 labelled (article, company) rows — see ROADMAP_ML.md for the phase gates.
@@ -387,7 +390,7 @@ ML dataset: 16881 labelled (article, company) rows — see ROADMAP_ML.md for the
 ## Bot account (self-trading)
 
 ```
-NSE shut (Sat 02 Jan 14:34 IST) — news gathering only, no trades. Prices below are the last close.
+NSE shut (Sat 02 Jan 15:33 IST) — news gathering only, no trades. Prices below are the last close.
 
 Bot equity: Rs 4,540.42 (-9.19% since start) — cash Rs 3,680.42, 1 position(s)
   BHEL.NS           2 @ 437.89 -> 430.00 (-1.80%)
@@ -400,15 +403,15 @@ Learned sector weights: {"metals": 0.764, "consumer": 0.789, "energy": 0.558, "i
 ## Alert scan
 
 ```
-Alert written: 1 macro item(s)
+Alert written: 2 macro item(s)
 ```
 
 ## Sentiment export
 
 ```
-Exported 59 tickers to news_signal.json (window 7d, 489 scored pairs).
-  pipeline_ok=True data_through=2027-01-02T08:56:20+00:00 llm-scored 489/489 pairs (100%)
-  33 of 59 tickers are single-outlet or single-day (not corroborated — must not veto or sell).
+Exported 60 tickers to news_signal.json (window 7d, 490 scored pairs).
+  pipeline_ok=True data_through=2027-01-02T09:58:47+00:00 llm-scored 490/490 pairs (100%)
+  33 of 60 tickers are single-outlet or single-day (not corroborated — must not veto or sell).
   most negative: MOTHERSON.NS -0.80, PETRONET.NS -0.53, ITC.NS -0.50
   most positive: SBILIFE.NS +0.90, EICHERMOT.NS +0.80, BHARATFORG.NS +0.80
 ```
