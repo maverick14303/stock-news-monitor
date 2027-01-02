@@ -1,9 +1,9 @@
-# Stock digest — 2027-01-02 02:30
+# Stock digest — 2027-01-02 08:30
 
 ## Rescan history (tickers, noise, after-hours)
 
 ```
-Rescanning 185897 articles against 259 alias patterns...
+Rescanning 186006 articles against 259 alias patterns...
   ...2000
   ...4000
   ...6000
@@ -96,74 +96,66 @@ Rescanning 185897 articles against 259 alias patterns...
   ...180000
   ...182000
   ...184000
+  ...186000
 
-Done. 185897 articles rescanned.
-  ticker-matched articles: 19405
-  flagged as noise:        10496
-  (article, company) pairs: 16860  — 0 awaiting LLM scoring
+Done. 186006 articles rescanned.
+  ticker-matched articles: 19417
+  flagged as noise:        10498
+  (article, company) pairs: 16872  — 0 awaiting LLM scoring
 ```
 
 ## News & signals
 
 ```
-[OK] Economic Times Markets: 50 entries, 1 new
+[OK] Economic Times Markets: 50 entries, 0 new
 [OK] Economic Times Stocks: 50 entries, 0 new
-[OK] Economic Times Economy: 50 entries, 1 new
-[OK] Economic Times Industry: 50 entries, 3 new
-[OK] LiveMint Markets: 35 entries, 2 new
-[OK] LiveMint Companies: 35 entries, 3 new
-[OK] LiveMint Money: 35 entries, 2 new
-[OK] LiveMint Economy: 35 entries, 1 new
-[OK] BusinessLine Markets: 60 entries, 3 new
+[OK] Economic Times Economy: 50 entries, 0 new
+[OK] Economic Times Industry: 50 entries, 0 new
+[OK] LiveMint Markets: 35 entries, 3 new
+[OK] LiveMint Companies: 35 entries, 4 new
+[OK] LiveMint Money: 35 entries, 4 new
+[OK] LiveMint Economy: 35 entries, 0 new
+[OK] BusinessLine Markets: 60 entries, 0 new
 [OK] BusinessLine Stock Markets: 60 entries, 0 new
-[OK] BusinessLine Companies: 60 entries, 5 new
-[OK] BusinessLine Economy: 60 entries, 3 new
-[OK] Business Standard Markets: 35 entries, 3 new
-[OK] Business Standard Companies: 35 entries, 2 new
-[OK] Business Standard Finance: 35 entries, 3 new
+[OK] BusinessLine Companies: 60 entries, 0 new
+[OK] BusinessLine Economy: 60 entries, 1 new
+[OK] Business Standard Markets: 35 entries, 0 new
+[OK] Business Standard Companies: 35 entries, 0 new
+[OK] Business Standard Finance: 35 entries, 0 new
 [OK] Business Standard Economy: 35 entries, 1 new
-[OK] NDTV Profit Latest: 20 entries, 17 new
-[OK] TOI Business: 20 entries, 3 new
+[OK] NDTV Profit Latest: 20 entries, 16 new
+[OK] TOI Business: 20 entries, 8 new
 [OK] The Hindu Business: 60 entries, 3 new
 [OK] The Hindu Economy: 60 entries, 0 new
 [OK] News18 Business: 200 entries, 0 new
-[OK] CNBC TV18 Markets: 200 entries, 5 new
-[OK] Investing.com India Stocks: 10 entries, 6 new
-[OK] ET International: 50 entries, 8 new
+[OK] CNBC TV18 Markets: 200 entries, 0 new
+[OK] Investing.com India Stocks: 10 entries, 0 new
+[OK] ET International: 50 entries, 0 new
 [OK] BBC Business: 51 entries, 0 new
-[OK] BBC World: 41 entries, 6 new
-[OK] Guardian Business: 40 entries, 3 new
-[OK] Al Jazeera: 25 entries, 22 new
+[OK] BBC World: 41 entries, 0 new
+[OK] Guardian Business: 40 entries, 0 new
+[OK] Al Jazeera: 25 entries, 18 new
 [OK] CNBC Top News: 30 entries, 1 new
 [OK] CNBC World Markets: 30 entries, 0 new
 [OK] MarketWatch Top: 10 entries, 1 new
 [OK] NYT Business: 41 entries, 0 new
 [WARN] Yahoo Finance: could not fetch (<unknown>:53:4: mismatched tag)
-[OK] OilPrice: 15 entries, 1 new
+[OK] OilPrice: 15 entries, 2 new
 [OK] DW Business: 20 entries, 0 new
-[OK] SCMP Business: 50 entries, 0 new
+[OK] SCMP Business: 50 entries, 1 new
 
-109 new articles stored, 12 matched to tickers (2 flagged as tracker/listicle/index noise).
+63 new articles stored, 3 matched to tickers (2 flagged as tracker/listicle/index noise).
 
 === New signals ===
-[BULLISH] TATASTEEL.NS  (+0.90) [off-hours] Indian economy strong, but global situation remains fragile: Tata Steel MD  — Business Standard Companies
-[BULLISH] JUBLFOOD.NS  (+0.89) [off-hours] Jubilant FoodWorks shuts all Dunkin' stores as agreement expires  — BusinessLine Companies
-[BULLISH] NMDC.NS  (+0.87) [off-hours] NMDC iron ore output rose 19.5% to 44 MT upto Q3  — The Hindu Business
-[BULLISH] ADANIGREEN.NS  (+0.81) [off-hours] TotalEnergies inks pact to invest Rs 1,550 cr more in Adani Green Energy JV  — Economic Times Industry
-[BULLISH] ADANIPORTS.NS  (+0.80) [off-hours] Adani Ports cargo volume rises 26% YoY to 53 MMT in December 2026  — CNBC TV18 Markets
-[BULLISH] PNB.NS  (+0.75) [off-hours] PNB Q3 update: Global business rises 13% to ₹32.57 lakh crore, advances jump 15%  — CNBC TV18 Markets
-[BULLISH] COALINDIA.NS  (+0.62) [off-hours] Coal India’s production for 9MFY27 grows 2.4% at 541.6 mt  — BusinessLine Companies
-[BULLISH] SBIN.NS  (+0.53) [off-hours] SBI, TVS Supply Chain Solutions face GST demands worth ₹491 crore across 7 states  — CNBC TV18 Markets
-[BULLISH] TMPV.NS  (+0.38) [off-hours] Tata tops EV retail, emerges overall No. 2 in PVs as competition from Mahindra, MG intensifies  — BusinessLine Companies
-[BULLISH] KEI.NS,POLYCAB.NS  (+0.25) [off-hours] Explained: How Polycab, KEI and RR Kabel could face margin pressure as Trump’s 15% copper tariff sends prices soaring  — LiveMint Markets
-[BEARISH] UNIONBANK.NS  (-0.84) [off-hours] Union Bank Of India Officials Arrested In Rs 1-Crore Bribery Case: What CBI Raid Found  — NDTV Profit Latest
+[BULLISH] ACC.NS,ULTRACEMCO.NS  (+0.36) [off-hours] Of a law tweak and Adani’s cement mega merger  — LiveMint Companies
+[neutral] MARUTI.NS  (+0.00) [off-hours] Maruti hits bump in December as Tata &amp; Mahindra accelerate  — TOI Business
 ```
 
 ## LLM analyst (per-ticker)
 
 ```
-LLM analyst: queued 12 pair(s) — 12 newest-first, 0 gradeable backlog (28d..1d, headline mentions).
-LLM analyst: scored 12 (headline, company) pair(s) with google/gemini-2.5-flash.
+LLM analyst: queued 3 pair(s) — 3 newest-first, 0 gradeable backlog (28d..1d, headline mentions).
+LLM analyst: scored 3 (headline, company) pair(s) with google/gemini-2.5-flash.
 ```
 
 ## Signal scoreboard (last 30 days)
@@ -226,7 +218,7 @@ headline                 484    56.4     54.8    6.3   no edge
   Economic Times Industry        8/19 (42%)
 
 === VADER vs LLM analyst (same pairs, 1-day) ===
-  VADER  765/1566 (49%)
+  VADER  761/1561 (49%)
   LLM    318/577 (55%)
 
 ML dataset: 16860 labelled (article, company) rows — see ROADMAP_ML.md for the phase gates.
@@ -396,7 +388,7 @@ ML dataset: 16860 labelled (article, company) rows — see ROADMAP_ML.md for the
 ## Bot account (self-trading)
 
 ```
-NSE shut (Sat 02 Jan 02:33 IST) — news gathering only, no trades. Prices below are the last close.
+NSE shut (Sat 02 Jan 08:33 IST) — news gathering only, no trades. Prices below are the last close.
 
 Bot equity: Rs 4,540.42 (-9.19% since start) — cash Rs 3,680.42, 1 position(s)
   BHEL.NS           2 @ 437.89 -> 430.00 (-1.80%)
@@ -415,8 +407,8 @@ Alert written: 1 macro item(s)
 ## Sentiment export
 
 ```
-Exported 59 tickers to news_signal.json (window 7d, 490 scored pairs).
-  pipeline_ok=True data_through=2027-01-01T21:01:48+00:00 llm-scored 490/490 pairs (100%)
+Exported 59 tickers to news_signal.json (window 7d, 493 scored pairs).
+  pipeline_ok=True data_through=2027-01-02T02:52:31+00:00 llm-scored 493/493 pairs (100%)
   33 of 59 tickers are single-outlet or single-day (not corroborated — must not veto or sell).
   most negative: ACC.NS -0.90, MOTHERSON.NS -0.80, PETRONET.NS -0.53
   most positive: SBILIFE.NS +0.90, BHARATFORG.NS +0.85, EICHERMOT.NS +0.80
